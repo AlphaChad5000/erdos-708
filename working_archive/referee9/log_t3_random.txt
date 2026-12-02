@@ -1,0 +1,5 @@
+== random sets from primes <= 1500, all M <= 60000 (2982 sets)
+  stats {'sets': 2982, 'a': 2413, 'b': 2156, 'neither': 565, 'tot_bad': 0, 'a_neg': 0, 'b_neg': 0, 'a_minG': 2, 'a_minGp': 0, 'b_minG': '1', 'b_minGp': '0', 'nota_neg': 426, 'notb_neg': 108, 'fail_std_sets': 0, 'fail_opt_sets': 0}
+  smallest M with a negative s_a-term among sets violating (a): (930, (2, 1499, 211), 2.1719921515816596, (930, 2, 5, 93, -1, True))
+  smallest M with a negative s_b-term among sets violating (b): (2873, (2, 1499, 217), 2.190355628866433, (2873, 13, 17, 13, -20, True))
+time 60.9 s

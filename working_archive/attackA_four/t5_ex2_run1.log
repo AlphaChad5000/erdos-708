@@ -1,0 +1,11 @@
+windows 2000, time 17s
+failures: 3
+    (41, 2494, 'host', {'ok': False, 'why': 'licences(heuristic)', 'displaced': 90, 'sources': 983, 'W': 541})
+    (97, 615, 'host', {'ok': False, 'why': 'licences(heuristic)', 'displaced': 50, 'sources': 155, 'W': 162})
+    (67, 4056, 'host', {'ok': False, 'why': 'licences(heuristic)', 'displaced': 217, 'sources': 1487, 'W': 841})
+most displaced sources in one window: (97, 4316, 'host', {'ok': True, 'displaced': 219, 'sources': 1483, 'W': 874, 'attempts': 1})
+windows needing licences: 830
+
+real	0m18.643s
+user	0m0.015s
+sys	0m0.015s

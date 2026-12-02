@@ -1,0 +1,18 @@
+p 29 L 30000 obj exint:42: best 0.953 class 42 X 285 allow 299 unserved 0; x = 138332855490931221180463; maxflow None / 27576; 90s
+p 29 L 20000 obj exint:42: best 0.935 class 42 X 215 allow 230 unserved 0; x = 162059107590909110540; maxflow None / 18020; 90s
+p 37 L 20000 obj exint:42: best 0.935 class 42 X 244 allow 261 unserved 0; x = 992559707152890078317184; maxflow None / 17381; 90s
+p 31 L 20000 obj exint:42: best 0.939 class 42 X 232 allow 247 unserved 0; x = 356710627461831881002837; maxflow None / 17704; 90s
+
+SUMMARY obj exint:42: worst [(0.9531772575250836, 29, 30000), (0.9392712550607287, 31, 20000), (0.9348659003831418, 37, 20000)] ; values > 1: [] ; 90s
+p 23 L 20000 obj exint:60: best 0.904 class 60 X 151 allow 167 unserved 0; x = 56470107266532983329; maxflow None / 18359; 90s
+p 29 L 20000 obj exint:60: best 0.961 class 60 X 174 allow 181 unserved 0; x = 23953150321873873161659; maxflow None / 18020; 90s
+p 31 L 30000 obj exint:60: best 1.043 class 60 X 266 allow 255 unserved 11; x = 40322013063519293270256116; maxflow 27165 / 27165; 90s
+p 37 L 30000 obj exint:60: best 1.037 class 60 X 281 allow 271 unserved 10; x = 32604494602072803986103548; maxflow 26741 / 26741; 90s
+
+SUMMARY obj exint:60: worst [(1.0431372549019609, 31, 30000), (1.03690036900369, 37, 30000), (0.9613259668508287, 29, 20000)] ; values > 1: [(1.0431372549019609, 31, 30000), (1.03690036900369, 37, 30000)] ; 90s
+p 23 L 10000 obj exint:30: best 0.825 class 30 X 137 allow 166 unserved 0; x = 4534795560432859025; maxflow None / 8831; 90s
+p 29 L 10000 obj exint:30: best 0.790 class 30 X 143 allow 181 unserved 0; x = 1666296879207950332; maxflow None / 8615; 90s
+p 37 L 15000 obj exint:30: best 0.908 class 30 X 246 allow 271 unserved 0; x = 100881410219284360858213; maxflow None / 12766; 90s
+p 31 L 15000 obj exint:30: best 0.886 class 30 X 226 allow 255 unserved 0; x = 2636291107483964304818; maxflow None / 13029; 90s
+
+SUMMARY obj exint:30: worst [(0.9077490774907749, 37, 15000), (0.8862745098039215, 31, 15000), (0.8253012048192772, 23, 10000)] ; values > 1: [] ; 91s

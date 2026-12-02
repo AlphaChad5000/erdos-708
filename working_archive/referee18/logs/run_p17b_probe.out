@@ -1,0 +1,7 @@
+p=17 L=221 M=360360 result=ok distinct_count_vectors=179159 [14.94s] classes=13 types=192 greedy_fail=0 exact_fail=0 []
+p=17 L=222 M=360360 result=ok distinct_count_vectors=159177 [14.32s] classes=13 types=192 greedy_fail=0 exact_fail=0 []
+SUMMARY mode=true p=17 L=221..222: window starts checked (sum of M over L) = 720720, distinct instances solved = 338336, any failure = False, time 29.3s
+
+real	0m29.944s
+user	0m0.000s
+sys	0m0.015s

@@ -1,0 +1,31 @@
+p 11 L 350 obj maxdem: best 0.879 class 6 X 29 allow 33 unserved 0; x = 2972; maxflow None / 262; 20s
+p 13 L 350 obj maxdem: best 0.868 class 6 X 33 allow 38 unserved 0; x = 98922; maxflow None / 238; 20s
+p 17 L 350 obj maxdem: best 0.884 class 6 X 38 allow 43 unserved 0; x = 600382; maxflow None / 215; 20s
+p 19 L 350 obj maxdem: best 0.733 class 6 X 33 allow 45 unserved 0; x = 7654533; maxflow None / 196; 20s
+p 11 L 400 obj maxdem: best 0.917 class 6 X 33 allow 36 unserved 0; x = 134215; maxflow None / 306; 20s
+p 13 L 400 obj maxdem: best 0.905 class 6 X 38 allow 42 unserved 0; x = 447253; maxflow None / 278; 20s
+p 17 L 400 obj maxdem: best 0.917 class 6 X 44 allow 48 unserved 0; x = 119902; maxflow None / 252; 20s
+p 19 L 400 obj maxdem: best 0.840 class 6 X 42 allow 50 unserved 0; x = 4278156; maxflow None / 231; 20s
+p 11 L 450 obj maxdem: best 0.923 class 6 X 36 allow 39 unserved 0; x = 130070; maxflow None / 350; 20s
+p 13 L 450 obj maxdem: best 0.933 class 6 X 42 allow 45 unserved 0; x = 1184731; maxflow None / 321; 20s
+p 17 L 450 obj maxdem: best 0.920 class 6 X 46 allow 50 unserved 0; x = 2882732; maxflow None / 293; 20s
+p 19 L 450 obj maxdem: best 0.889 class 6 X 48 allow 54 unserved 0; x = 8678053; maxflow None / 269; 20s
+p 11 L 500 obj maxdem: best 0.951 class 6 X 39 allow 41 unserved 0; x = 147919; maxflow None / 396; 20s
+p 13 L 500 obj maxdem: best 1.000 class 6 X 48 allow 48 unserved 0; x = 131516; maxflow None / 364; 20s
+p 17 L 500 obj maxdem: best 0.945 class 6 X 52 allow 55 unserved 0; x = 5765602; maxflow None / 334; 20s
+p 19 L 500 obj maxdem: best 0.931 class 6 X 54 allow 58 unserved 0; x = 18288327; maxflow None / 308; 20s
+p 11 L 550 obj maxdem: best 0.909 class 6 X 40 allow 44 unserved 0; x = 108620; maxflow None / 442; 20s
+p 13 L 550 obj maxdem: best 0.962 class 6 X 50 allow 52 unserved 0; x = 1363617; maxflow None / 407; 20s
+p 17 L 550 obj maxdem: best 0.948 class 6 X 55 allow 58 unserved 0; x = 8918563; maxflow None / 374; 20s
+p 19 L 550 obj maxdem: best 0.952 class 6 X 60 allow 63 unserved 0; x = 157236781; maxflow None / 346; 20s
+p 11 L 600 obj maxdem: best 0.903 class 12 X 28 allow 31 unserved 0; x = 759527; maxflow None / 487; 20s
+p 13 L 600 obj maxdem: best 0.945 class 6 X 52 allow 55 unserved 0; x = 33048; maxflow None / 451; 20s
+p 17 L 600 obj maxdem: best 0.984 class 6 X 61 allow 62 unserved 0; x = 12492157; maxflow None / 416; 20s
+p 19 L 600 obj maxdem: best 0.925 class 6 X 62 allow 67 unserved 0; x = 32672314; maxflow None / 385; 20s
+p 11 L 650 obj maxdem: best 0.917 class 6 X 44 allow 48 unserved 0; x = 656779; maxflow None / 533; 20s
+p 13 L 650 obj maxdem: best 0.982 class 6 X 56 allow 57 unserved 0; x = 107756; maxflow None / 495; 20s
+p 17 L 650 obj maxdem: best 1.015 class 6 X 66 allow 65 unserved 1; x = 2972658; maxflow 457 / 457; 20s
+p 19 L 650 obj maxdem: best 0.972 class 6 X 69 allow 71 unserved 0; x = 130690227; maxflow None / 425; 20s
+
+SUMMARY 140s
+maxdem       worst 1.015 at (17, 650); failures (L, p): [(650, 17)]

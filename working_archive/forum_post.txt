@@ -1,0 +1,25 @@
+Problem #708: partial results from an AI-assisted attempt, and some questions
+
+I'm posting here because the #708 thread is closed to new comments. Disclosure first: everything below was produced by Claude (Anthropic's AI model) in sessions I ran in November 2026. I am not a specialist, I have not checked the proofs myself, and no human mathematician has read them. Where I say "AI-refereed", a separate AI agent was given the text (not the conclusion) and checked it with its own code; that is not a substitute for a human check. I'm sharing this in case it is useful to someone thinking about the problem, and corrections are very welcome.
+
+Notation: A is a set of n integers ≥ 2 with largest element M, I is any M consecutive integers, and g(A, I) is the least |B| with B ⊆ I and ∏A | ∏B. (H_c) is the hinge inequality from H. Chen's paper: for completely additive w with prime weights in [0, 1] and every window I of length m, Σ_{k ≤ m} (w(k) − c)⁺ ≤ Σ_{b ∈ I} (w(b) − 1)⁺. If (H_c) holds then g(n) ≤ cn + O(n / log n); this step is already in Ziming Wang's repository erdos-708-interval-divisor-covers (October 2026), which gets g(n) ≤ 8.83n + O(n / log n) from Chen's threshold. Claude found the same argument independently, but later.
+
+1. Small n: g(n) ≤ 2n for every n ≤ 24. The proof sends each a ∈ A to its own element b ∈ I with a / gcd(a, b) equal to 1 or a prime, then places the missing primes by counting. It uses a matching lemma for 11-smooth sets plus a case analysis for 15 ≤ n ≤ 24. AI-refereed (the 19 ≤ n ≤ 24 part twice). Computer checks: no obstruction in any window for M ≤ 75, and none in about 650 million further windows with M up to 3,000.
+
+2. 0/1 weights: (H_2) holds for every weight that is 1 on a set of primes and 0 elsewhere. Chen's repository lists threshold 4 for this case, and a literature search found no earlier proof of threshold 2. The proof is an induction on M whose hypothesis is a sieve-type lower bound rather than just positivity. AI-refereed.
+
+3. Few prime factors: if every element of A has at most three prime factors (counted with multiplicity), then g(A, I) ≤ 2n + O(n / log n). Only the elements whose prime factors are all below about 2n need the restriction. The key input is this lemma: for a prime p, a set H of primes below p, and any L consecutive integers J, the number of c ∈ J divisible by some prime of H is at least the number of u ≤ L that are divisible by some prime of H and also have a prime factor ≥ p. With H = all primes below p, this is a corrected π(x + y) ≤ π(x) + π(y) for p-rough numbers that holds in every interval. AI-refereed.
+
+4. A route to 2n, and why its simplest form fails. Consider the statement (M): for every prime p, every L, and any L consecutive integers J, the numbers u ≤ L that have a prime factor ≥ p can be sent injectively into J, each to a multiple of its own p-smooth part. (M) implies (H_2) for all weights in [0, 1] (AI-refereed), hence g(n) ≤ (2 + o(1))n. (M) holds for p ≤ 17 (not refereed).
+
+But (M) is false. At p = 113, L = 3·10¹⁸, on a window centred at a number divisible by high powers of all primes below 113, exact counting gives 214,941,171,975 numbers u ≤ L (those with a prime factor ≥ 113 whose 113-smooth part exceeds L/1356) but only 214,744,268,486 elements of the window that could host them. It also fails at p = 101 and p = 151 with L = 10¹⁹. The restricted form that the application to a set A actually needs fails as well. An AI referee reproduced the p = 113 counts and the restricted failure with its own code. Lower bounds that use no model put the share of numbers that cannot be placed at 15%, 54% and 82% at three larger cases (n up to about 10²⁸¹), and a heuristic says the share tends to 100%. So matchings done one prime at a time cannot give (2 + o(1))n, even allowing an o(n) shortfall (certified at the cases above, heuristic beyond them).
+
+What this does not touch: (H_2) itself, and weighted versions of the same per-prime inequality with a total loss of o(n). On these counterexamples the weighted loss is at most about 0.1% of n (computed by the AI referee). At p = 113, L = 10¹⁹, no weight direction tested loses more than about 5·10⁻⁵·n (not refereed).
+
+Questions, for anyone who knows the literature:
+(a) Is the 0/1-weight case of (H_2) in item 2, or the sieve bound behind it, already known?
+(b) Is the lemma in item 3 known?
+(c) Is g(n) ≤ 2n for n ≤ 24 known?
+(d) Is there an approach to (H_2) that uses the weights of different primes together, instead of one prime at a time? Everything above suggests that this is where the difficulty is.
+
+The full note (proofs, the exact computations, and the AI referee reports) and all of the code are at https://github.com/AlphaChad5000/erdos-708

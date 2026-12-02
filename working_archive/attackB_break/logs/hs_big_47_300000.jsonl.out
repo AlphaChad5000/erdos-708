@@ -1,0 +1,4 @@
+p=47 L=300000 t=47 X=6380: min H=9761 S=0 A=13968 D=9761 E/A=0.3012 (centred -0.3093) | worst over all X: E/A=0.3010 at X=6375, min D=9765 at X=6375 | starts 7
+p=47 L=300000 t=376 X=798: min H=34423 S=21620 A=15277 D=12803 E/A=0.1619 (centred 0.1611) | worst over all X: E/A=0.1706 at X=567, min D=12742 at X=630 | starts 10
+p=47 L=300000 t=940 X=319: min H=54866 S=41652 A=15491 D=13214 E/A=0.1470 (centred 0.1470) | worst over all X: E/A=0.1688 at X=570, min D=12773 at X=621 | starts 10
+p=47 L=300000 t=2820 X=105: min H=84882 S=71333 A=15617 D=13549 E/A=0.1324 (centred 0.0257) | worst over all X: E/A=0.1397 at X=133, min D=13418 at X=133 | starts 7

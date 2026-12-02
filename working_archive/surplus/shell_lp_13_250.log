@@ -1,0 +1,3 @@
+p=13 X=250: 13648 unknowns, 2071 cell constraints, sum c^- = 315  [setup 0s]
+   L/X=13 L=3250: Src=0  allowance A=235  LP minimum of sum c*eps = -173.75  ->  D >= 61.25  OK  [27s]
+   L/X=30 L=7500: Src=127  allowance A=371  LP minimum of sum c*eps = -226.10  ->  D >= 144.90  OK  [5s]

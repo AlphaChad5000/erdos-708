@@ -1,0 +1,28 @@
+seed 20261111, budget 170 s, elapsed 170.0 s
+deterministic sweep M<=24, a<=40 finished: True
+geometries                       58511
+instances                        175533
+step1_checks                     13894398
+step2_checks                     351066
+step3_pairs                      1013833
+step3_pairs_with_sources         325510
+step3_J_instances                1353356
+step3_J_with_sources             430430
+M_failures                       0
+step3_fail_with_injection        0
+step3_fail_without_injection     0
+step3_weight_checks              3041499
+step4_checks                     175533
+leftout_checks                   2315733
+three_term_fail                  0
+identity_fail                    0
+longer_windows                   339523
+remark_checks                    175533
+ctl_hinge1_violations            1
+instances_zero_above_M           105099
+ctl_short_J                      976530
+ctl_short_no_injection           468150
+ctl_short_ineq_fails             136991
+ctl_short_ineq_fails_with_injection 0
+problems: 0
+(M) failures seen: 0

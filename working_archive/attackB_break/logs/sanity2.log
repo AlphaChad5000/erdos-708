@@ -1,0 +1,10 @@
+1. cand_H: 1190 comparisons, 0 mismatches
+2. cand_H_upset: 240 comparisons, 0 mismatches
+3. rho_low and deficit vs brute force over all up-sets: 200 cases, 0 mismatches
+   M=200 band: float LHS=134.500000 RHS=244.500000 exact LHS=134.500000 RHS=244.500000 (x has 147 digits)
+   M=200 ramp: float LHS=154.000000 RHS=274.000000 exact LHS=154.000000 RHS=274.000000 (x has 55 digits)
+   M=500 rand: float LHS=184.399189 RHS=376.749497 exact LHS=184.399189 RHS=376.749497 (x has 346 digits)
+   M=1000 onetiny: float LHS=884.500000 RHS=1510.000000 exact LHS=884.500000 RHS=1510.000000 (x has 611 digits)
+   M=200 rand: float LHS=67.000000 RHS=138.000000 exact LHS=67.000000 RHS=138.000000 (x has 114 digits)
+   M=1000 ramp: float LHS=582.000000 RHS=1193.500000 exact LHS=582.000000 RHS=1193.500000 (x has 393 digits)
+4. h2 float vs exact on actual integers: 0 mismatches

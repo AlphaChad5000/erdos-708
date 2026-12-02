@@ -1,0 +1,9 @@
+p=7 Lmax=2000 threshold instances 50, (instance,L) cases with sources 98335, failures 0
+   smallest margin (hosts-sources, L, min hosts, sources, cfg): (6, 28, 7, 1, 'Config(p=7, H=[], E=[(2, 2)])')
+   smallest ratio  (hosts/sources, L, min hosts, sources, cfg): (1.5660580021482278, 1990, 1458, 931, 'Config(p=7, H=[2, 3, 5], E=[])')
+   largest deficit/allowance (delta/A, L, delta, A, cfg): (0.2857142857142857, 30, 4, 14, 'Config(p=7, H=[], E=[(2, 2), (2, 3), (2, 5), (3, 3), (3, 5), (5, 5)])')
+p=7 Lmax=2000 non-threshold instances 44, (instance,L) cases with sources 86378, failures 0
+   smallest margin (hosts-sources, L, min hosts, sources, cfg): (6, 42, 7, 1, 'Config(p=7, H=[], E=[(2, 3)])')
+   smallest ratio  (hosts/sources, L, min hosts, sources, cfg): (1.849025974025974, 1990, 1139, 616, 'Config(p=7, H=[2], E=[(3, 3), (5, 5)])')
+   largest deficit/allowance (delta/A, L, delta, A, cfg): (0.3333333333333333, 30, 4, 12, 'Config(p=7, H=[], E=[(2, 2), (3, 3), (3, 5), (5, 5)])')
+time 0.5s

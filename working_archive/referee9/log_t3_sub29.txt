@@ -1,0 +1,5 @@
+== all subsets of primes <= 29, all M <= 2000 (1023 sets)
+  stats {'sets': 1023, 'a': 1022, 'b': 866, 'neither': 1, 'tot_bad': 0, 'a_neg': 0, 'b_neg': 0, 'a_minG': 2, 'a_minGp': 0, 'b_minG': '1', 'b_minGp': '0', 'nota_neg': 0, 'notb_neg': 0, 'fail_std_sets': 0, 'fail_opt_sets': 0}
+  smallest M with a negative s_a-term among sets violating (a): None
+  smallest M with a negative s_b-term among sets violating (b): None
+time 0.4 s

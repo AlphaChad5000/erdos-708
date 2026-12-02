@@ -1,0 +1,7 @@
+validation of the exact-minimum formula against true Omega on 57 random (P,M): ok
+exact part: M<=40, QCAP=2000000: (P,M) total 35443; LHS=0 (trivial) 9787; too big/timeout 18819; minimised exactly 6837 (of which thick S2>=S0: 2433); residue classes scanned 2586144493
+  counterexamples: 0 ; smallest slack D=2 at P=[2] M=8 x=0 (LHS=1, min RHS=3); #(P,M) with min slack 0 and LHS>0: 0
+  smallest ratio minRHS/LHS = 2.0588 at P=[2, 3, 5] M=40 x=0 (LHS=17, min RHS=35)
+  smallest slack/M among M>=20, LHS>0 (D/M, P, M, x, LHS, minRHS, S0, S2): (0.08571428571428572, [3], 35, 0, 1, 4, 24, 3)
+  histogram of exact minimum slack (LHS>0): [(2, 14), (3, 442), (4, 732), (5, 588), (6, 579), (7, 556), (8, 551), (9, 694), (10, 664), (11, 510), (12, 440), (13, 337)]
+  210.1s

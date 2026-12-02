@@ -1,0 +1,15 @@
+PROP C: cases 32201 violations 0 strong(Psi-2) per-m failures 0
+  worst left-out: (194, (97, 2406, 47537483792691101541301075202715417, 6525, 14057))  max left/bound1: 0.1429
+PROP C exhaustive small: cases 213816 violations 0
+   (p,L)= (11, 19)  max left-out 2 at x= 199 bound1 14
+   (p,L)= (11, 20)  max left-out 2 at x= 199 bound1 15
+   (p,L)= (13, 19)  max left-out 2 at x= 199 bound1 15
+   (p,L)= (11, 21)  max left-out 2 at x= 199 bound1 16
+   (p,L)= (13, 20)  max left-out 2 at x= 199 bound1 16
+   (p,L)= (13, 21)  max left-out 2 at x= 199 bound1 17
+   (p,L)= (7, 13)  max left-out 1 at x= 23 bound1 9
+   (p,L)= (13, 23)  max left-out 2 at x= 113 bound1 18
+Step 1/2/4 identity (sum over S_p(L) = sum (w - z_P+ - 1)^+ >= sum (w-2)^+): trials 150 failures 0
+PROP B: trials 250 violations 0 min slack 0.0 | per-(p,j) step checks 14703 violations 0 min step slack 0.0 | max delta 2
+COR D: (p,j) pairs 1313 violations 0 max total/E_small 1e-05
+  A0=1.2 n=1e6: P0=23.4 pi(P0)=9  log Psi(8n^3,P0)/log n = 1.227  (limit exponent 3(1-1/A0)=0.500);  pi(P0)*log2(M)*Psi vs n: 10^10.1 vs 10^6

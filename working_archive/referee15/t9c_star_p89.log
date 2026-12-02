@@ -1,0 +1,5 @@
+instance: p=89, theta=950/1000, weights*1000 by prime: {2: 405, 3: 151, 5: 330, 7: 385, 11: 319, 13: 857, 17: 512, 19: 354, 23: 668, 29: 412, 31: 454, 37: 829, 41: 896, 43: 117, 47: 696, 53: 311, 59: 399, 61: 31, 67: 714, 71: 214, 73: 125, 79: 692, 83: 233}
+heavy primes: []
+relaxed order (heavy first, increasing prime):  failing L: 28000  first: 11938  (min slack, at L): (-271, 39950)  min rhs/lhs: 0.7549728752260397
+paper's order (decreasing weight, forced):       failing L: 0  first: None  (min slack, at L): (0, 1)
+literal check at L=11938 (relaxed order): lhs=396 rhs=395  -> (star) FAILS ; N=604, sources=209, F2 bound N-lhs=208

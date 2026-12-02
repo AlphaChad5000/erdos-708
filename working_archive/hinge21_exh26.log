@@ -1,0 +1,2 @@
+exhaustive L<=26 exact=False: 56 pairs (L,p) done over a full period, 38 skipped (period > 3000000)
+  12675888 windows, 694440 with a deficit, largest deficit 2, worst shortfall 0

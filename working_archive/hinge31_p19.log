@@ -1,0 +1,16 @@
+== 19 2 3 1500 11 2000
+p=19, T={2,3}, S=[5, 7, 11, 13, 17]; (R_S) for S alone: (True, None)
+windows tested: 1500; negative: 0; smallest minimum over staircases: (0, 38292032, 200)
+windows with a negative leaf of the fixed orders: row rays (S+{3}) 167, column rays (S+{2}) 280, both 3
+== 19 2 5 800 12 1500
+p=19, T={2,5}, S=[3, 7, 11, 13, 17]; (R_S) for S alone: (True, None)
+windows tested: 800; negative: 0; smallest minimum over staircases: (0, 99248068, 854)
+windows with a negative leaf of the fixed orders: row rays (S+{5}) 87, column rays (S+{2}) 248, both 40
+== 19 3 5 800 13 1500
+p=19, T={3,5}, S=[2, 7, 11, 13, 17]; (R_S) for S alone: (True, None)
+windows tested: 800; negative: 0; smallest minimum over staircases: (0, 976611282, 1404)
+windows with a negative leaf of the fixed orders: row rays (S+{5}) 127, column rays (S+{3}) 206, both 40
+== 19 2 7 800 14 1500
+p=19, T={2,7}, S=[3, 5, 11, 13, 17]; (R_S) for S alone: (True, None)
+windows tested: 800; negative: 0; smallest minimum over staircases: (0, 810895468, 1439)
+windows with a negative leaf of the fixed orders: row rays (S+{7}) 92, column rays (S+{2}) 390, both 62

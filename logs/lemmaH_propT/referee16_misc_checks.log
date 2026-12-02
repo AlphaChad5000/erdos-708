@@ -1,0 +1,5 @@
+1. ell = measure, 0<=ell<=z, monotone: 101281 cases, failures 0
+2. K/d consecutive with >= floor(L/d) elements: 20000 cases, failures 0
+3. min(a,b+c) <= min(a,b)+c: 100000 cases, failures 0
+4. (w-2)^+ <= ell(z1,z2), equality at z3=1: 2197 exact cases, failures 0
+5. theta-integral of counts = sum of ell: 2000 cases (Riemann, 20000 points), failures 0

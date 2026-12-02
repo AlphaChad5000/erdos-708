@@ -1,0 +1,11 @@
+instances: 702  every L <= 40000; order = heavy first, then increasing prime
+  A equal light                instances  27  F2(a),(b),(d)-identity failures: 0   instances where (star) fails for some L: 0   smallest rhs/lhs: (1.6, 11)
+  B all heavy                  instances  27  F2(a),(b),(d)-identity failures: 0   instances where (star) fails for some L: 0   smallest rhs/lhs: (2.0, 5)
+  C small heavy, large light   instances  27  F2(a),(b),(d)-identity failures: 0   instances where (star) fails for some L: 0   smallest rhs/lhs: (2.0, 11)
+  D large heavy, small light   instances  27  F2(a),(b),(d)-identity failures: 0   instances where (star) fails for some L: 0   smallest rhs/lhs: (1.0, 11)
+  E random strict              instances 378  F2(a),(b),(d)-identity failures: 0   instances where (star) fails for some L: 1   smallest rhs/lhs: (0.7549728752260397, 89)
+       p=89: first failing L=11938, number of failing L=28000, (min slack, at L)=(-271, 39950)
+  F strict increasing light    instances  27  F2(a),(b),(d)-identity failures: 0   instances where (star) fails for some L: 0   smallest rhs/lhs: (1.6, 11)
+  G strict decreasing light    instances  27  F2(a),(b),(d)-identity failures: 0   instances where (star) fails for some L: 0   smallest rhs/lhs: (1.6, 11)
+  H random from few values     instances 162  F2(a),(b),(d)-identity failures: 0   instances where (star) fails for some L: 0   smallest rhs/lhs: (1.0, 5)
+time 251.4s

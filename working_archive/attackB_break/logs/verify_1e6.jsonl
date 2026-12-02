@@ -1,0 +1,4 @@
+{"src": "logs/hs_big_23_1000000.jsonl", "p": 23, "L": 1000000, "t": 23.0, "deficit": "0", "rho_low": -1.0, "nonvacuous": [], "rho_low_nv": null, "secs": 2.04}
+{"src": "logs/hs_big_23_1000000.jsonl", "p": 23, "L": 1000000, "t": 184.0, "deficit": "0", "rho_low": -1.0, "nonvacuous": [], "rho_low_nv": null, "secs": 2.25}
+{"src": "logs/hs_big_47_1000000.jsonl", "p": 47, "L": 1000000, "t": 47.0, "deficit": "0", "rho_low": -1.0, "nonvacuous": [], "rho_low_nv": null, "secs": 4.9}
+{"src": "logs/hs_big_47_1000000.jsonl", "p": 47, "L": 1000000, "t": 376.0, "deficit": "0", "rho_low": -1.0, "nonvacuous": [], "rho_low_nv": null, "secs": 7.44}

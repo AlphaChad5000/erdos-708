@@ -1,0 +1,3 @@
+sets: 1485
+stats: {'instances': 594000, 'primes_a': 2712138, 'images': 4563648, 'fail': 0, 'lam_gt_u': 0, 'step1_bad': 0, 'step4_fail': 0, 'tight_ratio': 1.0, 'tight_case': ((2, 3), 3, 3, 1, 1), 'step3_equal': 167361, 'total_m': 4563648, 'total_cnt': 33505846}
+time 53.6s

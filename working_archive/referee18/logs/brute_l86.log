@@ -1,0 +1,6 @@
+P=15015 l=86 p=17: N(l)=27  min #free in a window of l = 27 (e.g. start 14958)  slack=0
+P=15015 l=85 p=17: N(l)=26  min #free in a window of l = 27 (e.g. start 14958)  slack=1
+P=15015 l=87 p=17: N(l)=27  min #free in a window of l = 28 (e.g. start 14957)  slack=1
+P=1155 l=6 p=13: N(l)=0  min #free in a window of l = 0 (e.g. start 515)  slack=0
+P=1155 l=13 p=13: N(l)=1  min #free in a window of l = 3 (e.g. start 3)  slack=2
+P=210 l=19 p=13: N(l)=3  min #free in a window of l = 2 (e.g. start 200)  slack=-1

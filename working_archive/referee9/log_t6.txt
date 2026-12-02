@@ -1,0 +1,28 @@
+sum 1/p, 3<=p<=23 = 0.9989560132513423  <=1: True
+  with 29 added: 1.033438771872032
+(a) for all primes <=23: True  for all primes <=29: False
+max (pi(q)-5)/q over primes 11<=q<=2e6: 0.22123893805309736 at q = 113  fraction 25/113
+  (beyond 2e6: pi(q)/q < 1.25506/ln q < 0.087)
+  => with n_q/q <= 0.22124, (b) is implied by lambda <= (3/2)(1-max) = 1.16814
+consecutive primes from 2: (b) holds up to b=5 (lambda=1.03333, binding q=5); first failing b=7 | (a) holds up to b=23 (lambda-1/p1=0.99896)
+consecutive primes from 3: (b) holds up to b=31 (lambda=1.06570, binding q=19); first failing b=37 | (a) holds up to b=107 (lambda-1/p1=0.99844)
+consecutive primes from 5: (b) holds up to b=233 (lambda=1.13799, binding q=47); first failing b=239 | (a) holds up to b=337 (lambda-1/p1=0.99833)
+consecutive primes from 7: (b) holds up to b=983 (lambda=1.16273, binding q=113); first failing b=991 | (a) holds up to b=853 (lambda-1/p1=0.99915)
+consecutive primes from 11: (b) holds up to b=3251 (lambda=1.17683, binding q=113); first failing b=3253 | (a) holds up to b=1621 (lambda-1/p1=0.99997)
+consecutive primes from 13: (b) holds up to b=7907 (lambda=1.19019, binding q=113); first failing b=7919 | (a) holds up to b=2971 (lambda-1/p1=0.99969)
+consecutive primes from 17: (b) holds up to b=18503 (lambda=1.20350, binding q=113); first failing b=18517 | (a) holds up to b=4919 (lambda-1/p1=0.99992)
+consecutive primes from 19: (b) holds up to b=38833 (lambda=1.21681, binding q=113); first failing b=38839 | (a) holds up to b=7757 (lambda-1/p1=0.99990)
+consecutive primes from 23: (b) holds up to b=76421 (lambda=1.22613, binding q=199); first failing b=76423 | (a) holds up to b=11657 (lambda-1/p1=0.99996)
+consecutive primes from 29: (b) holds up to b=136943 (lambda=1.23321, binding q=283); first failing b=136949 | (a) holds up to b=16103 (lambda-1/p1=1.00000)
+consecutive primes from 37: (b) holds up to b=354763 (lambda=1.24382, binding q=283); first failing b=354779 | (a) holds up to b=29251 (lambda-1/p1=0.99999)
+consecutive primes from 53: (b) holds up to b=1648987 (lambda=1.26124, binding q=467); first failing b=1649003 | (a) holds up to b=75479 (lambda-1/p1=1.00000)
+consecutive primes from 101: (b) holds up to b=1999993 (lambda=1.13348, binding q=1129); first failing b=None | (a) holds up to b=369979 (lambda-1/p1=1.00000)
+consecutive primes from 211: (b) holds up to b=1999993 (lambda=0.98726, binding q=1627); first failing b=None | (a) holds up to b=1999993 (lambda-1/p1=0.98252)
+consecutive primes from 503: (b) holds up to b=1999993 (lambda=0.83958, binding q=5881); first failing b=None | (a) holds up to b=1999993 (lambda-1/p1=0.83759)
+consecutive primes from 1009: (b) holds up to b=1999993 (lambda=0.73821, binding q=10343); first failing b=None | (a) holds up to b=1999993 (lambda-1/p1=0.73722)
+  exact: primes 11..3229  |P|=453 lambda=1.176523  max_q[(2/3)(lam-1/q)+n_q/q]=0.99968806 at q=113  -> (b) True
+  exact: primes 11..3251  |P|=454 lambda=1.176831  max_q[(2/3)(lam-1/q)+n_q/q]=0.99989313 at q=113  -> (b) True
+  exact: primes 11..3253  |P|=455 lambda=1.177138  max_q[(2/3)(lam-1/q)+n_q/q]=1.00009806 at q=113  -> (b) False
+  exact: primes 11..3257  |P|=456 lambda=1.177445  max_q[(2/3)(lam-1/q)+n_q/q]=1.00030275 at q=113  -> (b) False
+Poisson: P(X>=2) >= P(X=0) iff lambda >= 1.1461932206205825
+Poisson: E[(t-1)(4-t)/2 ; t>=1] >= 0 iff lambda <= 2.556929085522148

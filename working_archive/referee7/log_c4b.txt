@@ -1,0 +1,3 @@
+T4b (Step 4 relaxed, non-vacuous): {'windows': 36233, 'pairs': 666888, 'pairs_adj_f0': 1269, 'engineered': 18089, 'maxY_adj': 1, 'maxX_adj': 1}
+   examples (M, x, delta, y adjacent to f0): [(1373, 12533, 104, 1331, 'N(k0) subset H: False'), (1406, 238624, 104, 1331, 'N(k0) subset H: False'), (1383, 137727, 104, 1331, 'N(k0) subset H: False'), (1359, 213456, 104, 1331, 'N(k0) subset H: False'), (1362, 137101, 104, 1331, 'N(k0) subset H: False'), (1365, 162947, 104, 1331, 'N(k0) subset H: False')]
+   largest closure in an adjacent configuration (M,x,delta,y,Y,X): (1373, 12533, 104, 1331, [1331], [1331])

@@ -1,0 +1,4 @@
+mode struct elapsed 16.4 s
+('near0',) windows 118500 K-unsaturated 0 inconclusive 0 violators 0 max|K| 96 unsat examples []
+('zero',) windows 406350 K-unsaturated 0 inconclusive 0 violators 0 max|K| 82 unsat examples []
+TOTAL windows 524850 K-unsaturated 0 inconclusive 0 violators 0

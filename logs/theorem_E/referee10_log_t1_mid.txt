@@ -1,0 +1,1 @@
+mid 0 {'cases': 40740, 'sets': 679, 'viol_D': 0, 'viol_E': 0, 'tight_D': 9855, 'tight_E': 388, 'viol_LU': 0, 'min_slack_D': 0, 'min_delta': 0, 'maxN': 3999930, 'maxM': 2999} time 94.0

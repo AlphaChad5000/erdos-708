@@ -1,0 +1,18 @@
+exhaustive part: every window position modulo the period
+p= 2: all L <= 400 (planned 400), positions     399, (M) failures 0, literal cross-checks 0 (mismatches 0), 0.0 s
+p= 3: all L <= 520 (planned 600), positions   33919, (M) failures 0, literal cross-checks 235 (mismatches 0), 1.1 s
+p=29: all L <= 260 (planned 260), positions   40629, (M) failures 0, literal cross-checks 210 (mismatches 0), 0.3 s
+p=31: all L <= 278 (planned 278), positions   43431, (M) failures 0, literal cross-checks 221 (mismatches 0), 0.3 s
+p=37: all L <= 300 (planned 300), positions   24957, (M) failures 0, literal cross-checks 133 (mismatches 0), 0.2 s
+p=41: all L <= 300 (planned 300), positions   11661, (M) failures 0, literal cross-checks 51 (mismatches 0), 0.1 s
+p=23: all L <= 252 (planned 252), positions  148143, (M) failures 0, literal cross-checks 704 (mismatches 0), 1.2 s
+p=11: all L <= 274 (planned 274), positions  708411, (M) failures 0, literal cross-checks 3632 (mismatches 0), 7.5 s
+p=17: all L <= 220 (planned 220), positions 1051977, (M) failures 0, literal cross-checks 5269 (mismatches 0), 9.0 s
+p=19: all L <= 246 (planned 246), positions 1175739, (M) failures 0, literal cross-checks 5926 (mismatches 0), 10.9 s
+p= 5: all L <= 490 (planned 600), positions  752589, (M) failures 0, literal cross-checks 3938 (mismatches 0), 28.3 s
+p=13: all L <= 207 (planned 207), positions 1885533, (M) failures 0, literal cross-checks 9347 (mismatches 0), 14.7 s
+p= 7: all L <= 291 (planned 300), positions 1962447, (M) failures 0, literal cross-checks 9868 (mismatches 0), 30.6 s
+exhaustive total: positions 7839835, (M) failures 0
+random part: larger L, random positions
+random instances 15010, (M) failures 0
+elapsed 130.0 s

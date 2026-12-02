@@ -1,0 +1,7 @@
+M=1000 fam=hs obj=lr best objective=0.6106 (LHS=977.00 RHS=1600.00 Delta=623.00 GAIN=671.00 LHS/RHS=0.611) support=71 (weight-1 primes 65, fractional 6) start=hs starts=6
+M=1000 fam=band01 obj=lr best objective=0.6121 (LHS=1005.00 RHS=1642.00 Delta=637.00 GAIN=697.00 LHS/RHS=0.612) support=63 (weight-1 primes 27, fractional 36) start=band01 starts=6
+M=3000 fam=hs obj=lr best objective=0.6263 (LHS=3337.50 RHS=5328.50 Delta=1991.00 GAIN=2124.00 LHS/RHS=0.626) support=167 (weight-1 primes 156, fractional 11) start=hs starts=6
+M=10000 fam=hs obj=lr best objective=0.6396 (LHS=12420.50 RHS=19419.00 Delta=6998.50 GAIN=7407.00 LHS/RHS=0.640) support=507 (weight-1 primes 494, fractional 13) start=hs starts=6
+s=6
+M=10000 fam=mix obj=lr best objective=0.6413 (LHS=12531.39 RHS=19542.05 Delta=7010.66 GAIN=7488.31 LHS/RHS=0.641) support=425 (weight-1 primes 159, fractional 266) start=ramp starts=6
+=6

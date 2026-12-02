@@ -1,0 +1,13 @@
+family F11 (full): 206 jobs, M from 143 to 1847, seed 708
+  windows tested: 37054850   of which tight structure: 352460
+  greedy matching of K failed (decided exactly instead): 1023 ; K not fully matchable: 0 ; max |K|: 103
+  VIOLATORS (|N(X)| < |X|, |N(X)| <= 23): 0
+  subsample: 3286 windows re-done with the author's independent matching code; disagreements: 0
+  exact minimum surplus on the subsample (kind:surplus -> windows); searches cut by the state limit: 0
+     any:1      606
+     any:2      790
+     any:3      252
+     tight:1    608
+     tight:2    782
+     tight:3    248
+  time 595 s, 5 processes

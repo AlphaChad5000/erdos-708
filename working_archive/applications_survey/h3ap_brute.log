@@ -1,0 +1,6 @@
+k=8 N=30 max distinct 3-AP differences = 8 at (0, 2, 4, 5, 8, 9, 10, 16)
+k=9 N=27 max distinct 3-AP differences = 10 at (0, 2, 7, 10, 12, 13, 14, 18, 24)
+
+real	0m15.256s
+user	0m0.105s
+sys	0m0.030s

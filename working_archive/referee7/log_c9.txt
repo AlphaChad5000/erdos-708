@@ -1,0 +1,4 @@
+max over connected closed X with |N(X)|<=23 of |X|-|N(X)|: histogram over 21611 windows (0 capped): {-3: 2982, -2: 10096, -1: 8533}
+   surplus -1 example (M, x, X, |N(X)|): (38, -31, [32], 2)
+   surplus -2 example (M, x, X, |N(X)|): (49, 69, [32, 48], 4)
+   surplus -3 example (M, x, X, |N(X)|): (63, -17, [32, 48], 5)

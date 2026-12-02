@@ -1,0 +1,12 @@
+p=23 L=10000 t=23 X=432: min H=692 S=0 A=971 D=692 E/A=0.2873 (centred -0.2770) | worst over all X: E/A=0.2850 at X=429, min D=695 at X=429 | starts 97
+p=23 L=10000 t=28.75 X=350: min H=801 S=26 A=997 D=775 E/A=0.2227 (centred -0.2698) | worst over all X: E/A=0.2685 at X=429, min D=711 at X=429 | starts 84
+p=23 L=10000 t=36.8 X=272: min H=951 S=93 A=1023 D=858 E/A=0.1613 (centred -0.2229) | worst over all X: E/A=0.2284 at X=429, min D=750 at X=429 | starts 81
+p=23 L=10000 t=57.5 X=175: min H=1269 S=312 A=1061 D=957 E/A=0.0980 (centred -0.0745) | worst over all X: E/A=0.1459 at X=399, min D=837 at X=399 | starts 82
+p=23 L=10000 t=92 X=108: min H=1714 S=690 A=1093 D=1024 E/A=0.0631 (centred 0.0393) | worst over all X: E/A=0.0812 at X=384, min D=905 at X=384 | starts 89
+p=23 L=10000 t=184 X=54: min H=2422 S=1410 A=1124 D=1012 E/A=0.0996 (centred 0.0925) | worst over all X: E/A=0.1011 at X=49, min D=1011 at X=60 | starts 93
+p=23 L=10000 t=460 X=22: min H=3623 S=2556 A=1147 D=1067 E/A=0.0697 (centred 0.0636) | worst over all X: E/A=0.0705 at X=39, min D=1054 at X=39 | starts 88
+p=23 L=10000 t=1000 X=10: min H=4963 S=3857 A=1159 D=1106 E/A=0.0457 (centred 0.0035) | worst over all X: E/A=0.0492 at X=11, min D=994 at X=429 | starts 91
+p=23 L=10000 t=1380 X=7: min H=5539 S=4426 A=1162 D=1113 E/A=0.0422 (centred -0.0052) | worst over all X: E/A=0.0422 at X=8, min D=996 at X=429 | starts 101
+p=23 L=10000 t=3000 X=3: min H=6848 S=5705 A=1166 D=1143 E/A=0.0197 (centred -0.0129) | worst over all X: E/A=0.0432 at X=429, min D=930 at X=429 | starts 125
+p=23 L=10000 t=4600 X=2: min H=7418 S=6271 A=1167 D=1147 E/A=0.0171 (centred -0.0103) | worst over all X: E/A=0.0679 at X=429, min D=906 at X=429 | starts 132
+p=23 L=10000 best rho'=0.1311 deficit=0 (start hs_prod__t4600) U={'S': 54, 'A': 38, 'H': 677, 'D': 623, 'E': -585, 'A_low': 717} gens(first)=[289, 304, 306, 315, 320, 323, 336, 338, 340, 342, 343, 350] analyses=562

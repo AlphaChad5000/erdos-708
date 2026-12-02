@@ -1,0 +1,79 @@
+    332s done (0): hs_search.py 83 30000 83,103.75,132.8,207.5,332,664,1000,1660,3000,4980,10000 30 83090 logs/hs_prod_83_30000.jsonl
+    333s done (0): hs_search.py 113 30000 113,141.25,180.8,282.5,452,904,1000,2260,3000,6780,10000 30 113090 logs/hs_prod_113_30000.jsonl
+    333s done (0): hs_search.py 151 30000 151,188.75,241.6,377.5,604,1000,1208,3000,3020,9060,10000 30 151090 logs/hs_prod_151_30000.jsonl
+    362s done (0): hs_search.py 61 30000 61,76.25,97.6,152.5,244,488,1000,1220,3000,3660,10000,12200 30 61090 logs/hs_prod_61_30000.jsonl
+    667s done (0): hs_search.py 199 30000 199,248.75,318.4,497.5,796,1000,1592,3000,3980,10000,11940 30 199090 logs/hs_prod_199_30000.jsonl
+    756s done (0): hs_search.py 23 100000 23,36.8,184,460,1000,1380,3000 60 23300 logs/hs_prod_23_100000.jsonl
+    757s done (0): hs_search.py 47 100000 47,75.2,376,940,1000,2820,3000 60 47300 logs/hs_prod_47_100000.jsonl
+    788s done (0): hs_search.py 113 100000 113,180.8,904,1000,2260,3000,6780 60 113300 logs/hs_prod_113_100000.jsonl
+    911s done (0): mc_search.py 23 3000 120 784 logs/mc_prod_23_3000.jsonl logs/hs_prod_23_3000.jsonl
+   1033s done (0): mc_search.py 29 3000 120 970 logs/mc_prod_29_3000.jsonl logs/hs_prod_29_3000.jsonl
+   1095s done (0): hs_search.py 199 100000 199,318.4,1000,1592,3000,3980,11940 60 199300 logs/hs_prod_199_100000.jsonl
+   1157s done (0): mc_search.py 37 3000 120 1218 logs/mc_prod_37_3000.jsonl logs/hs_prod_37_3000.jsonl
+   1217s done (0): mc_search.py 47 3000 120 1528 logs/mc_prod_47_3000.jsonl logs/hs_prod_47_3000.jsonl
+   1243s done (0): hs_search.py 23 300000 23,184,460,1380 120 23900 logs/hs_big_23_300000.jsonl
+   1246s done (0): hs_search.py 47 300000 47,376,940,2820 120 47900 logs/hs_big_47_300000.jsonl
+   1279s done (0): mc_search.py 61 3000 120 1962 logs/mc_prod_61_3000.jsonl logs/hs_prod_61_3000.jsonl
+   1339s done (0): mc_search.py 83 3000 120 2644 logs/mc_prod_83_3000.jsonl logs/hs_prod_83_3000.jsonl
+   1365s done (0): mc_search.py 113 3000 120 3574 logs/mc_prod_113_3000.jsonl logs/hs_prod_113_3000.jsonl
+   1368s done (0): mc_search.py 151 3000 120 4752 logs/mc_prod_151_3000.jsonl logs/hs_prod_151_3000.jsonl
+   1401s done (0): mc_search.py 199 3000 120 6240 logs/mc_prod_199_3000.jsonl logs/hs_prod_199_3000.jsonl
+   1521s done (0): mc_search.py 23 10000 180 714 logs/mc_prod_23_10000.jsonl logs/hs_prod_23_10000.jsonl
+   1547s done (0): mc_search.py 29 10000 180 900 logs/mc_prod_29_10000.jsonl logs/hs_prod_29_10000.jsonl
+   1551s done (0): mc_search.py 37 10000 180 1148 logs/mc_prod_37_10000.jsonl logs/hs_prod_37_10000.jsonl
+   1583s done (0): mc_search.py 47 10000 180 1458 logs/mc_prod_47_10000.jsonl logs/hs_prod_47_10000.jsonl
+   1704s done (0): mc_search.py 61 10000 180 1892 logs/mc_prod_61_10000.jsonl logs/hs_prod_61_10000.jsonl
+   1730s done (0): mc_search.py 83 10000 180 2574 logs/mc_prod_83_10000.jsonl logs/hs_prod_83_10000.jsonl
+   1734s done (0): mc_search.py 113 10000 180 3504 logs/mc_prod_113_10000.jsonl logs/hs_prod_113_10000.jsonl
+   1766s done (0): mc_search.py 151 10000 180 4682 logs/mc_prod_151_10000.jsonl logs/hs_prod_151_10000.jsonl
+   1887s done (0): mc_search.py 199 10000 180 6170 logs/mc_prod_199_10000.jsonl logs/hs_prod_199_10000.jsonl
+   2009s done (0): mc_search.py 13 3000 120 474 logs/mc_proved_13_3000.jsonl
+   2132s done (0): mc_search.py 23 30000 400 720 logs/mc_prod_23_30000.jsonl logs/hs_prod_23_30000.jsonl
+   2136s done (0): mc_search.py 61 30000 400 1898 logs/mc_prod_61_30000.jsonl logs/hs_prod_61_30000.jsonl
+   2172s done (0): mc_search.py 199 30000 400 6176 logs/mc_prod_199_30000.jsonl logs/hs_prod_199_30000.jsonl
+   2211s done (0): mc_search.py 13 10000 200 404 logs/mc_proved_13_10000.jsonl
+   2254s done (0): mc_search.py 17 3000 120 598 logs/mc_proved_17_3000.jsonl
+   2294s done (0): mc_search.py 19 3000 120 660 logs/mc_proved_19_3000.jsonl
+   2338s done (0): mc_search.py 17 10000 200 528 logs/mc_proved_17_10000.jsonl
+   2356s done (0): h2_search.py 1000 hs 60 32 logs/h2_prod_1000_hs_gain.jsonl gain
+   2400s done (0): h2_search.py 1000 half 60 34 logs/h2_prod_1000_half_gain.jsonl gain
+   2413s done (0): mc_search.py 19 10000 200 590 logs/mc_proved_19_10000.jsonl
+   2418s done (0): h2_search.py 1000 onetiny 60 37 logs/h2_prod_1000_onetiny_gain.jsonl gain
+   2462s done (0): h2_search.py 1000 rand 60 34 logs/h2_prod_1000_rand_gain.jsonl gain
+   2475s done (0): h2_search.py 1000 band 60 34 logs/h2_prod_1000_band_gain.jsonl gain
+   2480s done (0): h2_search.py 1000 ramp 60 34 logs/h2_prod_1000_ramp_gain.jsonl gain
+   2501s done (0): control_jacobsthal.py 20 logs/control_jacobsthal.log
+   2524s done (0): h2_search.py 1000 band01 60 36 logs/h2_prod_1000_band01_gain.jsonl gain
+   2567s done (0): h2_search.py 3000 hs 90 92 logs/h2_prod_3000_hs_gain.jsonl gain
+   2572s done (0): h2_search.py 3000 half 90 94 logs/h2_prod_3000_half_gain.jsonl gain
+   2593s done (0): h2_search.py 3000 onetiny 90 97 logs/h2_prod_3000_onetiny_gain.jsonl gain
+   2616s done (0): h2_search.py 3000 rand 90 94 logs/h2_prod_3000_rand_gain.jsonl gain
+   2659s done (0): h2_search.py 3000 band 90 94 logs/h2_prod_3000_band_gain.jsonl gain
+   2664s done (0): h2_search.py 3000 ramp 90 94 logs/h2_prod_3000_ramp_gain.jsonl gain
+   2685s done (0): h2_search.py 3000 band01 90 96 logs/h2_prod_3000_band01_gain.jsonl gain
+   2769s done (0): h2_search.py 10000 hs 150 11 logs/h2_prod_10000_hs_gain.jsonl gain
+   2811s done (0): h2_search.py 10000 half 150 13 logs/h2_prod_10000_half_gain.jsonl gain
+   2816s done (0): h2_search.py 10000 onetiny 150 16 logs/h2_prod_10000_onetiny_gain.jsonl gain
+   2837s done (0): h2_search.py 10000 rand 150 13 logs/h2_prod_10000_rand_gain.jsonl gain
+   2922s done (0): h2_search.py 10000 band 150 13 logs/h2_prod_10000_band_gain.jsonl gain
+   2964s done (0): h2_search.py 10000 ramp 150 13 logs/h2_prod_10000_ramp_gain.jsonl gain
+   2969s done (0): h2_search.py 10000 band01 150 15 logs/h2_prod_10000_band01_gain.jsonl gain
+   3143s done (0): h2_search.py 30000 hs 300 29 logs/h2_prod_30000_hs_gain.jsonl gain
+   3224s done (0): h2_search.py 30000 half 300 31 logs/h2_prod_30000_half_gain.jsonl gain
+   3268s done (0): h2_search.py 30000 onetiny 300 34 logs/h2_prod_30000_onetiny_gain.jsonl gain
+   3271s done (0): h2_search.py 30000 rand 300 31 logs/h2_prod_30000_rand_gain.jsonl gain
+   3333s done (0): h2_search.py 1000 hs 60 23 logs/h2_prod_1000_hs_lr.jsonl lr
+   3395s done (0): h2_search.py 1000 band01 60 27 logs/h2_prod_1000_band01_lr.jsonl lr
+   3446s done (0): h2_search.py 30000 band 300 31 logs/h2_prod_30000_band_gain.jsonl gain
+   3457s done (0): h2_search.py 1000 mix 60 24 logs/h2_prod_1000_mix_lr.jsonl lr
+   3526s done (0): h2_search.py 30000 ramp 300 31 logs/h2_prod_30000_ramp_gain.jsonl gain
+   3538s done (0): h2_search.py 3000 hs 90 65 logs/h2_prod_3000_hs_lr.jsonl lr
+   3549s done (0): h2_search.py 3000 band01 90 69 logs/h2_prod_3000_band01_lr.jsonl lr
+   3571s done (0): h2_search.py 30000 band01 300 33 logs/h2_prod_30000_band01_gain.jsonl gain
+   3618s done (0): h2_search.py 3000 mix 90 66 logs/h2_prod_3000_mix_lr.jsonl lr
+   3690s done (0): h2_search.py 10000 hs 150 34 logs/h2_prod_10000_hs_lr.jsonl lr
+   3702s done (0): h2_search.py 10000 band01 150 38 logs/h2_prod_10000_band01_lr.jsonl lr
+   3723s done (0): h2_search.py 10000 mix 150 35 logs/h2_prod_10000_mix_lr.jsonl lr
+   4106s done (0): hs_search.py 23 1000000 23,184 240 777 logs/hs_big_23_1000000.jsonl
+   4183s done (0): hs_search.py 47 1000000 47,376 240 778 logs/hs_big_47_1000000.jsonl
+all done 4184s

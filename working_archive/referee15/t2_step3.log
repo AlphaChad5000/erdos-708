@@ -1,0 +1,9 @@
+instances: 78190 (all subsets of primes<=31 x 36 lengths: 73692)
+(A),(B): bad instances: 0  images built: 1056038
+   instances with sum m_a > 0: 67778 ; among them equality: 0
+   smallest #{k<=L: P+(k) in H} - sum m_a (slack, H, L, sum m_a, count): (1, (2, 3), 3, 1, 2)
+   smallest ratio count / sum m_a: (1.3333333333333333, (11, 13, 17, 19), 20, 3, 4)
+   number of (instance, a) with m_a > #{k<=L: P+(k)=a} (per-a statement, claimed by the proof): 0
+time 54.5s
+(C) [C3] on every window position: sets Q: 812  pairs (Q,l): 324800  violations: 0  equality cases: 33683  smallest slack: (0, 1, (2,))
+time 344.7s

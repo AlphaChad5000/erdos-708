@@ -1,0 +1,15 @@
+entries built: 4034209 entries for n <= 1110000 (0.5s)
+[0] 2s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.1794 A 0.6667 B 0.3416
+[20] 12s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.2921 A 0.6667 B 0.4286
+[40] 23s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+[60] 32s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+[80] 44s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+[100] 54s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+[120] 66s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+[140] 78s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+[160] 89s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+[180] 100s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+[200] 111s {'star_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0} star ratio 0.3333 A 0.6667 B 0.4286
+result: {'weights': 210, 'windows': 4263000000, 'star_fail': 0, 'bound_fail': 0, 'A_fail': 0, 'B_fail': 0, 'c2_fail': 0, 'c2_checked': 1050, 'star_min_slack': np.float64(0.0), 'star_max_ratio': np.float64(0.3333333333333333), 'A_max_ratio': np.float64(0.6666666666666666), 'B_max_ratio': np.float64(0.42857142857142855), 'AB_checks': 12281400000}
+worst: {'star': ('near_half', 8, 1002260, np.float64(1.0), np.float64(3.0)), 'A_max_ratio': ('uniform', 12, 2, 1000000, np.float64(1.2317619323730469), np.float64(1.8476428985595703)), 'B_max_ratio': ('step', 42, 3, 1000000, np.float64(3.0), np.float64(7.0))}
+time 116.3s

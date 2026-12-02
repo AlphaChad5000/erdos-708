@@ -1,0 +1,16 @@
+every window position, 10 <= L <= 100, 5 <= p <= L/2: 51044 windows, 37s
+  small     failures 0  first None
+  large     failures 0  first None
+  fewfut    failures 0  first None
+  futdem    failures 0  first None
+  maxfut    failures 0  first None
+  prot      failures 0  first None
+  manyfut   failures 0  first None
+  maxdem    failures 0  first None
+  random    failures 0  first None
+  minfut    failures 0  first None
+  exlarge   failures 0  first None
+  exmany    failures 0  first None
+  exdem     failures 0  first None
+  exrandom  failures 0  first None
+  windows where (M) itself failed: 0

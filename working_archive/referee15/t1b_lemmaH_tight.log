@@ -1,0 +1,8 @@
+sets H: 4573 (all subsets of primes<=43 with product<=3e6: 4073 )
+pairs (H,L): 4388400  window positions: 2129704362000  violations: 0
+pairs with R_stated>0: 3176371  equality minwin=R_stated there: 0
+  smallest minwin-R_stated with R_stated>0: (slack, L, minwin, R_stated, H) (2, 6, 3, 1, (2,))
+  smallest minwin/R_stated with R_stated>0: (1.0169491525423728, 1200, 600, 590, (2,))
+equality minwin = R_step4 with R_step4>0: 0  smallest slack there: (2, 6, 3, 1, (2, 5, 11, 17, 37, 43))
+equality minwin = R_step2 (bound of Steps 1+2): 1003289
+time 2222.5s

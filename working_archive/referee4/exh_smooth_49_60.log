@@ -1,0 +1,13 @@
+mode=smooth M=49 |set|=28 windows=11642400 greedy-fallbacks=100170 FAILURES=0 [] time=41.6s
+mode=smooth M=50 |set|=29 windows=11642400 greedy-fallbacks=146916 FAILURES=0 [] time=41.8s
+mode=smooth M=51 |set|=29 windows=11642400 greedy-fallbacks=60732 FAILURES=0 [] time=93.9s
+mode=smooth M=52 |set|=29 windows=11642400 greedy-fallbacks=13566 FAILURES=0 [] time=83.2s
+mode=smooth M=53 |set|=29 windows=11642400 greedy-fallbacks=6048 FAILURES=0 [] time=29.9s
+mode=smooth M=54 |set|=30 windows=11642400 greedy-fallbacks=84714 FAILURES=0 [] time=71.7s
+mode=smooth M=55 |set|=31 windows=11642400 greedy-fallbacks=122976 FAILURES=0 [] time=139.6s
+mode=smooth M=56 |set|=32 windows=11642400 greedy-fallbacks=193060 FAILURES=0 [] time=149.8s
+mode=smooth M=57 |set|=32 windows=11642400 greedy-fallbacks=118622 FAILURES=0 [] time=122.9s
+mode=smooth M=58 |set|=32 windows=11642400 greedy-fallbacks=60438 FAILURES=0 [] time=77.7s
+mode=smooth M=59 |set|=32 windows=11642400 greedy-fallbacks=30898 FAILURES=0 [] time=63.2s
+mode=smooth M=60 |set|=33 windows=11642400 greedy-fallbacks=42616 FAILURES=0 [] time=65.3s
+total windows 139708800

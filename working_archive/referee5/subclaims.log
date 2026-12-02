@@ -1,0 +1,61 @@
+== Step 3: |A(d) u A(d')| >= 18 whenever d < d', 13 d' <= M (all x) ==
+  cases (d,d',M): 19579  minimum of |A(d) u A(d')|: 25
+== Case B: a prime p | delta, p != 13 forces p - 1 extra elements ==
+  p=2: min over runs of 13p..18p-1 integers of #(p|m or 13|m) = 14   (need <= 17 to survive; draft says impossible for p >= 7)
+  p=3: min over runs of 13p..18p-1 integers of #(p|m or 13|m) = 15   (need <= 17 to survive; draft says impossible for p >= 7)
+  p=5: min over runs of 13p..18p-1 integers of #(p|m or 13|m) = 17   (need <= 17 to survive; draft says impossible for p >= 7)
+  p=7: min over runs of 13p..18p-1 integers of #(p|m or 13|m) = 19   (need <= 17 to survive; draft says impossible for p >= 7)
+  p=11: min over runs of 13p..18p-1 integers of #(p|m or 13|m) = 23   (need <= 17 to survive; draft says impossible for p >= 7)
+  p=17: min over runs of 13p..18p-1 integers of #(p|m or 13|m) = 29   (need <= 17 to survive; draft says impossible for p >= 7)
+== Case B (i): 5 | delta; scaled by delta/5: multiples of 5 (delta) or 7 (7delta/5) ==
+  min over runs of 65..89 integers of #(5|m or 7|m): 20 (contradiction needs >= 18)
+  same with 13 added: 23
+== Case B (ii): 3 | delta; scaled by u = delta/3: multiples of 3, 7, 11, 13 ==
+  run length 39 min #: 18
+  run length 40 min #: 18
+  run length 41 min #: 19
+  run length 42 min #: 20
+  run length 43 min #: 20
+  run length 44 min #: 20
+  run length 45 min #: 21
+  run length 46 min #: 21
+  run length 47 min #: 21
+  run length 48 min #: 22
+  run length 49 min #: 22
+  run length 50 min #: 22
+  run length 51 min #: 23
+  run length 52 min #: 24
+  run length 53 min #: 25
+  without the 13u facet (only 3,7,11): 17
+== Case B (iii): delta = 2^a; scaled by delta/2: multiples of 2, 3, 5 ==
+  run length 26 min #: 18
+  run length 27 min #: 19
+  run length 28 min #: 20
+  run length 29 min #: 21
+  run length 30 min #: 22
+  run length 31 min #: 22
+  run length 32 min #: 23
+  run length 33 min #: 23
+  run length 34 min #: 24
+  run length 35 min #: 25
+  only 2 and 3: 17
+== (ii) index patterns: 5 consecutive t with exactly 3 non-multiples of 3 ==
+  patterns (t0 mod 3, offsets of non-multiples): [(0, (1, 2, 4)), (2, (0, 2, 3))]
+  draft claims only t0 = 0 mod 3 with offsets (1,2,4)
+  pairwise index differences over all patterns: [1, 2, 3]
+  6 consecutive t: non-multiples of 3 = [4, 4, 4]
+  3 consecutive t with exactly 2 non-multiples: index gap in [1, 2]
+  4 consecutive t with exactly 2 non-multiples: index gap in [1]
+== (ii) final arithmetic ==
+  triples (|a-c|,|b-c|,|a-b|)/u with one the sum of the other two: []
+== (ii) counts of multiples of 7u, 11u, 13u when 13 delta <= M < 14 delta ==
+  counts 5-6 / 3-4 / 3-4 confirmed for u < 60: True
+== Case A count of powers of 2 in (2M/(eps+2), M] ==
+  eps=1: max count = 1 (draft: 1)
+  eps=2: max count = 1 (draft: 1)
+  eps=3: max count = 2 (draft: 2)
+  eps=4: max count = 2 (draft: 2)
+== Case A (*) : 13 | delta, 13 !| d: A(d) with >= 2 multiples of delta has >= 12 non-multiples between ==
+  spacing of multiples of delta among multiples of d is >= 13: True
+== proxy principle bookkeeping: P+(q delta) = q and q delta / q = delta ==
+  ok: True

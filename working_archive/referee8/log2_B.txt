@@ -1,0 +1,14 @@
+part B: run minima for 256 sets R inside primes<=19, L<=150: 16.3s
+part B: sets with >=3 primes inside primes<=23: 466; pairs with a prime between: 2815
+  sets with some pair sigma<tau possible (L<=150): 1 ; failing pairs: 3
+  failing pairs in THIN sets: 0 ; failing pairs satisfying the remark's weaker condition: 0
+  smallest sum 1/p among failing sets: 1.49896 = 334406399/223092870  P=[2, 3, 5, 7, 11, 13, 17, 19, 23] pair (q,p)=(11,23) L=19 M=4807 min sigma=2 tau=3
+  smallest remark-sum (r in P, r<p, r!=q) among failing pairs: 1.36457  P=[2, 3, 5, 7, 11, 13, 17, 19, 23] pair=(11,23) L=19 M=4807
+  smallest M with a failing pair: M=4807 P=[2, 3, 5, 7, 11, 13, 17, 19, 23] pair=(11,23) L=19 min sigma=2 tau=3
+   raw check P=[2, 3, 5, 7, 11, 13, 17, 19, 23] lam=1.4990 (q,p)=(11,23) M=4807 x=50347: sigma=2 tau=3 (predicted 2,3)  D_Omega(window)=2850
+   raw check P=[2, 3, 5, 7, 11, 13, 17, 19, 23] lam=1.4990 (q,p)=(13,23) M=5681 x=59501: sigma=1 tau=2 (predicted 1,2)  D_Omega(window)=3368
+   raw check P=[2, 3, 5, 7, 11, 13, 17, 19, 23] lam=1.4990 (q,p)=(17,23) M=7429 x=3690649: sigma=0 tau=1 (predicted 0,1)  D_Omega(window)=4406
+   raw check P=[2, 3, 5, 7, 11, 13, 17, 19, 23] lam=1.4990 (q,p)=(11,23) M=4807 x=50347: sigma=2 tau=3 (predicted 2,3)  D_Omega(window)=2850
+   raw check P=[2, 3, 5, 7, 11, 13, 17, 19, 23] lam=1.4990 (q,p)=(13,23) M=5681 x=59501: sigma=1 tau=2 (predicted 1,2)  D_Omega(window)=3368
+   raw check P=[2, 3, 5, 7, 11, 13, 17, 19, 23] lam=1.4990 (q,p)=(17,23) M=7429 x=3690649: sigma=0 tau=1 (predicted 0,1)  D_Omega(window)=4406
+part B done 16.5s

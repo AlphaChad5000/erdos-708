@@ -1,0 +1,3 @@
+greedy replay: {'stuck': (6, 21, 22), 'unserved_gm': 1, 'first_fail_gm': 6}
+explicit (M) assignment: {'flow': 457, 'assigned': 457, 'sources': 457, 'divisible': True, 'injective': True, 'in_window': True}
+{'classes': 30, 'demand': 457, 'greedy_fail': (6, 21, 22), 'matched': 457}

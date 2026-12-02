@@ -1,0 +1,13 @@
+Step 6 (r=11): delta=11u, N=13, E = A(13u) minus L with 10 elements (h=23).  Closable k:
+  u=1: structured (M, x mod 143u) pairs: 638 ; closable k = [121, 128, 143] ; allowed by the proof: [121, 128, 143] ; subset: True
+  u=2: structured (M, x mod 143u) pairs: 2409 ; closable k = [256] ; allowed by the proof: [242, 256, 286] ; subset: True
+  u=3: structured (M, x mod 143u) pairs: 5313 ; closable k = [] ; allowed by the proof: [363, 384, 429] ; subset: True
+  min |A(11) u A(13)| over windows with exactly 13 multiples of 11 and M>=143: 23
+Step 6 (r=7): min |A(7) u A(11) u A(13)| over windows with exactly 13 multiples of 7 and M>=91 (scaled u=1): 24
+   u=2: min union = 24
+   u=3: min union = 24
+   u=5: min union = 24
+Step 4 (eps=10): delta = 13D, N=13, E = A(d1) minus L (10 elements), |A(d1)|=11, 11 d1 <= M < 12 d1.
+  delta=13: max #closable 11-smooth y = 8 (proof's bound 13; a violator needs 23) at (M, d1, Y, non-smooth closable) = (176, 16, [32, 64, 96, 112, 128, 144, 160, 176], [169]) ; all inside the proof's list: True
+  delta=26: max #closable 11-smooth y = 8 (proof's bound 13; a violator needs 23) at (M, d1, Y, non-smooth closable) = (352, 32, [64, 128, 192, 224, 256, 288, 320, 352], []) ; all inside the proof's list: True
+time 188.0

@@ -1,0 +1,59 @@
+mode B instances (p, z, order): 2016
+  ... 200 instances, 39s
+  ... 400 instances, 80s
+  ... 600 instances, 123s
+  ... 800 instances, 189s
+  ... 1000 instances, 274s
+  ... 1200 instances, 355s
+  ... 1400 instances, 451s
+  ... 1600 instances, 560s
+  ... 1800 instances, 700s
+  ... 2000 instances, 862s
+instances x theta with at least one core: 23082
+CLAIMED (a),(b),(c),(d): failures: 0
+  (c) per-core window bound: checks (core, L) with positive bound: 4951207  equality: 2968649  tightest (slack, theta, n, L, inst): (0, 0, 3, 9, (13, (7, 7, 7, 7, 7), 2))
+  (d) union window bound: checks: 1731150  equality (bound>0): 84873  tightest (slack, theta, L, minwin, bound, inst): (0, 0, 2, 1, 1, (13, (6, 6, 6, 6, 6), 0))
+  theta-instances in which the windows tested cover every position: for the C_n: 354  for (H4): 1929
+UNCLAIMED (star): pairs (instance-theta, L) tested: 461640000  failures: 389225  instances with a failure: 79  equality cases: 502110  smallest ratio rhs/lhs (ratio, theta, L, lhs, rhs, inst): (0.9094269870609981, 1, 1672, 1082, 984, (97, (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1))
+   (star) fails: inst (p, z*12, tie)=(29, (7, 7, 7, 7, 7, 7, 7, 7, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 124, 79, 78, 57, -1, 124), (8, 124, 79, 78, 57, -1, 124), (9, 124, 79, 78, 57, -1, 124)]
+   (star) fails: inst (p, z*12, tie)=(29, (1, 1, 1, 1, 1, 1, 1, 1, 1), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(1, 124, 79, 78, 57, -1, 124)]
+   (star) fails: inst (p, z*12, tie)=(29, (6, 6, 6, 6, 6, 6, 6, 6, 6), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(6, 124, 79, 78, 57, -1, 124), (7, 124, 79, 78, 57, -1, 124), (8, 124, 79, 78, 57, -1, 124)]
+   (star) fails: inst (p, z*12, tie)=(29, (4, 4, 4, 4, 4, 4, 4, 4, 4), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(4, 124, 79, 78, 57, -1, 124), (5, 124, 79, 78, 57, -1, 124), (6, 124, 79, 78, 57, -1, 124)]
+   (star) fails: inst (p, z*12, tie)=(29, (5, 5, 5, 5, 5, 5, 5, 5, 5), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(5, 124, 79, 78, 57, -1, 124), (6, 124, 79, 78, 57, -1, 124), (7, 124, 79, 78, 57, -1, 124)]
+   (star) fails: inst (p, z*12, tie)=(29, (3, 3, 3, 3, 3, 3, 3, 3, 3), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(3, 124, 79, 78, 57, -1, 124), (4, 124, 79, 78, 57, -1, 124), (5, 124, 79, 78, 57, -1, 124)]
+   (star) fails: inst (p, z*12, tie)=(31, (7, 7, 7, 7, 7, 7, 7, 7, 7, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 124, 82, 81, 130, -4, 222), (8, 124, 82, 81, 130, -4, 222), (9, 124, 82, 81, 130, -4, 222)]
+   (star) fails: inst (p, z*12, tie)=(31, (1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(1, 124, 82, 81, 130, -4, 222)]
+   (star) fails: inst (p, z*12, tie)=(31, (6, 6, 6, 6, 6, 6, 6, 6, 6, 6), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(6, 124, 82, 81, 130, -4, 222), (7, 124, 82, 81, 130, -4, 222), (8, 124, 82, 81, 130, -4, 222)]
+   (star) fails: inst (p, z*12, tie)=(31, (4, 4, 4, 4, 4, 4, 4, 4, 4, 4), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(4, 124, 82, 81, 130, -4, 222), (5, 124, 82, 81, 130, -4, 222), (6, 124, 82, 81, 130, -4, 222)]
+   (star) fails: inst (p, z*12, tie)=(31, (3, 3, 3, 3, 3, 3, 3, 3, 3, 3), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(3, 124, 82, 81, 130, -4, 222), (4, 124, 82, 81, 130, -4, 222), (5, 124, 82, 81, 130, -4, 222)]
+   (star) fails: inst (p, z*12, tie)=(31, (5, 5, 5, 5, 5, 5, 5, 5, 5, 5), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(5, 124, 82, 81, 130, -4, 222), (6, 124, 82, 81, 130, -4, 222), (7, 124, 82, 81, 130, -4, 222)]
+   (star) fails: inst (p, z*12, tie)=(37, (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(1, 148, 99, 98, 234, -5, 236)]
+   (star) fails: inst (p, z*12, tie)=(37, (4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(4, 148, 99, 98, 234, -5, 236), (5, 148, 99, 98, 234, -5, 236), (6, 148, 99, 98, 234, -5, 236)]
+   (star) fails: inst (p, z*12, tie)=(37, (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(3, 148, 99, 98, 234, -5, 236), (4, 148, 99, 98, 234, -5, 236), (5, 148, 99, 98, 234, -5, 236)]
+   (star) fails: inst (p, z*12, tie)=(37, (5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(5, 148, 99, 98, 234, -5, 236), (6, 148, 99, 98, 234, -5, 236), (7, 148, 99, 98, 234, -5, 236)]
+   (star) fails: inst (p, z*12, tie)=(37, (6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(6, 148, 99, 98, 234, -5, 236), (7, 148, 99, 98, 234, -5, 236), (8, 148, 99, 98, 234, -5, 236)]
+   (star) fails: inst (p, z*12, tie)=(37, (7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 148, 99, 98, 234, -5, 236), (8, 148, 99, 98, 234, -5, 236), (9, 148, 99, 98, 234, -5, 236)]
+   (star) fails: inst (p, z*12, tie)=(41, (7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 164, 111, 110, 336, -8, 282), (8, 164, 111, 110, 336, -8, 282), (9, 164, 111, 110, 336, -8, 282)]
+   (star) fails: inst (p, z*12, tie)=(41, (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(1, 164, 111, 110, 336, -8, 282)]
+   (star) fails: inst (p, z*12, tie)=(41, (4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(4, 164, 111, 110, 336, -8, 282), (5, 164, 111, 110, 336, -8, 282), (6, 164, 111, 110, 336, -8, 282)]
+   (star) fails: inst (p, z*12, tie)=(41, (6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(6, 164, 111, 110, 336, -8, 282), (7, 164, 111, 110, 336, -8, 282), (8, 164, 111, 110, 336, -8, 282)]
+   (star) fails: inst (p, z*12, tie)=(41, (5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(5, 164, 111, 110, 336, -8, 282), (6, 164, 111, 110, 336, -8, 282), (7, 164, 111, 110, 336, -8, 282)]
+   (star) fails: inst (p, z*12, tie)=(41, (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(3, 164, 111, 110, 336, -8, 282), (4, 164, 111, 110, 336, -8, 282), (5, 164, 111, 110, 336, -8, 282)]
+   (star) fails: inst (p, z*12, tie)=(41, (5, 5, 6, 6, 5, 6, 7, 6, 7, 5, 5, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 164, 111, 110, 149, -4, 268), (8, 164, 111, 110, 149, -4, 268), (9, 164, 111, 110, 149, -4, 268)]
+   (star) fails: inst (p, z*12, tie)=(43, (7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 172, 119, 118, 555, -13, 476), (8, 172, 119, 118, 555, -13, 476), (9, 172, 119, 118, 555, -13, 476)]
+   (star) fails: inst (p, z*12, tie)=(43, (6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(6, 172, 119, 118, 555, -13, 476), (7, 172, 119, 118, 555, -13, 476), (8, 172, 119, 118, 555, -13, 476)]
+   (star) fails: inst (p, z*12, tie)=(43, (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(1, 172, 119, 118, 555, -13, 476)]
+   (star) fails: inst (p, z*12, tie)=(43, (4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(4, 172, 119, 118, 555, -13, 476), (5, 172, 119, 118, 555, -13, 476), (6, 172, 119, 118, 555, -13, 476)]
+   (star) fails: inst (p, z*12, tie)=(43, (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(3, 172, 119, 118, 555, -13, 476), (4, 172, 119, 118, 555, -13, 476), (5, 172, 119, 118, 555, -13, 476)]
+   (star) fails: inst (p, z*12, tie)=(43, (5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(5, 172, 119, 118, 555, -13, 476), (6, 172, 119, 118, 555, -13, 476), (7, 172, 119, 118, 555, -13, 476)]
+   (star) fails: inst (p, z*12, tie)=(47, (7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 188, 131, 130, 782, -16, 476), (8, 188, 131, 130, 782, -16, 476), (9, 188, 131, 130, 782, -16, 476)]
+   (star) fails: inst (p, z*12, tie)=(47, (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(1, 188, 131, 130, 782, -16, 476)]
+   (star) fails: inst (p, z*12, tie)=(47, (4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(4, 188, 131, 130, 782, -16, 476), (5, 188, 131, 130, 782, -16, 476), (6, 188, 131, 130, 782, -16, 476)]
+   (star) fails: inst (p, z*12, tie)=(47, (6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(6, 188, 131, 130, 782, -16, 476), (7, 188, 131, 130, 782, -16, 476), (8, 188, 131, 130, 782, -16, 476)]
+   (star) fails: inst (p, z*12, tie)=(47, (3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(3, 188, 131, 130, 782, -16, 476), (4, 188, 131, 130, 782, -16, 476), (5, 188, 131, 130, 782, -16, 476)]
+   (star) fails: inst (p, z*12, tie)=(43, (5, 5, 6, 5, 7, 5, 6, 5, 5, 7, 5, 6, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 268, 172, 171, 108, -4, 318), (8, 268, 172, 171, 108, -4, 318), (9, 268, 172, 171, 108, -4, 318)]
+   (star) fails: inst (p, z*12, tie)=(47, (7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7), 2) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 212, 145, 144, 16, -1, 212), (8, 212, 145, 144, 16, -1, 212), (9, 212, 145, 144, 16, -1, 212)]
+   (star) fails: inst (p, z*12, tie)=(47, (5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(5, 188, 131, 130, 782, -16, 476), (6, 188, 131, 130, 782, -16, 476), (7, 188, 131, 130, 782, -16, 476)]
+   (star) fails: inst (p, z*12, tie)=(47, (5, 5, 5, 6, 7, 7, 7, 7, 5, 7, 6, 5, 5, 7), 1) : (theta*12, first L, lhs, rhs, #L failing, min slack, at L) [(7, 188, 131, 130, 580, -14, 476), (8, 188, 131, 130, 580, -14, 476), (9, 188, 131, 130, 580, -14, 476)]
+UNCLAIMED (H4): (instance-theta, L) window minima tested: 1731150  failures: 0  equality cases (rhs>0): 0  tightest (slack, theta, L, minwin, rhs, inst): (12, 5, 39, 13, 1, (13, (1, 11, 2, 4, 1), 0))
+time 893.5s

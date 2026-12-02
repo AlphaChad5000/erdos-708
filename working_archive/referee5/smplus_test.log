@@ -1,0 +1,3 @@
+part 1: construction instances: 41061  failures of the extra property: 0
+part 2: restricted-graph matchings: 8449  failures: 0
+part 2 exhaustive (L <= 40 where period <= 4e5): windows: 8834  failures: 0

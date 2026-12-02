@@ -1,0 +1,5 @@
+sets H: 182
+pairs (H,L): 2548  violations: 0
+smallest (found window count) - R_step2: (slack, L, window, R_step2, (min H, max H, |H|)) (0, 48, 2, 2, (23, 47, 7))  equality cases: 7
+smallest (found window count) / R_stated with R_stated>0: (1.3225301393455455, 12000, 8447, 6387, (2, 37, 7))
+time 192.9s

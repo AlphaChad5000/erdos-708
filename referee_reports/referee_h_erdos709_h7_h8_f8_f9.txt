@@ -1,0 +1,243 @@
+REFEREE REPORT: h(7) <= 7, h(8) <= 8, and f(8) = f(9) = 3 (Erdos Problem #709)
+Independent referee, 12 Nov 2026. Everything below was computed or checked from scratch in
+erdos709\referee_h\. I did not open or run anything in applications_survey\.
+
+======================================================================================
+VERDICT
+======================================================================================
+* h(7) <= 7 : CONFIRMED. In fact h(7) = 6. Witness U = {0,1,2,4,7,8,14}, D(U) = {1,2,3,4,6,7}.
+* h(8) <= 8 : CONFIRMED. In fact h(8) = 8. Witness U = {0,2,4,8,14,15,16,28},
+              D(U) = {1,2,4,6,8,12,13,14}.
+* h(3..8) = 1, 2, 3, 4, 6, 8 : CONFIRMED, by two independent exact enumerations. The second
+  one attaches an integer-checkable certificate to every decision it makes.
+* f(8) = f(9) = 3 : CONFIRMED. The deduction is correct: I checked the Hall argument, the
+  f(6) >= 3 construction and monotonicity by hand, and checked the construction numerically.
+* Extra finding: h(9) = 10 > 9. The lower bound is witnessed by U = {0,2,4,8,9,14,16,18,28},
+  with D = {2,4,5,6,7,8,9,10,12,14}. The upper bound comes from one search only. So the
+  "3*max(A)" argument stops at n = 9; it cannot by itself give f(10) <= 3.
+* Warning (tooling): sympy 1.14.0's exact simplex (sympy.solvers.simplex.lpmin / linprog) gives
+  WRONG answers on these cone LPs. It is not safe to use for this. Details in section 7.
+
+======================================================================================
+1. THE CRITERION (proved before use)
+======================================================================================
+Notation: sorted points x_0 < ... < x_{k-1}. A triple t = (i,j,l) with i<j<l stands for the
+equation x_i + x_l = 2x_j; its difference is delta_t(x) = x_j - x_i. For a set T of triples,
+V(T) is the solution space and C is the open cone {x_0 < ... < x_{k-1}}.
+
+(L1) h(k) = max |T| over the "realisable" T, where T is realisable if some x in V(T) ∩ C makes
+     the delta_t (t in T) pairwise distinct.
+     (>=) The set U = {x_m} has k elements, and each t gives a 3-AP with difference delta_t > 0,
+          so |D(U)| >= |T|.
+     (<=) Sort U. For each d in D(U), choose one 3-AP with difference d and take its index
+          triple. This gives T with |T| = |D(U)|, realised by U itself.
+(L2) T is realisable iff (a) V ∩ C is nonempty and (b) no two delta_s, delta_t (s != t)
+     coincide identically on V.
+     "Only if" is trivial. For "if": V ∩ C is a nonempty, relatively open subset of V. Each
+     {x in V : delta_s = delta_t} is a proper subspace of V by (b). A finite union of proper
+     subspaces has empty interior in V, so some x in V ∩ C avoids all of them.
+     Reals vs integers: V has a rational basis, so the open set of good points contains
+     rational points; scale them to integers. Method B also produced an explicit integer
+     witness for every realisable system it accepted.
+(L3) Ray form. Work modulo constants, with x_0 = 0 (gap coordinates). Let K = V ∩ {gaps >= 0},
+     a pointed polyhedral cone, the cone over its finitely many extreme rays.
+     - (a) holds iff the union of the gap-supports of the extreme rays covers all k-1 gaps
+       (the sum of the rays is then strictly positive).
+     - Under (a), K contains a neighbourhood (inside V) of a strictly positive point, so the
+       rays span V. Then (b) holds iff the vectors (delta_t(r))_r, taken over the rays r, are
+       pairwise distinct.
+(L4) Subset closure. If T is realisable and T' ⊆ T, then T' is realisable:
+     V(T') ⊇ V(T), so the same x works. This justifies every pruning rule below.
+
+======================================================================================
+2. METHODS
+======================================================================================
+Method A (hsearch.py): DFS over subsets of the triples, in a fixed order.
+  - The state is the exact list of extreme rays of K: integer vectors, updated one equation at
+    a time by the double-description method with the combinatorial adjacency test. (a) and (b)
+    are tested as in L3.
+  - Each child receives a "filtered candidate list": the later triples t with T + t realisable.
+    This is exhaustive by L4.
+  - Two modes:
+    - branch-and-bound, pruning when |T| + |candidates| <= best;
+    - --full, with no bound, which enumerates every realisable system and counts them by size.
+  - Triple orders used: lex, reversed, widest-first ("span"), and 3 random shuffles.
+Method B (method_b.py): level-wise ("apriori") enumeration. It shares no code with A.
+  - A system of size m+1 is tested only if all of its m-subsets are realisable (valid by L4).
+  - Every test starts from scratch:
+    - cone feasibility: my own exact Phase-I simplex (Fractions, Bland's rule) on {gaps >= 1};
+    - distinctness: exact rational RREF and a row-space membership test for delta_s - delta_t.
+Method B-cert (cert_b.py): Method B, but every decision carries a certificate, re-verified
+with pure integer arithmetic:
+  - ACCEPT: an explicit integer point x_0 < ... < x_{k-1} that satisfies T and has distinct
+    differences.
+  - REJECT 'dup': integers lam_r and L != 0 with sum_r lam_r (x_i + x_l - 2x_j)_r =
+    L (delta_a - delta_c) as linear forms.
+  - REJECT 'cone': a Stiemke certificate. This is a set of multipliers y_r such that
+    phi = sum_r y_r (x_i + x_l - 2x_j)_r, written in gap coordinates, has all coefficients
+    >= 0 and at least one > 0. Then phi(x) = 0 on V, while phi(x) > 0 for every strictly
+    increasing x, so no strictly increasing solution exists.
+  - Any candidate that is never tested is excluded by L4.
+Method C (method_c.py): brute force over integer sets, as a consistency check (it is not a
+proof). For every k-subset of [0,N] containing 0, it computes D(U) directly and checks that
+every "choice system" (one witness triple per d) is in Method A's family. U itself realises
+each such system, so a miss would expose a false rejection.
+
+======================================================================================
+3. VALIDATION
+======================================================================================
+* All methods reproduce h(3..6) = 1, 2, 3, 4. The witnesses are {0,1,2}, {0,1,2,4},
+  {0,1,2,4,8} and {0,1,2,4,8,16}; each D was recomputed directly from the integers.
+* They find 6 for k = 7 and 8 for k = 8. Each witness was checked directly.
+  - k = 8 has 18 realisable 8-systems.
+  - k = 7 has 26 realisable 6-systems.
+  - Brute force found 20 sets with |D| = 8 among the 8-subsets of [0,40] that contain 0.
+* Agreement between methods, counts of realisable systems by size:
+  - k = 7: 35, 385, 1735, 3067, 1463, 26, 0 (sizes 1..7).
+  - k = 8: 56, 1064, 9174, 37390, 64606, 32574, 1300, 18, 0 (sizes 1..9).
+  - Method A (all 6 orders) and Method B agree exactly at every size, for every k from 3 to 8.
+  - Order-independence of A's counts is also a test of its double-description bookkeeping.
+* Certificates (k = 8): 155,373 decisions, every one verified, none bad.
+  - 146,182 accepts, each with an integer point;
+  - 4,303 'dup' rejects and 4,888 'cone' rejects.
+  - At size 9 there are 0 candidates: no two realisable 8-systems even share 7 triples.
+  - k = 7: 7,499 decisions, all verified.
+* Brute force (Method C): no misses.
+  - k = 7, all 3,838,380 seven-subsets of [0,40] containing 0: max |D| = 6;
+    3,007,632 choice systems checked.
+  - k = 8, all 18,643,560 eight-subsets of [0,40] containing 0: max |D| = 8;
+    19,381,400 choice systems checked.
+* Cone-LP cross-check: Method A's double description and Method B's simplex disagreed on 0 of
+  400 random systems (k = 6 and 8), besides agreeing on the full enumeration counts.
+* Negative controls:
+  - Dropping distinctness (hsearch --nodistinct) gives 1, 2, 4, 6, 9, 12 for k = 3..8. This is
+    floor((k-1)^2/4), the 3-AP count of {0..k-1}, and is larger as expected. So the search does
+    find systems of size >= 9 for k = 8 when the criterion allows them.
+  - Allowing non-strict order (closed cone, distinctness tested on V; controls.py weak2), or
+    dropping order entirely (noorder), enlarges the families. For example, k = 8 weak2 gives
+    1260 / 13852 / 70128 / 127174 / 34492 / 1318 / 18 at sizes 2..8, and noorder gives
+    1260 / 14784 / 96340 / 332016 / 463840 / 11014 / 104.
+  - The MAXIMUM is unchanged (still 6 and 8). So strictness is not what drives these values;
+    distinctness is.
+  - Positive control: the same code finds 10 > 9 for k = 9.
+
+======================================================================================
+4. SEARCH SIZES AND RUN TIMES (single Python 3.14 process unless noted)
+======================================================================================
+  hsearch B&B, lex     k=7:   2,030 nodes,    10,730 DD steps,  0.05 s
+                       k=8:  32,934 nodes,   201,141 DD steps,  1.1 s  (other orders 25k-50k nodes, 0.9-1.4 s)
+                       k=9: 759,877 nodes, 5,184,726 DD steps, 42.7 s  (best = 10)
+  hsearch --full       k=7:   6,712 nodes, 0.08 s;  k=8: 146,183 nodes, 303k-509k DD steps, ~2 s
+  method_b (4 workers) k=8: 155,373 systems tested from scratch, 47.5 s
+  cert_b  (3 workers)  k=8: 155,373 certified decisions, 95.3 s;  k=7: 6.6 s
+  method_c             k=7, N<=40: 14.9 s;  k=8, N<=30: 12.9 s and N=31..40: 88 s
+  controls k=8         weak2 362 s, noorder 627 s
+Every run in this table that I measured used under 150 MB.
+
+======================================================================================
+5. HAND CHECK OF THE REDUCTION (RESULTS.md, read in full)
+======================================================================================
+(i) Hall-violator argument. Claim: if h(k) <= k for all k <= n-1, then every block W of
+    L >= 3*max(A) consecutive integers has distinct x_a with a | x_a.
+    Proof check. If not, Hall's theorem gives S ⊆ A with |N(S)| < |S|, where U = N(S) is the
+    set of elements of W divisible by some a in S. Every a in S has a <= M and L >= 3a, so
+    a has at least 3 consecutive multiples p, p+a, p+2a in W, and all of them lie in U. So
+    a ∈ D(U), and S ⊆ D(U). Then |D(U)| >= |S| >= |U| + 1, with |U| <= |S| - 1 <= n - 1.
+    (If |U| <= 2, then D(U) is empty, which is impossible.) This contradicts h(|U|) <= |U|.
+    CORRECT.
+    For n = 9 it needs h(k) <= k for 3 <= k <= 8, which holds (1, 2, 3, 4, 6, 8). The case
+    k = 8 is tight. Since h(9) = 10, the argument fails as stated for n = 10.
+(ii) f(6) >= 3. Take A = {t, t+1, t+2, t+6, t+7, t+8} = {r_j - l_i}, with l = (t-2, t-1, t),
+    r = (2t, 2t+6), and block offsets 1..3t-1. For a = r_j - l_i:
+    - l_i - a <= 0, and r_j + a >= 3t > 3t-1;
+    - so the only multiples are at offsets l_i and r_j, provided B ≡ -l_i (mod a).
+    That puts 6 numbers on 5 places, so Hall fails. The CRT system is solvable iff
+    gcd(a,a') | l_i - l_i' for all pairs, and each condition depends on t mod (at most 8).
+    CORRECT.
+    Numerical check (check_709.py: own non-coprime CRT, networkx maximum matching):
+    - 180 of the 840 residues t mod 840 are compatible: t odd, t mod 5 in {0,1,2},
+      t mod 7 in {1..5}. 51 is one of them.
+    - For t = 51, 891, 1731, 5931, 60051, 84051 and 10369851 I built the actual block and
+      listed every multiple. Each a has exactly two multiples, at l_i and r_j. There are 5
+      places and the maximum matching is 5 < 6.
+    - The ratio (3t-1)/(t+8) runs from 2.576 (t = 51, block of 152, as quoted) to 2.999998,
+      so f(6) >= 3.
+    - The quoted example S = {14,16,17,18,19,20}, block 790371..790411, reproduces exactly:
+      five places, matching 5.
+    - Small inconsistency in RESULTS.md: the "verified" values t = 60,051 and 6,000,051 are
+      ≡ 411 and ≡ 771 (mod 840), not ≡ 51. Both classes are compatible, so the claims there
+      still hold (ratios 2.99958 and 2.999996).
+(iii) Monotonicity, f(n+1) >= f(n). RESULTS.md says only "add a small element". A general
+    proof: if (A, W) is bad, then (qA, qW') is bad with the same ratio, where W' runs from
+    qB+1 to q(B+L). The multiples of qa in W' are exactly q times the multiples of a in W, so
+    the bipartite graphs are isomorphic. Now add any integer in [2, qM] not in qA; the old
+    violator S still violates. CORRECT; for this family no scaling is even needed.
+    Numerically: adding {2}, {2,3} or {2,3,4} to the family's A (n = 7, 8, 9) keeps
+    "no SDR". I checked this by full matching for t <= 5931, and through the untouched
+    violator S = A for the larger t.
+(iv) Conclusion. Every c < 3 fails for n = 6, and hence for n = 7, 8, 9. c = 3 works for n <= 9.
+    So f(6) = f(7) = f(8) = f(9) = 3, and the value c = 3 is attained as the least valid c.
+    CONFIRMED, given h(7) <= 7 and h(8) <= 8.
+(v) Bonus: I also read the parity proof of Lemma B (h(4) <= 2, h(5) <= 4, h(6) <= 6). It is
+    valid, and it is consistent with the exact values 2, 3, 4. A random check of 20,000 sets
+    with |A| <= 9 and blocks of length >= 3*max(A) found no failure.
+
+======================================================================================
+6. LITERATURE (brief, read-only)
+======================================================================================
+* OEIS has no entry for h. I searched:
+  - "1,2,3,4,6,8" with "progression" and with "arithmetic";
+  - "0,0,1,2,3,4,6,8";
+  - "1,2,3,4,6,8,10" with "progressions" (one unrelated hit, A243225);
+  - "common differences" "arithmetic progressions" 1,2,3,4,6.
+  None of the results is this quantity. The sequence 1, 2, 3, 4, 6, 8, 10 (k = 3..9) appears
+  to be new to OEIS.
+* h(k) is exactly the extremal function of Erdos Problem #1097: "how many distinct d can occur
+  as the common difference of a 3-AP in a set of n integers?". The best known exponent lies
+  between 1.77898 (Lemm, plus AlphaEvolve) and 11/6 (Katz-Tao), via Bourgain's sums-differences
+  problem. Neither the #1097 page nor its 17 forum comments give small exact values.
+* erdosproblems.com/709: WebFetch got 403; a plain curl GET returned 200.
+  - The page gives (log n)^c << f(n) << n^{1/2} (Erdos-Suranyi 1959), improved to
+    log n / log log n << f(n).
+  - The 3 forum comments: Chen-Korsky (arXiv 2607.26450) give a lower bound
+    exp((log2/2 - o(1)) log n / log log n), and a claimed, unreviewed n^{1/3+o(1)} upper bound.
+  - No exact small values appear. This matches what RESULTS.md says.
+* Related: van Doorn-Li-Tang, arXiv 2603.28636 (Problem #650). For intervals of length
+  2*a_m, the guaranteed number of matched elements is exactly min(m, ceil(2 sqrt m)). That is
+  consistent with full matching for m <= 5 and failure at m = 6 (cf. f(n) = 2 for n <= 5 and
+  f(6) > 2, up to open/closed-interval conventions). They call the case c >= 3 "unclear", so
+  f_3(m) = m for m <= 9 may be new. I read only abstracts and summaries of these papers.
+
+======================================================================================
+7. WHAT I COULD NOT CHECK / CAVEATS
+======================================================================================
+* I did not look at the original program (as instructed). I can only say that its numbers
+  agree with mine, not whether its method is sound.
+* sympy 1.14.0's simplex is unreliable here:
+  - lpmin(a, [Eq(c,b), Eq(c,a+b), a>=1, b>=1, c>=1]) returns (1, {a:1, b:1, c:2}), a point
+    that violates c = b; the true system is infeasible.
+  - On random cone LPs it declared 18/200 (k=6) and 27/200 (k=8) infeasible systems feasible,
+    each time returning a point that violates the constraints (sympy_lp_audit.py).
+  - linprog in inequality form also hung for more than 100 s on a k=6 instance.
+  - I used sympy for none of my decisions. If the original program used sympy's simplex, its
+    intermediate feasibility decisions deserve scrutiny, even though its final values are right.
+* The h(8) <= 8 conclusion depends on L1-L4 (proved above), the small integer verifiers in
+  cert_b.py, and the completeness of the apriori join. The join is standard, and its counts
+  match the DFS exactly. The conclusion does not depend on the correctness of the
+  double-description method or of either simplex.
+* The h(9) <= 10 upper bound rests on Method A alone and is not certified. It is not needed
+  for the claim.
+* I did not verify RESULTS.md's proof that f(n) <= 2 for n <= 5 line by line; it is not needed
+  here.
+* Resource incident: the first version of check_709.py built a matching graph with about 10^7
+  edges (for the extra element 2 at t ≈ 10^7). It reached about 11.9 GB of RAM before I killed
+  it, which broke the 5 GB guideline for a few minutes. I fixed the script and reran it.
+  No Python processes of mine are left running.
+
+======================================================================================
+FILES (code/erdos709/referee_h/)
+======================================================================================
+hsearch.py (Method A), method_b.py (Method B), cert_b.py (certified B), method_c.py (brute
+force), controls.py (order controls), check_709.py (reduction numerics), sympy_lp_audit.py
+(sympy audit), lp_crosscheck.py (helpers; its sympy-linprog run was abandoned because it
+hung). The logs are *.log, one per run quoted above.

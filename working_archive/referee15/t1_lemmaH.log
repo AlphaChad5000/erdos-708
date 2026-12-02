@@ -1,0 +1,6 @@
+jobs: 3448 (all subsets part: 2848 )
+pairs (H,L): 1792550  window positions: 2553662500350
+violations: 0
+smallest minwin - R_stated: (0, 1, (2, 3, 11, 17, 23, 31, 37))  #pairs (H,L) with equality and R_stated>0: 0
+smallest minwin - R_step2 : (0, 1, (2, 3, 11, 17, 23, 31, 37))  #pairs with equality: 473774
+time 1874.9s

@@ -1,0 +1,7 @@
+428 cases with sources
+  inc   cases  108 : W fails 46 | S fails 0 | SD fails 46 | HS fails 0 | best fails 0
+  dec   cases   99 : W fails 0 | S fails 0 | SD fails 53 | HS fails 0 | best fails 0
+  rand  cases  105 : W fails 0 | S fails 0 | SD fails 32 | HS fails 0 | best fails 0
+  step  cases   54 : W fails 13 | S fails 0 | SD fails 13 | HS fails 0 | best fails 0
+  vee   cases   62 : W fails 2 | S fails 0 | SD fails 25 | HS fails 0 | best fails 0
+cases where every order fails: 0

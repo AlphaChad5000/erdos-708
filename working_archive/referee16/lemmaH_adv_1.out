@@ -1,0 +1,5 @@
+instances 28407, failures 0
+largest RHS / (min found) (0.9976419983416253, ('2 primes 2..3', 57889, 38592, 38501))
+smallest slack with RHS>0 (5, ('2 primes 2..3', 10, 6, 1))
+largest deficit/s (fraction of the allowance #{u<=L: H-div, P+(u)<p} used; Lemma H <=> <= 1): (0.9166666666666666, ('12 primes 59..107', 115, 1, 0, 11, 12))
+time 600s

@@ -1,0 +1,9 @@
+NEG CONTROL increasing order p=13, L=209, J=[2200,2408], U=<11>: blocks=[(11, -1), (77, 2), (539, 0), (55, 2), (385, 0), (275, 0)]... negative blocks=1 examples=[(13, 209, 2200, 11, (2, 3, 5, 7), 19, 2, 3)] D(U)=16
+  same window/up-set with decreasing order: blocks=[(11, 16)]... negative=0 D(U)=16
+decreasing p=13: up-sets=17 blocks=842 zero blocks=416 negative blocks=0 D(U)<0 cases=0 neg examples (p,L,a,n,S,ell,#free in J/n,#t)=[]
+decreasing p=17: up-sets=17 blocks=1112 zero blocks=758 negative blocks=0 D(U)<0 cases=0 neg examples (p,L,a,n,S,ell,#free in J/n,#t)=[]
+increasing(Thm H) p=5: up-sets=16 blocks=86 zero blocks=18 negative blocks=0 D(U)<0 cases=0 neg examples (p,L,a,n,S,ell,#free in J/n,#t)=[]
+increasing(Thm H) p=7: up-sets=16 blocks=229 zero blocks=148 negative blocks=0 D(U)<0 cases=0 neg examples (p,L,a,n,S,ell,#free in J/n,#t)=[]
+increasing(Thm H) p=11: up-sets=16 blocks=211 zero blocks=101 negative blocks=0 D(U)<0 cases=0 neg examples (p,L,a,n,S,ell,#free in J/n,#t)=[]
+increasing(NEG CONTROL) p=13: up-sets=16 blocks=834 zero blocks=650 negative blocks=0 D(U)<0 cases=0 neg examples (p,L,a,n,S,ell,#free in J/n,#t)=[]
+all identity/structure assertions passed; time 25s

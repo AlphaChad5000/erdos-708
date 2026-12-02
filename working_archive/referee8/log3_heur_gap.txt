@@ -1,0 +1,8 @@
+heuristic part (seed 23): instances (P,M) with LHS>0: 3377, descents: 15930, counterexamples: 0, 150.1s
+  smallest slack found: (3, [3, 13, 19, 29], 35, 1, 4, 20, 3)
+  smallest ratio RHS/LHS found: (1.6920821114369502, [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37], 403, 341, 577, 68, 255)
+  smallest slack/LHS among LHS>=10: (0.6920821114369502, [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37], 403, 341, 577, 68, 255)
+  smallest slack/M (D/M, P, M, LHS, RHS, S0, S2): (0.030805687203791468, [7, 29, 31, 41, 43, 61, 73, 79, 83, 89, 97, 103, 131, 151, 167, 191, 193, 233, 241, 257, 271, 277, 281, 307, 337, 347, 353, 367, 379, 397, 409, 419], 422, 1, 14, 262, 13)
+  GAP regime (S2<S0 and sum 1/p > 1/2): instances 1696
+    smallest RHS/LHS with LHS>=5 (ratio, P, M, LHS, RHS, S0, S2, lam): (2.096774193548387, [2, 53, 59, 83, 89, 103, 127, 131], 131, 31, 65, 59, 34, 0.5843)
+    smallest slack D (D, P, M, LHS, RHS, S0, S2, lam): (3, [3, 11, 17, 23, 29, 31], 32, 1, 4, 16, 3, 0.5933)

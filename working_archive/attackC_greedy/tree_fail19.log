@@ -1,0 +1,28 @@
+r= 2: l=173, window J/r = [9918, 10090] has 56 integers free of S, needs 57; L=346 x=19834
+      tree greedy (order [17, 13, 11, 7, 5, 3, 2]) negative blocks (value, class): [(-1, 2)]
+      exact-first greedies unserved: {'small': 0, 'fewfut': 0, 'pressure': 0}; integer replay of 'small': {'classes': 18, 'demand': 193, 'greedy_fail': None, 'matched': 193}
+      an order chosen for this window with all blocks >= 0: [2, 3, 5, 7, 11, 13, 17]
+r= 3: l=109, window J/r = [4878, 4986] has 25 integers free of S, needs 26; L=327 x=14631
+      tree greedy (order [17, 13, 11, 7, 5, 2, 3]) negative blocks (value, class): [(-1, 3)]
+      exact-first greedies unserved: {'small': 0, 'fewfut': 0, 'pressure': 0}; integer replay of 'small': {'classes': 17, 'demand': 179, 'greedy_fail': None, 'matched': 179}
+      an order chosen for this window with all blocks >= 0: [2, 3, 5, 7, 11, 13, 17]
+r= 5: l=71, window J/r = [2298, 2368] has 12 integers free of S, needs 13; L=355 x=11485
+      tree greedy (order [17, 13, 11, 7, 3, 2, 5]) negative blocks (value, class): [(-1, 5)]
+      exact-first greedies unserved: {'small': 0, 'fewfut': 0, 'pressure': 0}; integer replay of 'small': {'classes': 18, 'demand': 199, 'greedy_fail': None, 'matched': 199}
+      an order chosen for this window with all blocks >= 0: [2, 3, 5, 7, 11, 13, 17]
+r= 7: l=47, window J/r = [2154, 2200] has 6 integers free of S, needs 8; L=329 x=15071
+      tree greedy (order [17, 13, 11, 5, 3, 2, 7]) negative blocks (value, class): [(-2, 7)]
+      exact-first greedies unserved: {'small': 0, 'fewfut': 0, 'pressure': 0}; integer replay of 'small': {'classes': 17, 'demand': 181, 'greedy_fail': None, 'matched': 181}
+      an order chosen for this window with all blocks >= 0: [2, 3, 5, 7, 11, 13, 17]
+r=11: l=31, window J/r = [3260, 3290] has 3 integers free of S, needs 4; L=341 x=35849
+      tree greedy (order [17, 13, 7, 5, 3, 2, 11]) negative blocks (value, class): [(-1, 11)]
+      exact-first greedies unserved: {'small': 0, 'fewfut': 0, 'pressure': 0}; integer replay of 'small': {'classes': 17, 'demand': 189, 'greedy_fail': None, 'matched': 189}
+      an order chosen for this window with all blocks >= 0: [2, 3, 5, 7, 11, 13, 17]
+r=13: l=25, window J/r = [18468, 18492] has 1 integers free of S, needs 2; L=325 x=240071
+      tree greedy (order [17, 11, 7, 5, 3, 2, 13]) negative blocks (value, class): [(-1, 13)]
+      exact-first greedies unserved: {'small': 0, 'fewfut': 0, 'pressure': 0}; integer replay of 'small': {'classes': 17, 'demand': 177, 'greedy_fail': None, 'matched': 177}
+      an order chosen for this window with all blocks >= 0: [2, 3, 5, 7, 11, 13, 17]
+r=17: l=19, window J/r = [9440, 9458] has 0 integers free of S, needs 1; L=323 x=160463
+      tree greedy (order [13, 11, 7, 5, 3, 2, 17]) negative blocks (value, class): [(-1, 17)]
+      exact-first greedies unserved: {'small': 0, 'fewfut': 0, 'pressure': 0}; integer replay of 'small': {'classes': 17, 'demand': 177, 'greedy_fail': None, 'matched': 177}
+      an order chosen for this window with all blocks >= 0: [2, 3, 5, 7, 11, 17, 13]

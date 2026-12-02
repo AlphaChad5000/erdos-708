@@ -1,0 +1,15 @@
+part A2: 119 thin sets inside primes<=23 (max product 7436429), M = L*qp and L*qp+qp-1, L<=60
+  P=[7, 11, 13, 17, 19, 23] lam=0.4656 pair checks 1815 tau>0 in 948, min(sigma-tau|tau>0)=10
+  P=[11, 13, 17, 19, 23] lam=0.3228 pair checks 1210 tau>0 in 548, min(sigma-tau|tau>0)=12
+  P=[7, 13, 17, 19, 23] lam=0.3747 pair checks 1210 tau>0 in 548, min(sigma-tau|tau>0)=12
+  P=[7, 11, 17, 19, 23] lam=0.3887 pair checks 1210 tau>0 in 560, min(sigma-tau|tau>0)=10
+  P=[5, 13, 17, 19, 23] lam=0.4319 pair checks 1210 tau>0 in 548, min(sigma-tau|tau>0)=12
+  P=[7, 11, 13, 19, 23] lam=0.4068 pair checks 1210 tau>0 in 576, min(sigma-tau|tau>0)=10
+  P=[5, 11, 17, 19, 23] lam=0.4458 pair checks 1210 tau>0 in 560, min(sigma-tau|tau>0)=10
+  P=[7, 11, 13, 17, 23] lam=0.4130 pair checks 1210 tau>0 in 580, min(sigma-tau|tau>0)=10
+  P=[7, 11, 13, 17, 19] lam=0.4221 pair checks 1210 tau>0 in 580, min(sigma-tau|tau>0)=10
+  P=[5, 11, 13, 19, 23] lam=0.4639 pair checks 1210 tau>0 in 576, min(sigma-tau|tau>0)=9
+  P=[5, 11, 13, 17, 23] lam=0.4701 pair checks 1210 tau>0 in 580, min(sigma-tau|tau>0)=9
+  P=[5, 7, 17, 19, 23] lam=0.4978 pair checks 1210 tau>0 in 584, min(sigma-tau|tau>0)=6
+  P=[5, 11, 13, 17, 19] lam=0.4793 pair checks 1210 tau>0 in 580, min(sigma-tau|tau>0)=9
+part A2 totals: (P,pair,M) 60984, with tau>0: 22040, window classes covered 1867406794, violations 0, min(sigma-tau | tau>0) = 6; 4.2s

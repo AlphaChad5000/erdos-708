@@ -1,0 +1,11 @@
+﻿{"tau": 2, "frac": -1.24571, "referee17": -1.2444, "diff": -0.00131}
+{"tau": 4, "frac": 0.12952, "referee17": 0.1294, "diff": 0.00012}
+{"tau": 4.903, "frac": 0.15561, "referee17": 0.1556, "diff": 1e-05}
+{"tau": 6, "frac": 0.15271, "referee17": 0.1527, "diff": 1e-05}
+{"tau": 8, "frac": 0.13652, "referee17": 0.1365, "diff": 2e-05}
+{"tau": 10, "frac": 0.1156, "referee17": 0.1156, "diff": -0.0}
+{"tau": 12, "frac": 0.09858, "referee17": 0.0986, "diff": -2e-05}
+{"tau": 16, "frac": 0.07164, "referee17": 0.0716, "diff": 4e-05}
+{"tau": 20, "frac": 0.05222, "referee17": 0.0522, "diff": 2e-05}
+{"tau": 30, "frac": 0.02227, "referee17": 0.0223, "diff": -3e-05}
+{"delta": 0.0005, "phi_build_s": 501.3, "total_s": 501.3}

@@ -1,0 +1,9 @@
+part C: 114.9s
+  windows            1946
+  pair_viol          0
+  v94                0
+  Dneg               0
+  starneg            0
+  min_pair           (6, [5, 7, 11, 17], 432, 'zero', (5, 11))
+  minD               (28, [5, 7, 11, 23], 440, 'anticoincide')
+  tau_pos_windows    1946

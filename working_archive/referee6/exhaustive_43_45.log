@@ -1,0 +1,4 @@
+M=43 period=232792560 windows=232792560 greedy-fail(exact recheck)=0  |K| in [21,25]  VIOLATORS=0  99.6s
+M=44 period=232792560 windows=232792560 greedy-fail(exact recheck)=0  |K| in [22,25]  VIOLATORS=0  90.9s
+M=45 period=232792560 windows=232792560 greedy-fail(exact recheck)=0  |K| in [23,26]  VIOLATORS=0  81.2s
+total time 273.2

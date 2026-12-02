@@ -1,0 +1,39 @@
+  band(7,300]            |P|=    58 sum1/p=0.837 M=     300 LHS=        0 minR=       12 diff=       12 ratio=     inf min_omdiff=8 z2-Lam=5 z2=8 init=initial xbits=793
+  band(5,400]            |P|=    75 sum1/p=1.025 M=     400 LHS=        1 minR=       54 diff=       53 ratio= 54.0000 min_omdiff=38 z2-Lam=26 z2=38 init=initial xbits=1077
+  band(7,300]            |P|=    58 sum1/p=0.837 M=     901 LHS=        0 minR=       97 diff=       97 ratio=     inf min_omdiff=78 z2-Lam=42 z2=78 init=initial xbits=809
+  band(5,400]            |P|=    75 sum1/p=1.025 M=    1201 LHS=       12 minR=      274 diff=      262 ratio= 22.8333 min_omdiff=219 z2-Lam=145 z2=236 init=centre_mid xbits=1092
+  band(7,900]            |P|=   150 sum1/p=1.007 M=     900 LHS=        0 minR=       96 diff=       96 ratio=     inf min_omdiff=77 z2-Lam=42 z2=77 init=initial xbits=2492
+  band(11,800]           |P|=   134 sum1/p=0.899 M=    2401 LHS=        1 minR=      279 diff=      278 ratio=279.0000 min_omdiff=238 z2-Lam=130 z2=252 init=centre xbits=2220
+  band(7,900]            |P|=   150 sum1/p=1.007 M=    2701 LHS=        8 minR=      496 diff=      488 ratio= 62.0000 min_omdiff=425 z2-Lam=246 z2=461 init=centre_mid xbits=2521
+  band(7,2000]           |P|=   299 sum1/p=1.116 M=    2000 LHS=        3 minR=      338 diff=      335 ratio=112.6667 min_omdiff=289 z2-Lam=157 z2=290 init=centre_mid xbits=5630
+  band(5,400]            |P|=    75 sum1/p=1.025 M=   10007 LHS=      522 minR=     3658 diff=     3136 ratio=  7.0077 min_omdiff=2898 z2-Lam=2103 z2=3504 init=centre_mid xbits=1196
+  band(10,1500]          |P|=   235 sum1/p=1.079 M=    4501 LHS=       30 minR=     1009 diff=      979 ratio= 33.6333 min_omdiff=876 z2-Lam=520 z2=960 init=centre_mid xbits=4285
+  band(11,800]           |P|=   134 sum1/p=0.899 M=   10007 LHS=       52 minR=     1933 diff=     1881 ratio= 37.1731 min_omdiff=1715 z2-Lam=1099 z2=2139 init=centre_mid xbits=2285
+  band(7,300]            |P|=    58 sum1/p=0.837 M=   30011 LHS=      998 minR=     8210 diff=     7212 ratio=  8.2265 min_omdiff=6733 z2-Lam=4936 z2=8092 init=centre xbits=1039
+  band(1,300]            |P|=    62 sum1/p=2.013 M=   30011 LHS=    35864 minR=    56130 diff=    20266 ratio=  1.5651 min_omdiff=17766 z2-Lam=16120 z2=18319 init=initial xbits=1104
+  band(10,1500]          |P|=   235 sum1/p=1.079 M=   10007 LHS=      150 minR=     2773 diff=     2623 ratio= 18.4867 min_omdiff=2421 z2-Lam=1529 z2=2819 init=centre_mid xbits=4329
+  band(7,2000]           |P|=   299 sum1/p=1.116 M=   10007 LHS=      150 minR=     2836 diff=     2686 ratio= 18.9067 min_omdiff=2484 z2-Lam=1529 z2=2819 init=centre_mid xbits=5710
+  band(13,3000]          |P|=   424 sum1/p=1.000 M=    9001 LHS=       10 minR=     1374 diff=     1364 ratio=137.4000 min_omdiff=1247 z2-Lam=639 z2=1365 init=centre_mid xbits=8536
+  band(13,3000]          |P|=   424 sum1/p=1.000 M=   10007 LHS=       12 minR=     1586 diff=     1574 ratio=132.1667 min_omdiff=1445 z2-Lam=750 z2=1595 init=centre_mid xbits=8545
+  band(7,300]            |P|=    58 sum1/p=0.837 M=  100003 LHS=     5779 minR=    28930 diff=    23151 ratio=  5.0061 min_omdiff=21908 z2-Lam=17237 z2=24967 init=centre xbits=1233
+  band(7,5000]           |P|=   665 sum1/p=1.229 M=   10007 LHS=      150 minR=     3014 diff=     2864 ratio= 20.0933 min_omdiff=2662 z2-Lam=1529 z2=2819 init=centre_mid xbits=14285
+  band(5,400]            |P|=    75 sum1/p=1.025 M=  100003 LHS=    11973 minR=    42283 diff=    30310 ratio=  3.5315 min_omdiff=28814 z2-Lam=22591 z2=32685 init=centre_mid xbits=1545
+  band(2,500]            |P|=    94 sum1/p=1.597 M=  100003 LHS=    53273 minR=   103999 diff=    50726 ratio=  1.9522 min_omdiff=46056 z2-Lam=39169 z2=48776 init=centre_mid xbits=1879
+  band(13,3000]          |P|=   424 sum1/p=1.000 M=   30011 LHS=      183 minR=     6576 diff=     6393 ratio= 35.9344 min_omdiff=6026 z2-Lam=3484 z2=7215 init=centre_mid xbits=8665
+  band(7,900]            |P|=   150 sum1/p=1.007 M=  100003 LHS=     6132 minR=    36820 diff=    30688 ratio=  6.0046 min_omdiff=29592 z2-Lam=21360 z2=36006 init=centre_mid xbits=2939
+  band(1,300]            |P|=    62 sum1/p=2.013 M=  300007 LHS=   354299 minR=   563360 diff=   209061 ratio=  1.5901 min_omdiff=184810 z2-Lam=176913 z2=184849 init=centre_mid xbits=1343
+  band(5,400]            |P|=    75 sum1/p=1.025 M=  300007 LHS=    42535 minR=   128091 diff=    85556 ratio=  3.0114 min_omdiff=80761 z2-Lam=66949 z2=86376 init=initial xbits=1694
+  band(2,500]            |P|=    94 sum1/p=1.597 M=  300007 LHS=   161071 minR=   312419 diff=   151348 ratio=  1.9396 min_omdiff=135589 z2-Lam=120886 z2=138835 init=initial xbits=2180
+  band(11,800]           |P|=   134 sum1/p=0.899 M=  300007 LHS=    16633 minR=    94222 diff=    77589 ratio=  5.6648 min_omdiff=75111 z2-Lam=55792 z2=88808 init=centre_mid xbits=2977
+  band(7,900]            |P|=   150 sum1/p=1.007 M=  300007 LHS=    26895 minR=   116149 diff=    89254 ratio=  4.3186 min_omdiff=86672 z2-Lam=65287 z2=101930 init=centre_mid xbits=3288
+  band(7,300]            |P|=    58 sum1/p=0.837 M= 1000003 LHS=    87608 minR=   292601 diff=   204993 ratio=  3.3399 min_omdiff=192956 z2-Lam=173517 z2=196330 init=initial xbits=1324
+  band(7,5000]           |P|=   665 sum1/p=1.229 M=  100003 LHS=     6132 minR=    44703 diff=    38571 ratio=  7.2901 min_omdiff=37475 z2-Lam=24390 z2=44530 init=centre_mid xbits=14631
+  band(10,1500]          |P|=   235 sum1/p=1.079 M=  300007 LHS=    27567 minR=   126937 diff=    99370 ratio=  4.6047 min_omdiff=97027 z2-Lam=70788 z2=116781 init=centre_mid xbits=5027
+  band(7,2000]           |P|=   299 sum1/p=1.116 M=  300007 LHS=    27743 minR=   132108 diff=   104365 ratio=  4.7618 min_omdiff=102121 z2-Lam=73426 z2=123805 init=centre_mid xbits=6405
+  band(13,3000]          |P|=   424 sum1/p=1.000 M=  300007 LHS=    10029 minR=    99375 diff=    89346 ratio=  9.9088 min_omdiff=87096 z2-Lam=56651 z2=107149 init=centre_mid xbits=9229
+  band(7,20000]          |P|=  2258 sum1/p=1.379 M=   60001 LHS=     2912 minR=    27457 diff=    24545 ratio=  9.4289 min_omdiff=23764 z2-Lam=13781 z2=25222 init=centre_mid xbits=57493
+  band(7,5000]           |P|=   665 sum1/p=1.229 M=  300007 LHS=    27820 minR=   146537 diff=   118717 ratio=  5.2673 min_omdiff=116537 z2-Lam=79995 z2=141742 init=centre_mid xbits=14979
+  band(10,1500]          |P|=   235 sum1/p=1.079 M= 1000003 LHS=   123432 minR=   438181 diff=   314749 ratio=  3.5500 min_omdiff=307733 z2-Lam=234405 z2=354388 init=centre_mid xbits=5723
+  band(13,3000]          |P|=   424 sum1/p=1.000 M= 1000003 LHS=    56969 minR=   358929 diff=   301960 ratio=  6.3004 min_omdiff=296793 z2-Lam=207173 z2=361578 init=centre_mid xbits=9917
+  band(7,20000]          |P|=  2258 sum1/p=1.379 M=  300007 LHS=    27820 minR=   163122 diff=   135302 ratio=  5.8635 min_omdiff=133122 z2-Lam=84471 z2=154423 init=centre_mid xbits=57952
+cdesc 41 {'inst': 38, 'windows': 114, 'viol': 0, 'viol_om': 0, 'viol_D': 0, 'internal': 0, 'id91': 0, 'l92': 0, 'trial_checked': 0, 'minratio': (1.5650791880437207, 'band(1,300]', 30011, (20266, 56130, 35864, 'initial', 17766, 1104)), 'minratio100': (1.5650791880437207, 'band(1,300]', 30011, (20266, 56130, 35864, 'initial', 17766, 1104)), 'mindiff': (12, 'band(7,300]', 300, (12, 12, 0, 'initial', 8, 793)), 'min_om_over_boundD': (1.044637759802841, 'band(1,300]', 300007, 184810, 176913)} time 65.2

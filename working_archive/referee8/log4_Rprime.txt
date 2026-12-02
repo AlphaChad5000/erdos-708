@@ -1,0 +1,28 @@
+elapsed 240.0s
+inst                   25534
+hyp_true               64307
+hyp_false              4873
+runs_hyp_true          1157526
+runs_hyp_false         87714
+stuck_hyp_true         0
+stuck_hyp_false        5204
+fail_div_hyp_true      0
+fail_size_hyp_true     0
+ok_hyp_false           82510
+units_short            0
+sharp_minus1_inst      1965
+sharp_minus1_stuck     75
+paper2_true            0
+max_B_minus_bound      0
+tie_inst               8842
+prime_in_T             16926
+S_empty                7422
+exhaustive_inst        4000
+exhaustive_leaves      501512
+examples with hypothesis false and Step 2'/3' stuck:
+   ([2, 7, 11, 18, 24, 27, 29], 2509222, 3, 'padded', [2509224, 2509227, 2509240, 2509245], 'random', ('stuck', 1))
+   ([2, 7, 11, 18, 24, 27, 29], 2509222, 3, 'padded', [2509224, 2509227, 2509240, 2509245], 'adv', ('stuck', 2))
+   ([2, 7, 11, 18, 24, 27, 29], 2509222, 3, 'padded', [2509224, 2509227, 2509240, 2509245], 'adv', ('stuck', 1))
+   ([2, 7, 11, 18, 24, 27, 29], 2509222, 3, 'padded', [2509224, 2509227, 2509240, 2509245], 'random', ('stuck', 2))
+   ([3, 4, 5, 7, 8, 9, 10, 12], 25, 3, 'padded', [27, 28, 30, 32, 33, 34, 36], 'random', ('stuck', 0))
+   ([3, 4, 5, 7, 8, 9, 10, 12], 25, 3, 'padded', [27, 28, 30, 32, 33, 34, 36], 'random', ('stuck', 1))

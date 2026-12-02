@@ -1,0 +1,125 @@
+(2,3): every L <= 80 with every a < 4L (all residues that matter)
+(3,5): 13106 random (L, a), L <= 120, a <= 10^6, plus small cases
+(5,7): 5462 random (L, a), L <= 200, a <= 10^6, plus small cases
+(7,11): 2198 random (L, a), L <= 280, a <= 10^6, plus small cases
+(11,13): 1020 random (L, a), L <= 330, a <= 10^6, plus small cases
+(EX) decision self-test on arbitrary host sets: 131812 cases, both yes 116100, both no 15712, mismatches 0
+side scan of (EX) for random windows, L1 <= 400: {13: 12227, 3: 12203, 5: 11955, 7: 12081, 11: 12101} smallest failing (L1, start) per p: {}
+elapsed 144.0 s
+(11,13) (EX) holds for this J1                                                         10568
+(11,13) (J, J1) pairs                                                                  10568
+(11,13) EX decision cross-checked by brute force                                       9553
+(11,13) constructions                                                                  30233
+(11,13) constructions OK                                                               30233
+(11,13) constructions with a licence in use                                            548
+(11,13) constructions with a sequence of length >= 1                                   1191
+(11,13) constructions with a sequence of length >= 2                                   28
+(11,13) control no_chain breaks                                                        1191
+(11,13) control no_chain runs                                                          30233
+(11,13) control no_licence breaks                                                      267
+(11,13) control no_licence runs                                                        30233
+(11,13) instances                                                                      7414
+(11,13) longest sequence                                                               3
+(2,3) (EX) holds for this J1                                                           16826
+(2,3) (J, J1) pairs                                                                    16826
+(2,3) EX decision cross-checked by brute force                                         1626
+(2,3) constructions                                                                    75899
+(2,3) constructions OK                                                                 75899
+(2,3) constructions with a licence in use                                              53616
+(2,3) constructions with a sequence of length >= 1                                     70534
+(2,3) constructions with a sequence of length >= 2                                     36918
+(2,3) control no_chain breaks                                                          70534
+(2,3) control no_chain runs                                                            75899
+(2,3) control no_licence runs                                                          75899
+(2,3) instances                                                                        13500
+(2,3) longest sequence                                                                 12
+(3,5) (EX) holds for this J1                                                           19063
+(3,5) (J, J1) pairs                                                                    19063
+(3,5) EX decision cross-checked by brute force                                         5639
+(3,5) constructions                                                                    66190
+(3,5) constructions OK                                                                 66190
+(3,5) constructions with a licence in use                                              39165
+(3,5) constructions with a sequence of length >= 1                                     49707
+(3,5) constructions with a sequence of length >= 2                                     19284
+(3,5) control no_chain breaks                                                          49707
+(3,5) control no_chain runs                                                            66190
+(3,5) control no_licence breaks                                                        15429
+(3,5) control no_licence runs                                                          66190
+(3,5) instances                                                                        14306
+(3,5) longest sequence                                                                 7
+(5,7) (EX) holds for this J1                                                           12225
+(5,7) (J, J1) pairs                                                                    12225
+(5,7) EX decision cross-checked by brute force                                         6242
+(5,7) constructions                                                                    35103
+(5,7) constructions OK                                                                 35103
+(5,7) constructions with a licence in use                                              10825
+(5,7) constructions with a sequence of length >= 1                                     15737
+(5,7) constructions with a sequence of length >= 2                                     3331
+(5,7) control no_chain breaks                                                          15737
+(5,7) control no_chain runs                                                            35103
+(5,7) control no_licence breaks                                                        4670
+(5,7) control no_licence runs                                                          35103
+(5,7) instances                                                                        8742
+(5,7) longest sequence                                                                 6
+(7,11) (EX) holds for this J1                                                          12175
+(7,11) (J, J1) pairs                                                                   12175
+(7,11) EX decision cross-checked by brute force                                        9804
+(7,11) constructions                                                                   33309
+(7,11) constructions OK                                                                33309
+(7,11) constructions with a licence in use                                             1947
+(7,11) constructions with a sequence of length >= 1                                    3985
+(7,11) constructions with a sequence of length >= 2                                    401
+(7,11) control no_chain breaks                                                         3985
+(7,11) control no_chain runs                                                           33309
+(7,11) control no_licence breaks                                                       1155
+(7,11) control no_licence runs                                                         33309
+(7,11) instances                                                                       8582
+(7,11) longest sequence                                                                4
+CONTROL not consecutive (2,5) (EX) holds for this J1                                   9924
+CONTROL not consecutive (2,5) (J, J1) pairs                                            9924
+CONTROL not consecutive (2,5) CONSTRUCTION BREAKS                                      13923
+CONTROL not consecutive (2,5) EX decision cross-checked by brute force                 3105
+CONTROL not consecutive (2,5) constructions                                            19813
+CONTROL not consecutive (2,5) constructions OK                                         5890
+CONTROL not consecutive (2,5) constructions with a licence in use                      680
+CONTROL not consecutive (2,5) constructions with a sequence of length >= 1             1541
+CONTROL not consecutive (2,5) constructions with a sequence of length >= 2             265
+CONTROL not consecutive (2,5) control no_chain breaks                                  15464
+CONTROL not consecutive (2,5) control no_chain runs                                    19813
+CONTROL not consecutive (2,5) control no_licence breaks                                13925
+CONTROL not consecutive (2,5) control no_licence runs                                  19813
+CONTROL not consecutive (2,5) instances                                                7967
+CONTROL not consecutive (2,5) longest sequence                                         4
+CONTROL not consecutive (3,7) (EX) holds for this J1                                   7213
+CONTROL not consecutive (3,7) (J, J1) pairs                                            7213
+CONTROL not consecutive (3,7) CONSTRUCTION BREAKS                                      8322
+CONTROL not consecutive (3,7) EX decision cross-checked by brute force                 2250
+CONTROL not consecutive (3,7) constructions                                            14422
+CONTROL not consecutive (3,7) constructions OK                                         6100
+CONTROL not consecutive (3,7) constructions with a licence in use                      645
+CONTROL not consecutive (3,7) constructions with a sequence of length >= 1             1513
+CONTROL not consecutive (3,7) constructions with a sequence of length >= 2             106
+CONTROL not consecutive (3,7) control no_chain breaks                                  9835
+CONTROL not consecutive (3,7) control no_chain runs                                    14422
+CONTROL not consecutive (3,7) control no_licence breaks                                8429
+CONTROL not consecutive (3,7) control no_licence runs                                  14422
+CONTROL not consecutive (3,7) instances                                                5434
+CONTROL not consecutive (3,7) longest sequence                                         3
+reasons for breaks:
+   CONTROL not consecutive (2,5): phi fails m_p(u) | phi(u) or leaves J             13923
+   CONTROL not consecutive (3,7): phi fails m_p(u) | phi(u) or leaves J             8322
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=31 a=502 J1=252..266: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=31 a=502 J1=252..266: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=47 a=351 J1=176..198: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=47 a=351 J1=176..198: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=47 a=351 J1=177..199: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=47 a=351 J1=177..199: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=34 a=1431 J1=716..732: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=34 a=1431 J1=716..732: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=27 a=299 J1=150..162: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=27 a=299 J1=151..163: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=27 a=299 J1=151..163: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=19 a=1333 J1=667..675: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=19 a=1333 J1=667..675: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=19 a=1333 J1=668..676: phi fails m_p(u) | phi(u) or leaves J
+   example: CONTROL not consecutive (2,5) q=2 p=5 L=19 a=1333 J1=668..676: phi fails m_p(u) | phi(u) or leaves J

@@ -1,0 +1,6 @@
+results: {'skip': 171, 'ok': 229} time 11s
+windows with licences used: 87  licences in total: 387  sources routed through a chain: 8858  chain steps through a licence: 331  longest chain: 4
+
+real	0m12.313s
+user	0m0.015s
+sys	0m0.000s

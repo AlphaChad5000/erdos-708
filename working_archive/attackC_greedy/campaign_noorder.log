@@ -1,0 +1,11 @@
+p 19 L 1000 obj noorder: best 1.000 class None X 0 allow 0 unserved 0; x = 1755897932; maxflow None / 713; 60s
+p 19 L 3000 obj noorder: best 1.000 class None X 0 allow 0 unserved 0; x = 1059395035744; maxflow None / 2479; 60s
+p 23 L 1000 obj noorder: best 0.900 class None X 1 allow 0 unserved 0; x = 6799663863; maxflow None / 669; 60s
+p 19 L 6000 obj noorder: best 0.900 class None X 1 allow 0 unserved 0; x = 1356743591913856; maxflow None / 5262; 60s
+p 23 L 3000 obj noorder: best 1.000 class None X 0 allow 0 unserved 0; x = 28124519142448; maxflow None / 2379; 60s
+p 29 L 1000 obj noorder: best 0.900 class None X 1 allow 0 unserved 0; x = 56444825402; maxflow None / 631; 60s
+p 23 L 6000 obj noorder: best 1.200 class None X -2 allow 0 unserved 0; x = 1982913194318180; maxflow 5101 / 5101; 60s
+p 29 L 2000 obj noorder: best 1.200 class None X -2 allow 0 unserved 0; x = 1804815909479; maxflow 1438 / 1438; 60s
+
+SUMMARY 121s
+noorder      worst 1.200 at (29, 2000); failures (L, p): [(2000, 29), (6000, 23)]

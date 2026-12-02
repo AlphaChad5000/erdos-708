@@ -1,0 +1,8 @@
+p=127, all z=1, theta=0, decreasing prime, L=277: lhs=244 rhs=244 N=247 sources=3 ok
+p=127, all z=1, theta=0, increasing prime, L=277: lhs=41 rhs=244 N=247 sources=3 ok
+p=127, all z=1, theta=0, decreasing prime, L=278: lhs=245 rhs=244 N=248 sources=4 (star) FAILS
+p=127, all z=1, theta=0, increasing prime, L=278: lhs=41 rhs=244 N=248 sources=4 ok
+p=127, all z=1, theta=0, decreasing prime, L=314: lhs=274 rhs=271 N=278 sources=7 (star) FAILS
+p=127, all z=1, theta=0, increasing prime, L=314: lhs=43 rhs=271 N=278 sources=7 ok
+p=127, z_r=0.50..0.79 increasing with r (all heavy, order forced), theta=0.4, L=278: lhs=245 rhs=244 N=248 sources=4 (star) FAILS
+p=127, z_r=0.50..0.79 increasing with r (all heavy, order forced), theta=0.4, L=314: lhs=274 rhs=271 N=278 sources=7 (star) FAILS

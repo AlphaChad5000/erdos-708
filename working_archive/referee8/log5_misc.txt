@@ -1,0 +1,45 @@
+(a) P = primes <= y, M <= 60000: last M with S2 < S0, and number of such M
+    y=2: last bad M = 60000, #bad M = 60000
+    y=3: last bad M = 7, #bad M = 5
+    y=5: last bad M = 3, #bad M = 3
+    y=7: last bad M = 3, #bad M = 3
+    y=11: last bad M = 3, #bad M = 3
+    y=13: last bad M = 3, #bad M = 3
+    y=17: last bad M = 3, #bad M = 3
+    y=19: last bad M = 3, #bad M = 3
+    over all primes 5 <= y <= 60000: max over y of last bad M = 3 (at y=5)
+    all y>=5 have last bad M <= 3: True
+    densities for P=[2]: S0=1/2, S2=1/4, S2-S0=-1/4
+    densities for P=[2, 3]: S0=1/3, S2=7/18, S2-S0=1/18
+    densities for P=[2, 3, 5]: S0=4/15, S2=103/225, S2-S0=43/225
+    densities for P=[2, 3, 5, 7]: S0=8/35, S2=1847/3675, S2-S0=1007/3675
+(b) least Y>=3 with Y - pi(Y-1) >= (1+8.7 theta) n   [c = 97/10]
+    n=100      theta=0.0   Y=131       Y/((1+8.7theta)n)=1.3100  pi(Y-1)/n=0.3100  1/ln n=0.2171
+    n=100      theta=0.01  Y=143       Y/((1+8.7theta)n)=1.3155  pi(Y-1)/n=0.3400  1/ln n=0.2171
+    n=100      theta=0.1   Y=238       Y/((1+8.7theta)n)=1.2727  pi(Y-1)/n=0.5100  1/ln n=0.2171
+    n=100      theta=0.5   Y=653       Y/((1+8.7theta)n)=1.2206  pi(Y-1)/n=1.1800  1/ln n=0.2171
+    n=100      theta=1.0   Y=1161      Y/((1+8.7theta)n)=1.1969  pi(Y-1)/n=1.9100  1/ln n=0.2171
+    n=1000     theta=0.0   Y=1196      Y/((1+8.7theta)n)=1.1960  pi(Y-1)/n=0.1960  1/ln n=0.1448
+    n=1000     theta=0.01  Y=1297      Y/((1+8.7theta)n)=1.1932  pi(Y-1)/n=0.2100  1/ln n=0.1448
+    n=1000     theta=0.1   Y=2197      Y/((1+8.7theta)n)=1.1749  pi(Y-1)/n=0.3270  1/ln n=0.1448
+    n=1000     theta=0.5   Y=6151      Y/((1+8.7theta)n)=1.1497  pi(Y-1)/n=0.8010  1/ln n=0.1448
+    n=1000     theta=1.0   Y=11037     Y/((1+8.7theta)n)=1.1378  pi(Y-1)/n=1.3370  1/ln n=0.1448
+    n=10000    theta=0.0   Y=11373     Y/((1+8.7theta)n)=1.1373  pi(Y-1)/n=0.1373  1/ln n=0.1086
+    n=10000    theta=0.01  Y=12343     Y/((1+8.7theta)n)=1.1355  pi(Y-1)/n=0.1473  1/ln n=0.1086
+    n=10000    theta=0.1   Y=21070     Y/((1+8.7theta)n)=1.1267  pi(Y-1)/n=0.2370  1/ln n=0.1086
+    n=10000    theta=0.5   Y=59518     Y/((1+8.7theta)n)=1.1125  pi(Y-1)/n=0.6018  1/ln n=0.1086
+    n=10000    theta=1.0   Y=107216    Y/((1+8.7theta)n)=1.1053  pi(Y-1)/n=1.0216  1/ln n=0.1086
+    n=100000   theta=0.0   Y=110486    Y/((1+8.7theta)n)=1.1049  pi(Y-1)/n=0.1049  1/ln n=0.0869
+    n=100000   theta=0.01  Y=120001    Y/((1+8.7theta)n)=1.1040  pi(Y-1)/n=0.1130  1/ln n=0.0869
+    n=100000   theta=0.1   Y=205414    Y/((1+8.7theta)n)=1.0985  pi(Y-1)/n=0.1841  1/ln n=0.0869
+    n=100000   theta=0.5   Y=582799    Y/((1+8.7theta)n)=1.0893  pi(Y-1)/n=0.4780  1/ln n=0.0869
+    n=100000   theta=1.0   Y=1052289   Y/((1+8.7theta)n)=1.0848  pi(Y-1)/n=0.8229  1/ln n=0.0869
+    n=1000000  theta=0.0   Y=1084604   Y/((1+8.7theta)n)=1.0846  pi(Y-1)/n=0.0846  1/ln n=0.0724
+    n=1000000  theta=0.01  Y=1178367   Y/((1+8.7theta)n)=1.0841  pi(Y-1)/n=0.0914  1/ln n=0.0724
+    n=1000000  theta=0.1   Y=2020350   Y/((1+8.7theta)n)=1.0804  pi(Y-1)/n=0.1504  1/ln n=0.0724
+    n=1000000  theta=0.5   Y=5746599   Y/((1+8.7theta)n)=1.0741  pi(Y-1)/n=0.3966  1/ln n=0.0724
+    n=1000000  theta=1.0   Y=10388664  Y/((1+8.7theta)n)=1.0710  pi(Y-1)/n=0.6887  1/ln n=0.0724
+    Y - pi(Y-1) nondecreasing on [3, 12000000]: True
+    condition (2) and the final bounds verified on 40000 random configurations of largest prime factors
+(c) root of e^{-lam}(2+lam)=1: lam = 1.146193
+    pi(q-1) <= (q-1)/2 for all odd primes q < 2e6: True (equality only for q in [3, 5, 7])

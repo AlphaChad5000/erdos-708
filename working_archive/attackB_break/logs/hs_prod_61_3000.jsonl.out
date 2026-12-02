@@ -1,0 +1,9 @@
+p=61 L=3000 t=61 X=49: min H=930 S=0 A=1189 D=930 E/A=0.2178 (centred -0.1943) | worst over all X: E/A=0.2118 at X=48, min D=938 at X=48 | starts 61
+p=61 L=3000 t=76.25 X=39: min H=1032 S=20 A=1199 D=1012 E/A=0.1560 (centred -0.1843) | worst over all X: E/A=0.1983 at X=48, min D=954 at X=48 | starts 62
+p=61 L=3000 t=97.6 X=31: min H=1137 S=65 A=1207 D=1072 E/A=0.1118 (centred -0.1524) | worst over all X: E/A=0.1807 at X=48, min D=975 at X=48 | starts 59
+p=61 L=3000 t=152.5 X=20: min H=1337 S=198 A=1218 D=1139 E/A=0.0649 (centred -0.0624) | worst over all X: E/A=0.1193 at X=48, min D=1048 at X=48 | starts 62
+p=61 L=3000 t=244 X=12: min H=1578 S=397 A=1226 D=1181 E/A=0.0367 (centred -0.0024) | worst over all X: E/A=0.0824 at X=48, min D=1092 at X=48 | starts 60
+p=61 L=3000 t=488 X=6: min H=1882 S=691 A=1232 D=1191 E/A=0.0333 (centred 0.0333) | worst over all X: E/A=0.0381 at X=4, min D=1187 at X=4 | starts 75
+p=61 L=3000 t=1000 X=3: min H=2163 S=976 A=1235 D=1187 E/A=0.0389 (centred 0.0381) | worst over all X: E/A=0.0389 at X=3, min D=1187 at X=3 | starts 98
+p=61 L=3000 t=1220 X=2: min H=2318 S=1127 A=1236 D=1191 E/A=0.0364 (centred 0.0332) | worst over all X: E/A=0.0364 at X=2, min D=1191 at X=2 | starts 116
+p=61 L=3000 best rho'=0.0735 deficit=0 (start rand) U={'S': 33, 'A': 13, 'H': 701, 'D': 668, 'E': -655, 'A_low': 721} gens(first)=[37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48] analyses=546

@@ -1,0 +1,6 @@
+[0s] new best ratio 0.20000 {'M': 48, 'p': None, 'LHS': np.float64(10.0), 'RHS': np.float64(50.0), 'z': {2: 1.0, 3: 1.0, 5: 1.0, 7: 1.0, 11: 1.0, 31: 1.0, 37: 1.0, 41: 1.0}}
+[1s] new best ratio 0.28571 {'M': 12, 'p': None, 'LHS': np.float64(2.0), 'RHS': np.float64(7.0), 'z': {2: 1.0, 3: 1.0, 7: 1.0, 11: 1.0}}
+[1s] new best ratio 0.30000 {'M': 12, 'p': None, 'LHS': np.float64(1.5), 'RHS': np.float64(5.0), 'z': {2: 1.0, 3: 0.5, 11: 0.6635}}
+[2s] new best ratio 0.33333 {'M': 8, 'p': None, 'LHS': np.float64(1.0), 'RHS': np.float64(3.0), 'z': {2: 1.0}}
+runs 9651, best ratio (np.float64(0.3333333333333333), {'M': 8, 'p': None, 'LHS': np.float64(1.0), 'RHS': np.float64(3.0), 'z': {2: 1.0}})
+time 600s

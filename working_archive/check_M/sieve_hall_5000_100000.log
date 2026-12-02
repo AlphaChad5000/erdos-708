@@ -1,0 +1,6 @@
+L=5000: smallest slack 12 at p=3 (F_J=2500, F_L=2500, Psi=12)
+L=20000: smallest slack 14 at p=3 (F_J=10000, F_L=10000, Psi=14)
+L=100000: smallest slack 16 at p=3 (F_J=50000, F_L=50000, Psi=16)
+overall smallest slack 12 at L=5000 p=3
+
+[exited with code 0]

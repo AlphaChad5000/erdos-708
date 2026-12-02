@@ -1,0 +1,20 @@
+31 30000 small {'max_per_d_and_type': 7, 'at': (51, 1020), 'intrusions_on_types_gt_L': 0}
+31 30000 fewfut {'max_per_d_and_type': 5, 'at': (121, 1452), 'intrusions_on_types_gt_L': 1}
+31 30000 pressure {'max_per_d_and_type': 7, 'at': (32, 1536), 'intrusions_on_types_gt_L': 3}
+31 30000 maxfut {'max_per_d_and_type': 5, 'at': (98, 980), 'intrusions_on_types_gt_L': 3}
+29 20000 small {'max_per_d_and_type': 6, 'at': (50, 550), 'intrusions_on_types_gt_L': 0}
+29 20000 fewfut {'max_per_d_and_type': 5, 'at': (49, 441), 'intrusions_on_types_gt_L': 0}
+29 20000 pressure {'max_per_d_and_type': 5, 'at': (19, 855), 'intrusions_on_types_gt_L': 1}
+29 20000 maxfut {'max_per_d_and_type': 6, 'at': (50, 550), 'intrusions_on_types_gt_L': 1}
+23 20000 small {'max_per_d_and_type': 6, 'at': (28, 700), 'intrusions_on_types_gt_L': 0}
+23 20000 fewfut {'max_per_d_and_type': 4, 'at': (125, 750), 'intrusions_on_types_gt_L': 0}
+23 20000 pressure {'max_per_d_and_type': 4, 'at': (125, 750), 'intrusions_on_types_gt_L': 0}
+23 20000 maxfut {'max_per_d_and_type': 5, 'at': (52, 936), 'intrusions_on_types_gt_L': 0}
+13 50000 small {'max_per_d_and_type': 2, 'at': (968, 4840), 'intrusions_on_types_gt_L': 0}
+13 50000 fewfut {'max_per_d_and_type': 2, 'at': (847, 12705), 'intrusions_on_types_gt_L': 0}
+13 50000 pressure {'max_per_d_and_type': 2, 'at': (847, 12705), 'intrusions_on_types_gt_L': 0}
+13 50000 maxfut {'max_per_d_and_type': 2, 'at': (768, 4608), 'intrusions_on_types_gt_L': 0}
+17 650 small {'max_per_d_and_type': 2, 'at': (5, 30), 'intrusions_on_types_gt_L': 0}
+17 650 fewfut {'max_per_d_and_type': 0, 'at': None, 'intrusions_on_types_gt_L': 0}
+17 650 pressure {'max_per_d_and_type': 0, 'at': None, 'intrusions_on_types_gt_L': 0}
+17 650 maxfut {'max_per_d_and_type': 1, 'at': (4, 20), 'intrusions_on_types_gt_L': 0}

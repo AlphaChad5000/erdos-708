@@ -1,0 +1,4 @@
+p=23 L=300000 t=23 X=13034: min H=2791 S=0 A=4097 D=2791 E/A=0.3188 (centred -0.3361) | worst over all X: E/A=0.3184 at X=13013, min D=2793 at X=13013 | starts 8
+p=23 L=300000 t=184 X=1632: min H=13080 S=8946 A=4988 D=4134 E/A=0.1712 (centred 0.1696) | worst over all X: E/A=0.1715 at X=1620, min D=4129 at X=1848 | starts 9
+p=23 L=300000 t=460 X=650: min H=23179 S=18546 A=5173 D=4633 E/A=0.1044 (centred 0.1034) | worst over all X: E/A=0.1575 at X=1445, min D=4194 at X=1701 | starts 10
+p=23 L=300000 t=1380 X=216: min H=41270 S=36366 A=5305 D=4904 E/A=0.0756 (centred -0.0368) | worst over all X: E/A=0.1752 at X=13013, min D=3380 at X=13013 | starts 9

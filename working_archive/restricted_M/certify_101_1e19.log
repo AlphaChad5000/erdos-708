@@ -1,0 +1,7 @@
+PREDICTION (model, written before the exact run): p=101 L=1e19 t=1212: E/A=1.005561 frac=(S-H)/S=0.000840 S~1.464e11
+  [psi p=101] S1 = primes <= 31 (100,555,278 numbers), S2 = 14 primes (2,215,628 numbers), built in 2.3s
+{"p": 101, "L": "10000000000000000000", "t": 1212, "X": 8250825082508250, "k1": 11, "S1_primes_upto": 31, "H": 145768280312, "S": 145890520903, "A": 22031256007, "E": 22153496598, "E_over_A": 1.0055485075821897, "H_minus_S": -122240591, "secs": 8.2}
+  [psi p=101] S1 = primes <= 37 (185,272,518 numbers), S2 = 13 primes (1,191,579 numbers), built in 4.3s
+{"p": 101, "L": "10000000000000000000", "t": 1212, "X": 8250825082508250, "k1": 12, "S1_primes_upto": 37, "H": 145768280312, "S": 145890520903, "A": 22031256007, "E": 22153496598, "E_over_A": 1.0055485075821897, "H_minus_S": -122240591, "secs": 7.6}
+SPLITS AGREE
+HALL VIOLATED: hosts H < sources S, so Statement (M) fails for this window

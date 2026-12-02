@@ -1,0 +1,1 @@
+small 0 {'cases': 213200, 'sets': 533, 'viol_D': 0, 'viol_E': 0, 'tight_D': 118784, 'tight_E': 28111, 'viol_LU': 0, 'min_slack_D': 0, 'min_delta': 0, 'maxN': 98670, 'maxM': 400} time 3.5

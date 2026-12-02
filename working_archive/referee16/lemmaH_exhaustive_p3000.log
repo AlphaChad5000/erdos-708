@@ -1,0 +1,6 @@
+Lemma H exhaustive: 390 sets H of primes < 50 with prod H <= 3000
+windows (H, L, x) checked: 735102409
+failures: 0
+(H, L) with RHS > 0 and slack 0 (p = next prime): 0
+largest RHS/LHSmin (p = next prime): (0.8470458310325787, ((2, 3, 5, 7, 11), 13))
+time 3.9s

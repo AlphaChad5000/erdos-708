@@ -1,0 +1,5 @@
+103 sets, PMAX 300, LCAP 2000
+Step 2 windows (H, a-summed, L, x): 12020538, failures 0, cases with equality (b>0): 40652
+Step 1 identity failures: 0; proof bound > true min: 0
+[C3] windows: 4718778, failures 0, equality cases 8721
+time 0.3s

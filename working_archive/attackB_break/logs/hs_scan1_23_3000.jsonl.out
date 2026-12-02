@@ -1,0 +1,6 @@
+p=23 L=3000 t=23 X=[117, 119, 121, 125, 128, 130] rho=0.2622 (centred -0.2477) | all-X worst rho=0.2622 at X=130 D=394 A=534 | starts 18
+p=23 L=3000 t=25.3 X=[108, 112, 117, 121, 126, 130] rho=0.2603 (centred -0.2459) | all-X worst rho=0.2603 at X=130 D=395 A=534 | starts 19
+p=23 L=3000 t=29.9 X=[90, 95, 99, 102, 108, 112] rho=0.2247 (centred -0.2234) | all-X worst rho=0.2509 at X=130 D=400 A=534 | starts 20
+p=23 L=3000 t=36.8 X=[75, 77, 80, 84, 88, 91] rho=0.1733 (centred -0.1791) | all-X worst rho=0.2341 at X=130 D=409 A=534 | starts 20
+p=23 L=3000 t=50.6 X=[54, 56, 57, 63, 64, 66] rho=0.1180 (centred -0.0903) | all-X worst rho=0.2041 at X=130 D=425 A=534 | starts 17
+p=23 L=3000 t=80.5 X=[34, 35, 36, 38, 39, 40] rho=0.0684 (centred 0.0085) | all-X worst rho=0.1178 at X=128 D=472 A=535 | starts 22

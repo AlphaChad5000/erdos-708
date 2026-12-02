@@ -1,0 +1,91 @@
+q0=2 (period 1, largest deficit 0, all l):
+    p=3: holds
+    p=5: holds
+    p=7: holds
+    p=11: holds
+    p=13: holds
+    p=17: holds
+    p=19: holds
+    p=23: holds
+    p=29: holds
+    p=31: holds
+    p=37: holds
+    p=41: holds
+    p=43: holds
+q0=3 (period 2, largest deficit 1, all l):
+    p=5: holds
+    p=7: holds
+    p=11: holds
+    p=13: holds
+    p=17: holds
+    p=19: holds
+    p=23: holds
+    p=29: holds
+    p=31: holds
+    p=37: holds
+    p=41: holds
+    p=43: holds
+q0=5 (period 6, largest deficit 1, all l):
+    p=7: holds
+    p=11: holds
+    p=13: holds
+    p=17: holds
+    p=19: holds
+    p=23: holds
+    p=29: holds
+    p=31: holds
+    p=37: holds
+    p=41: holds
+    p=43: holds
+q0=7 (period 30, largest deficit 2, all l):
+    p=11: holds
+    p=13: holds
+    p=17: holds
+    p=19: holds
+    p=23: holds
+    p=29: holds
+    p=31: holds
+    p=37: holds
+    p=41: holds
+    p=43: holds
+q0=11 (period 210, largest deficit 3, all l):
+    p=13: FAILS first at l=19 (deficit 3, allowance 2)
+    p=17: holds
+    p=19: holds
+    p=23: holds
+    p=29: holds
+    p=31: holds
+    p=37: holds
+    p=41: holds
+    p=43: holds
+q0=13 (period 2310, largest deficit 6, all l):
+    p=17: FAILS first at l=19 (deficit 3, allowance 2)
+    p=19: FAILS first at l=43 (deficit 4, allowance 3)
+    p=23: FAILS first at l=83 (deficit 5, allowance 4)
+    p=29: FAILS first at l=107 (deficit 6, allowance 5)
+    p=31: holds
+    p=37: holds
+    p=41: holds
+    p=43: holds
+q0=17 (period 30030, largest deficit 9, all l):
+    p=19: FAILS first at l=19 (deficit 3, allowance 2)
+    p=23: FAILS first at l=31 (deficit 4, allowance 3)
+    p=29: FAILS first at l=47 (deficit 5, allowance 4)
+    p=31: FAILS first at l=83 (deficit 6, allowance 5)
+    p=37: FAILS first at l=89 (deficit 7, allowance 6)
+    p=41: FAILS first at l=109 (deficit 8, allowance 7)
+    p=43: FAILS first at l=113 (deficit 9, allowance 8)
+
+p=3: (R) holds for every q0 < p  =>  (M) holds for p
+p=5: (R) holds for every q0 < p  =>  (M) holds for p
+p=7: (R) holds for every q0 < p  =>  (M) holds for p
+p=11: (R) holds for every q0 < p  =>  (M) holds for p
+p=13: not settled by (R) (q0=11: FAILS first at l=19 (deficit 3, allowance 2))
+p=17: not settled by (R) (q0=13: FAILS first at l=19 (deficit 3, allowance 2))
+p=19: not settled by (R) (q0=13: FAILS first at l=43 (deficit 4, allowance 3))
+p=23: not settled by (R) (q0=13: FAILS first at l=83 (deficit 5, allowance 4))
+p=29: not settled by (R) (q0=13: FAILS first at l=107 (deficit 6, allowance 5))
+p=31: not settled by (R) (q0=17: FAILS first at l=83 (deficit 6, allowance 5))
+p=37: not settled by (R) (q0=17: FAILS first at l=89 (deficit 7, allowance 6))
+p=41: not settled by (R) (q0=17: FAILS first at l=109 (deficit 8, allowance 7))
+p=43: not settled by (R) (q0=17: FAILS first at l=113 (deficit 9, allowance 8))

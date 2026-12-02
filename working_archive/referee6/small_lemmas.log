@@ -1,0 +1,27 @@
+Lemma P brute force, d<d'<=26, M in [12d'+1, 15d'+1], all x mod lcm: min union = 25 at (1, 2, 25, 1, 25, 13) cases: 2439003
+Lemma P table: min over coprime u>v of 13+g(max(13,floor(12u/v))) = 24
+   u=2: (v, Nmin, g) = [(1, 24, 12)]
+   u=3: (v, Nmin, g) = [(1, 36, 24), (2, 18, 12)]
+   u=4: (v, Nmin, g) = [(1, 48, 36), (3, 16, 12)]
+   u=5: (v, Nmin, g) = [(1, 60, 48), (2, 30, 24), (3, 20, 16), (4, 15, 12)]
+   u=6: (v, Nmin, g) = [(1, 72, 60), (5, 14, 11)]
+   u=7: (v, Nmin, g) = [(1, 84, 72), (2, 42, 36), (3, 28, 24), (4, 21, 18), (5, 16, 13), (6, 14, 12)]
+(O1) min over all starts of #{div by 3 or 5} among 17 consecutive odd: 7
+(O2) min over all starts of #{div by 5 or 7} among 19 consecutive odd: 5
+   with 16 odd / (3,5): 7 ; with 18 odd / (5,7): 4
+e(p,p~) for q*=17: {(7, 11): (10, 2, 8), (5, 7): (12, 3, 9), (3, 5): (10, 4, 6), (3, 7): (7, 3, 4)}
+e(p,p~) for q*=19: {(5, 7): (13, 3, 10), (5, 11): (8, 2, 6), (5, 13): (7, 2, 5), (3, 5): (11, 4, 7), (3, 7): (8, 3, 5), (2, 3): (12, 6, 6)}
+true minima of #(A(p~ delta/p) minus L) [delta/p scaled to 1], N<=22:
+   q*=17 (p,p~)=(7,11): claimed e=8, true min=8
+   q*=17 (p,p~)=(5,7): claimed e=9, true min=9
+   q*=17 (p,p~)=(3,5): claimed e=6, true min=6
+   q*=17 (p,p~)=(3,7): claimed e=4, true min=4
+   q*=19 (p,p~)=(5,7): claimed e=10, true min=10
+   q*=19 (p,p~)=(5,11): claimed e=6, true min=6
+   q*=19 (p,p~)=(5,13): claimed e=5, true min=5
+   q*=19 (p,p~)=(3,5): claimed e=7, true min=7
+   q*=19 (p,p~)=(3,7): claimed e=5, true min=5
+   q*=19 (p,p~)=(2,3): claimed e=6, true min=6
+floor(7*13/11)= 8  floor(11*13/13)= 11  143/7 = 20.428571428571427
+powers of two in (M/6, M] max count: 3
+time 3.3

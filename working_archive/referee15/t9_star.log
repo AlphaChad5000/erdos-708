@@ -1,0 +1,73 @@
+Part 1: explicit counterexample to (star)
+  p=29, all z=7/12, theta=7/12, ties by increasing prime, L=116: lhs=29 rhs=74  (N=75, sources=1, F2 bound N-lhs=46)  ok
+  p=29, all z=7/12, theta=7/12, ties by increasing prime, L=123: lhs=31 rhs=78  (N=79, sources=1, F2 bound N-lhs=48)  ok
+  p=29, all z=7/12, theta=7/12, ties by increasing prime, L=124: lhs=31 rhs=78  (N=80, sources=2, F2 bound N-lhs=49)  ok
+  p=29, all z=7/12, theta=7/12, ties by increasing prime, L=125: lhs=32 rhs=79  (N=81, sources=2, F2 bound N-lhs=49)  ok
+  p=29, all z=7/12, theta=7/12, ties by decreasing prime, L=116: lhs=74 rhs=74  (N=75, sources=1, F2 bound N-lhs=1)  ok
+  p=29, all z=7/12, theta=7/12, ties by decreasing prime, L=123: lhs=78 rhs=78  (N=79, sources=1, F2 bound N-lhs=1)  ok
+  p=29, all z=7/12, theta=7/12, ties by decreasing prime, L=124: lhs=79 rhs=78  (N=80, sources=2, F2 bound N-lhs=1)  (star) FAILS
+  p=29, all z=7/12, theta=7/12, ties by decreasing prime, L=125: lhs=80 rhs=79  (N=81, sources=2, F2 bound N-lhs=1)  (star) FAILS
+  p=29, z_r = 0.50,0.51,..,0.58 (increasing with r; order forced), theta=0.9, L=116: lhs=74 rhs=74 (N=75, sources=1) ok
+  p=29, z_r = 0.50,0.51,..,0.58 (increasing with r; order forced), theta=0.9, L=124: lhs=79 rhs=78 (N=80, sources=2) (star) FAILS
+  terms (n, l_n, z0, |Q|+Lambda) at L=124, decreasing order: [(115, 1, 1, 6), (69, 1, 1, 7), (46, 2, 2, 8), (95, 1, 1, 6), (57, 2, 2, 7), (38, 3, 2, 8), (119, 1, 1, 5), (85, 1, 1, 6), (51, 2, 2, 7), (34, 3, 2, 8), (91, 1, 1, 5), (65, 1, 1, 6), (39, 3, 3, 7), (26, 4, 3, 8), (121, 1, 1, 4), (77, 1, 1, 5), (55, 2, 2, 6), (33, 3, 3, 7), (22, 5, 3, 8), (49, 2, 2, 5), (35, 3, 3, 6), (21, 5, 4, 7), (14, 8, 4, 8), (25, 4, 4, 6), (15, 8, 6, 7), (10, 12, 4, 8), (9, 13, 8, 7), (6, 20, 5, 8), (4, 31, 7, 8)]
+Part 2: instances: 540  every L <= 40000
+  A equal light                order decreasing prime  instances  27  with a failing L:  20
+       p=29: first failing L=124, last failing L<=40000: 224, number of failing L=57, (min slack, at L)=(-1, 124)
+       p=31: first failing L=124, last failing L<=40000: 269, number of failing L=130, (min slack, at L)=(-4, 222)
+       p=37: first failing L=148, last failing L<=40000: 391, number of failing L=234, (min slack, at L)=(-5, 236)
+       p=41: first failing L=164, last failing L<=40000: 499, number of failing L=336, (min slack, at L)=(-8, 282)
+       p=43: first failing L=172, last failing L<=40000: 751, number of failing L=555, (min slack, at L)=(-13, 476)
+       p=47: first failing L=188, last failing L<=40000: 975, number of failing L=782, (min slack, at L)=(-16, 476)
+       p=53: first failing L=212, last failing L<=40000: 1219, number of failing L=1005, (min slack, at L)=(-21, 620)
+       p=59: first failing L=236, last failing L<=40000: 1571, number of failing L=1306, (min slack, at L)=(-26, 870)
+       p=61: first failing L=244, last failing L<=40000: 1883, number of failing L=1618, (min slack, at L)=(-33, 870)
+       p=67: first failing L=268, last failing L<=40000: 2183, number of failing L=1916, (min slack, at L)=(-43, 1162)
+       p=71: first failing L=284, last failing L<=40000: 2671, number of failing L=2388, (min slack, at L)=(-51, 1162)
+       p=73: first failing L=292, last failing L<=40000: 3155, number of failing L=2862, (min slack, at L)=(-62, 1518)
+       p=79: first failing L=316, last failing L<=40000: 3731, number of failing L=3407, (min slack, at L)=(-77, 1990)
+       p=83: first failing L=332, last failing L<=40000: 4355, number of failing L=4024, (min slack, at L)=(-89, 1990)
+       p=89: first failing L=356, last failing L<=40000: 5003, number of failing L=4595, (min slack, at L)=(-105, 2444)
+       p=97: first failing L=388, last failing L<=40000: 5743, number of failing L=5344, (min slack, at L)=(-122, 2710)
+       p=101: first failing L=404, last failing L<=40000: 6647, number of failing L=6217, (min slack, at L)=(-137, 2968)
+       p=127: first failing L=508, last failing L<=40000: 11874, number of failing L=11359, (min slack, at L)=(-259, 6232)
+       p=151: first failing L=604, last failing L<=40000: 19039, number of failing L=18421, (min slack, at L)=(-430, 9492)
+       p=199: first failing L=796, last failing L<=40000: 40000, number of failing L=39205, (min slack, at L)=(-957, 17816)
+  A equal light                order increasing prime  instances  27  with a failing L:   0
+  A equal light                order random            instances  27  with a failing L:   0
+  B all heavy                  order decreasing prime  instances  27  with a failing L:   3
+       p=127: first failing L=278, last failing L<=40000: 338, number of failing L=57, (min slack, at L)=(-3, 314)
+       p=151: first failing L=334, last failing L<=40000: 569, number of failing L=235, (min slack, at L)=(-7, 478)
+       p=199: first failing L=454, last failing L<=40000: 1143, number of failing L=670, (min slack, at L)=(-23, 818)
+  B all heavy                  order increasing prime  instances  27  with a failing L:   0
+  B all heavy                  order random            instances  27  with a failing L:   0
+  C small heavy, large light   order decreasing prime  instances  27  with a failing L:   0
+  C small heavy, large light   order increasing prime  instances  27  with a failing L:   0
+  C small heavy, large light   order random            instances  27  with a failing L:   0
+  D large heavy, small light   order decreasing prime  instances  27  with a failing L:   1
+       p=199: first failing L=1412, last failing L<=40000: 1908, number of failing L=405, (min slack, at L)=(-5, 1772)
+  D large heavy, small light   order increasing prime  instances  27  with a failing L:   0
+  D large heavy, small light   order random            instances  27  with a failing L:   0
+  E random strict              order forced            instances 162  with a failing L:   0
+  F strict increasing light    order forced            instances  27  with a failing L:  20
+       p=29: first failing L=124, last failing L<=40000: 224, number of failing L=57, (min slack, at L)=(-1, 124)
+       p=31: first failing L=124, last failing L<=40000: 269, number of failing L=130, (min slack, at L)=(-4, 222)
+       p=37: first failing L=148, last failing L<=40000: 391, number of failing L=234, (min slack, at L)=(-5, 236)
+       p=41: first failing L=164, last failing L<=40000: 499, number of failing L=336, (min slack, at L)=(-8, 282)
+       p=43: first failing L=172, last failing L<=40000: 751, number of failing L=555, (min slack, at L)=(-13, 476)
+       p=47: first failing L=188, last failing L<=40000: 975, number of failing L=782, (min slack, at L)=(-16, 476)
+       p=53: first failing L=212, last failing L<=40000: 1219, number of failing L=1005, (min slack, at L)=(-21, 620)
+       p=59: first failing L=236, last failing L<=40000: 1571, number of failing L=1306, (min slack, at L)=(-26, 870)
+       p=61: first failing L=244, last failing L<=40000: 1883, number of failing L=1618, (min slack, at L)=(-33, 870)
+       p=67: first failing L=268, last failing L<=40000: 2183, number of failing L=1916, (min slack, at L)=(-43, 1162)
+       p=71: first failing L=284, last failing L<=40000: 2671, number of failing L=2388, (min slack, at L)=(-51, 1162)
+       p=73: first failing L=292, last failing L<=40000: 3155, number of failing L=2862, (min slack, at L)=(-62, 1518)
+       p=79: first failing L=316, last failing L<=40000: 3731, number of failing L=3407, (min slack, at L)=(-77, 1990)
+       p=83: first failing L=332, last failing L<=40000: 4355, number of failing L=4024, (min slack, at L)=(-89, 1990)
+       p=89: first failing L=356, last failing L<=40000: 5003, number of failing L=4595, (min slack, at L)=(-105, 2444)
+       p=97: first failing L=388, last failing L<=40000: 5743, number of failing L=5344, (min slack, at L)=(-122, 2710)
+       p=101: first failing L=404, last failing L<=40000: 6647, number of failing L=6217, (min slack, at L)=(-137, 2968)
+       p=127: first failing L=508, last failing L<=40000: 11874, number of failing L=11359, (min slack, at L)=(-259, 6232)
+       p=151: first failing L=604, last failing L<=40000: 19039, number of failing L=18421, (min slack, at L)=(-430, 9492)
+       p=199: first failing L=796, last failing L<=40000: 40000, number of failing L=39205, (min slack, at L)=(-957, 17816)
+  G strict decreasing light    order forced            instances  27  with a failing L:   0
+time 271.2s

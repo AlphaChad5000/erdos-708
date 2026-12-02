@@ -1,0 +1,19 @@
+p=7 L=200: 20217600 windows (all offset combinations), exhaustive 61.3s
+  X=  1  S= 101 A=  45  exhaustive min H= 146  D=  45  E/A=0.000  search H= 146
+  X=  2  S=  76 A=  44  exhaustive min H= 119  D=  43  E/A=0.023  search H= 119
+  X=  3  S=  60 A=  43  exhaustive min H= 101  D=  41  E/A=0.047  search H= 101
+  X=  4  S=  47 A=  42  exhaustive min H=  87  D=  40  E/A=0.048  search H=  87
+  X=  5  S=  38 A=  41  exhaustive min H=  75  D=  37  E/A=0.098  search H=  75
+  X=  6  S=  30 A=  40  exhaustive min H=  67  D=  37  E/A=0.075  search H=  67
+  X=  8  S=  24 A=  39  exhaustive min H=  59  D=  35  E/A=0.103  search H=  59
+  X=  9  S=  19 A=  38  exhaustive min H=  52  D=  33  E/A=0.132  search H=  52
+  X= 10  S=  14 A=  37  exhaustive min H=  46  D=  32  E/A=0.135  search H=  46
+  X= 12  S=  11 A=  36  exhaustive min H=  42  D=  31  E/A=0.139  search H=  42
+  X= 15  S=   8 A=  35  exhaustive min H=  40  D=  32  E/A=0.086  search H=  40
+  X= 16  S=   6 A=  34  exhaustive min H=  36  D=  30  E/A=0.118  search H=  36
+  X= 18  S=   4 A=  33  exhaustive min H=  33  D=  29  E/A=0.121  search H=  33
+  X= 20  S=   3 A=  32  exhaustive min H=  30  D=  27  E/A=0.156  search H=  30
+  X= 24  S=   2 A=  31  exhaustive min H=  28  D=  26  E/A=0.161  search H=  28
+  X= 25  S=   1 A=  30  exhaustive min H=  25  D=  24  E/A=0.200  search H=  25
+  X= 27  S=   0 A=  29  exhaustive min H=  23  D=  23  E/A=0.207  search H=  23
+p=7 L=200: search missed the exhaustive optimum at 0 of 17 thresholds; min over X of exact min_J D = (23, 27, 0, 29)

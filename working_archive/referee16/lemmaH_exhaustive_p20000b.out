@@ -1,0 +1,7 @@
+Lemma H exhaustive: 952 sets H of primes < 50 with prod H <= 20000
+windows (H, L, x) checked: 70234554383
+failures: 0
+(H, L) with RHS > 0 and slack 0 (p = next prime): 0
+largest RHS/LHSmin (p = next prime): (0.9078520441271901, ((3, 5, 7, 11, 13), 17))
+largest deficit(L)/s(L) among (H,L) with RHS > 0 (fraction of the allowance used; <= 1 means Lemma H holds): (0.2, ((2, 5, 7, 11, 13), 17, 35))
+time 385.8s

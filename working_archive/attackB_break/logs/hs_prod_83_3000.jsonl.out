@@ -1,0 +1,8 @@
+p=83 L=3000 t=83 X=36: min H=1141 S=0 A=1415 D=1141 E/A=0.1936 (centred -0.1703) | worst over all X: E/A=0.1879 at X=35, min D=1150 at X=35 | starts 44
+p=83 L=3000 t=103.75 X=29: min H=1228 S=12 A=1422 D=1216 E/A=0.1449 (centred -0.1660) | worst over all X: E/A=0.1709 at X=35, min D=1174 at X=35 | starts 44
+p=83 L=3000 t=132.8 X=23: min H=1323 S=54 A=1428 D=1269 E/A=0.1113 (centred -0.1401) | worst over all X: E/A=0.1617 at X=35, min D=1187 at X=35 | starts 44
+p=83 L=3000 t=207.5 X=14: min H=1538 S=191 A=1437 D=1347 E/A=0.0626 (centred -0.0598) | worst over all X: E/A=0.1031 at X=35, min D=1270 at X=35 | starts 43
+p=83 L=3000 t=332 X=9: min H=1735 S=351 A=1442 D=1384 E/A=0.0402 (centred -0.0146) | worst over all X: E/A=0.0812 at X=35, min D=1301 at X=35 | starts 44
+p=83 L=3000 t=664 X=5: min H=1997 S=581 A=1446 D=1416 E/A=0.0207 (centred 0.0145) | worst over all X: E/A=0.0431 at X=35, min D=1355 at X=35 | starts 51
+p=83 L=3000 t=1000 X=3: min H=2194 S=778 A=1448 D=1416 E/A=0.0221 (centred 0.0221) | worst over all X: E/A=0.0221 at X=3, min D=1416 at X=3 | starts 69
+p=83 L=3000 best rho'=0.0352 deficit=0 (start hs_prod__t1000) U={'S': 456, 'A': 29, 'H': 1744, 'D': 1288, 'E': -1259, 'A_low': 1335} gens(first)=[7, 9, 10, 11, 12, 13, 15, 16, 17, 19, 23, 25] analyses=830

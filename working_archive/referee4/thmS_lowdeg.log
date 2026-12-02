@@ -1,0 +1,1 @@
+mode=lowdeg seed=7: #M=1200 max M=998767526248 windows=30000 {'zero': 1200, 'random': 3600, 'centred': 10800, 'facet': 14400} max|D|=372 windows with a multiple of 13 in D=3617 deficient=0 (violators of size<=14: 0) time=1019s

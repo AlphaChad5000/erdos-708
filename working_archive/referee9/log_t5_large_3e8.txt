@@ -1,0 +1,15 @@
+validation of sampled evaluator against lib9.terms: True
+band [11,3329] |P|=465 lam=1.1802 (a)=False (b)=False | samples 275, thin 6 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0510 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [11,3911] |P|=537 lam=1.2001 (a)=False (b)=False | samples 275, thin 6 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0510 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [11,5039] |P|=671 lam=1.2302 (a)=False (b)=False | samples 275, thin 6 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0510 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [13,7213] |P|=917 lam=1.1800 (a)=False (b)=True | samples 275, thin 18 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0300 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [11,7159] |P|=912 lam=1.2701 (a)=False (b)=False | samples 275, thin 6 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0510 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [11,9403] |P|=1159 lam=1.3001 (a)=False (b)=False | samples 275, thin 6 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0510 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [13,8681] |P|=1076 lam=1.2001 (a)=False (b)=False | samples 275, thin 18 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0300 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [13,11443] |P|=1375 lam=1.2301 (a)=False (b)=False | samples 275, thin 18 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0300 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [13,16747] |P|=1931 lam=1.2700 (a)=False (b)=False | samples 275, thin 18 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0300 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [17,14767] |P|=1724 lam=1.1800 (a)=False (b)=True | samples 275, thin 28 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0140 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [13,22549] |P|=2516 lam=1.3000 (a)=False (b)=False | samples 275, thin 18 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0300 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [17,17929] |P|=2050 lam=1.2000 (a)=False (b)=True | samples 275, thin 28 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0140 at M=1000 ; min Bstd/M=0.0000 at M=1000
+band [17,24107] |P|=2677 lam=1.2300 (a)=False (b)=False | samples 275, thin 28 (thin with M>5e4: 0, range None) | Bstd<0 at 0 samples | DICHOTOMY FAIL std 0 / best 0 | min Bopt/M=0.0140 at M=1000 ; min Bstd/M=0.0000 at M=1000
+time 15.6 s

@@ -1,0 +1,11 @@
+p=151 L=30000 t=151 X=198: min H=8405 S=0 A=9957 D=8405 E/A=0.1559 (centred -0.1973) | worst over all X: E/A=0.1534 at X=196, min D=8430 at X=196 | starts 8
+p=151 L=30000 t=188.75 X=159: min H=8501 S=115 A=9988 D=8386 E/A=0.1604 (centred -0.1883) | worst over all X: E/A=0.2022 at X=196, min D=7944 at X=196 | starts 7
+p=151 L=30000 t=241.6 X=124: min H=9401 S=508 A=10021 D=8893 E/A=0.1126 (centred -0.1518) | worst over all X: E/A=0.1811 at X=196, min D=8155 at X=196 | starts 10
+p=151 L=30000 t=377.5 X=79: min H=11187 S=1711 A=10066 D=9476 E/A=0.0586 (centred -0.0506) | worst over all X: E/A=0.1499 at X=196, min D=8465 at X=196 | starts 10
+p=151 L=30000 t=604 X=50: min H=13154 S=3283 A=10095 D=9871 E/A=0.0222 (centred 0.0111) | worst over all X: E/A=0.1301 at X=196, min D=8662 at X=196 | starts 12
+p=151 L=30000 t=1000 X=30: min H=14886 S=5243 A=10115 D=9643 E/A=0.0467 (centred 0.0467) | worst over all X: E/A=0.0611 at X=14, min D=9512 at X=14 | starts 15
+p=151 L=30000 t=1208 X=25: min H=15540 S=5967 A=10120 D=9573 E/A=0.0541 (centred 0.0541) | worst over all X: E/A=0.0611 at X=14, min D=9512 at X=14 | starts 16
+p=151 L=30000 t=3000 X=10: min H=19076 S=9539 A=10135 D=9537 E/A=0.0590 (centred 0.0590) | worst over all X: E/A=0.0590 at X=10, min D=9537 at X=10 | starts 12
+p=151 L=30000 t=3020 X=10: min H=19076 S=9539 A=10135 D=9537 E/A=0.0590 (centred 0.0590) | worst over all X: E/A=0.0590 at X=10, min D=9537 at X=10 | starts 17
+p=151 L=30000 t=9060 X=3: min H=23310 S=13706 A=10142 D=9604 E/A=0.0530 (centred 0.0385) | worst over all X: E/A=0.0530 at X=3, min D=9604 at X=3 | starts 18
+p=151 L=30000 t=10000 X=3: min H=23306 S=13706 A=10142 D=9600 E/A=0.0534 (centred 0.0385) | worst over all X: E/A=0.0534 at X=3, min D=9600 at X=3 | starts 20

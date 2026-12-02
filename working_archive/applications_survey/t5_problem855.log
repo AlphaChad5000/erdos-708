@@ -1,0 +1,3 @@
+y=1000: pi(y)=168, 2y/log y=290, T5 best bound=351 at p=7 (Phi=266, Psi=86), ratio bound/pi(y)=2.09
+y=10000: pi(y)=1229, 2y/log y=2171, T5 best bound=2598 at p=13 (Phi=2077, Psi=522), ratio bound/pi(y)=2.11
+y=100000: pi(y)=9592, 2y/log y=17372, T5 best bound=20521 at p=23 (Phi=17103, Psi=3419), ratio bound/pi(y)=2.14

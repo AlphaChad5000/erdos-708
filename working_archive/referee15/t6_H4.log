@@ -1,0 +1,10 @@
+instances (p, z): 304
+  ... 50 instances, 633s
+  ... 100 instances, 867s
+  ... 150 instances, 1293s
+  ... 200 instances, 15020s
+  ... 250 instances, 15043s
+  ... 300 instances, 15049s
+UNCLAIMED (H4), adversarial search: (p, z, theta, L) cases with rhs>0: 31590  failures: 0  equality: 0  skipped as too large: 0
+  tightest (minwin / rhs, theta*12, L, minwin, rhs, (p, z*12)): (1.697674418604651, 0, 201, 146, 86, (7, (4, 4, 4)))
+time 15154.2s

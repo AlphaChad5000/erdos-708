@@ -1,0 +1,13 @@
+mode rand elapsed 509.4 s
+('f', (11, 22, 33), 13, 13) windows 153351 K-unsaturated 0 inconclusive 0 violators 0 max|K| 110 unsat examples []
+('f', (13, 26, 39), 13, 13) windows 118619 K-unsaturated 0 inconclusive 0 violators 0 max|K| 133 unsat examples []
+('f', (13, 26, 39), 13, 22) windows 76865 K-unsaturated 0 inconclusive 0 violators 0 max|K| 146 unsat examples []
+('f', (2, 3, 4), 13, 16) windows 163741 K-unsaturated 0 inconclusive 0 violators 0 max|K| 111 unsat examples []
+('f', (2, 3, 4), 17, 22) windows 190817 K-unsaturated 0 inconclusive 0 violators 0 max|K| 111 unsat examples []
+('f', (2, 4, 8), 17, 22) windows 373386 K-unsaturated 0 inconclusive 0 violators 0 max|K| 98 unsat examples []
+('f', (7, 14, 21), 13, 13) windows 130816 K-unsaturated 0 inconclusive 0 violators 0 max|K| 118 unsat examples []
+('rand', 24, 400) windows 1115361 K-unsaturated 0 inconclusive 0 violators 0 max|K| 66 unsat examples []
+('rand', 400, 1500) windows 185700 K-unsaturated 0 inconclusive 0 violators 0 max|K| 97 unsat examples []
+('rat', 24, 300) windows 3029154 K-unsaturated 0 inconclusive 0 violators 0 max|K| 57 unsat examples []
+('rat', 300, 700) windows 407800 K-unsaturated 0 inconclusive 0 violators 0 max|K| 80 unsat examples []
+TOTAL windows 5945610 K-unsaturated 0 inconclusive 0 violators 0

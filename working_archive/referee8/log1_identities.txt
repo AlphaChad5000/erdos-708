@@ -1,0 +1,20 @@
+elapsed 150.0s
+inst               162834
+id91               162834
+l92                162834
+l93                162834
+l94                162834
+l95                162834
+pairs              1085840
+pairs_thin         421305
+pair_fail          0
+pair_fail_thin     0
+pair_fail_remark   0
+H2neg              0
+forests            1466241
+eps_bad            0
+with_big_prime     60522
+far                52747
+near0              19041
+min_slack          0
+first pair failure (sigma<tau) seen: None

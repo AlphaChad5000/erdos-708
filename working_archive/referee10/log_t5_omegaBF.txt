@@ -1,0 +1,1 @@
+omegaBF: X 12000000 cases 3100 viol 0 tight(=0) 177 min 0 time 99.1

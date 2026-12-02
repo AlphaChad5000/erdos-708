@@ -1,0 +1,13 @@
+p=23 L=30000 t=23 X=1300: min H=1126 S=0 A=1601 D=1126 E/A=0.2967 (centred -0.2979) | worst over all X: E/A=0.2953 at X=1296, min D=1129 at X=1296 | starts 41
+p=23 L=30000 t=28.75 X=1045: min H=1313 S=47 A=1648 D=1266 E/A=0.2318 (centred -0.2894) | worst over all X: E/A=0.2815 at X=1296, min D=1151 at X=1296 | starts 34
+p=23 L=30000 t=36.8 X=816: min H=1581 S=172 A=1696 D=1409 E/A=0.1692 (centred -0.2358) | worst over all X: E/A=0.2466 at X=1296, min D=1207 at X=1296 | starts 35
+p=23 L=30000 t=57.5 X=520: min H=2157 S=582 A=1765 D=1575 E/A=0.1076 (centred -0.0708) | worst over all X: E/A=0.1681 at X=1210, min D=1346 at X=1210 | starts 38
+p=23 L=30000 t=92 X=325: min H=2970 S=1273 A=1823 D=1697 E/A=0.0691 (centred 0.0516) | worst over all X: E/A=0.0876 at X=884, min D=1488 at X=1250 | starts 39
+p=23 L=30000 t=184 X=162: min H=4399 S=2743 A=1886 D=1656 E/A=0.1220 (centred 0.1182) | worst over all X: E/A=0.1231 at X=147, min D=1653 at X=192 | starts 60
+p=23 L=30000 t=460 X=65: min H=7090 S=5302 A=1936 D=1788 E/A=0.0764 (centred 0.0733) | worst over all X: E/A=0.1107 at X=120, min D=1686 at X=160 | starts 51
+p=23 L=30000 t=1000 X=30: min H=9835 S=8005 A=1960 D=1830 E/A=0.0663 (centred -0.0005) | worst over all X: E/A=0.0727 at X=40, min D=1675 at X=1296 | starts 50
+p=23 L=30000 t=1380 X=22: min H=11002 S=9151 A=1966 D=1851 E/A=0.0585 (centred -0.0107) | worst over all X: E/A=0.0691 at X=39, min D=1673 at X=1296 | starts 53
+p=23 L=30000 t=3000 X=10: min H=14939 S=13006 A=1978 D=1933 E/A=0.0228 (centred -0.0192) | worst over all X: E/A=0.0936 at X=1296, min D=1452 at X=1296 | starts 55
+p=23 L=30000 t=4600 X=7: min H=16666 S=14718 A=1981 D=1948 E/A=0.0167 (centred -0.0146) | worst over all X: E/A=0.0187 at X=1296, min D=1572 at X=1296 | starts 75
+p=23 L=30000 t=10000 X=3: min H=20573 S=18604 A=1985 D=1969 E/A=0.0081 (centred -0.0045) | worst over all X: E/A=0.0194 at X=36, min D=1610 at X=1296 | starts 94
+p=23 L=30000 best rho'=0.1396 deficit=0 (start hs_prod__t3000) U={'S': 99, 'A': 68, 'H': 1110, 'D': 1011, 'E': -943, 'A_low': 1175} gens(first)=[833, 850, 875, 884, 896, 918, 931, 945, 950, 952, 972, 975] analyses=518

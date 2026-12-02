@@ -1,0 +1,8 @@
+M=36 no window with a candidate multiple of 13
+M=37 no window with a candidate multiple of 13
+M=38 no window with a candidate multiple of 13
+M=39 windows=720720 exhaustive=True min surplus=6 at (x,k0)=(70, 39)  hist=[(6, 456), (7, 7200), (8, 71712), (9, 284394)]
+M=40 windows=720720 exhaustive=True min surplus=6 at (x,k0)=(9562, 39)  hist=[(6, 192), (7, 14136), (8, 133380), (9, 314424)]
+M=41 windows=720720 exhaustive=True min surplus=6 at (x,k0)=(11277, 39)  hist=[(6, 48), (7, 4236), (8, 45876), (9, 211584)]
+M=42 windows=720720 exhaustive=True min surplus=6 at (x,k0)=(11276, 39)  hist=[(6, 96), (7, 7776), (8, 74592), (9, 255744)]
+M=43 windows=720720 exhaustive=True min surplus=7 at (x,k0)=(9562, 39)  hist=[(7, 240), (8, 26376), (9, 159900), (10, 273108)]

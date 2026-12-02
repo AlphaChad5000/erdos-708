@@ -1,0 +1,2 @@
+M 111547669 |P| 15 Lam 5930 U 6076 z2 58465610 numD 6075 max|D| 8 minVslack 0 OK time 1.5
+M 30000000 |P| 46 Lam 133205 U 143647 z2 18416697 numD 155303 max|D| 8 minVslack 0 OK time 2.8

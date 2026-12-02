@@ -1,0 +1,7 @@
+p=199 L=3000 t=199 X=15: min H=1733 S=0 A=1948 D=1733 E/A=0.1104 (centred -0.1273) | worst over all X: E/A=0.0995 at X=14, min D=1755 at X=14 | starts 30
+p=199 L=3000 t=248.75 X=12: min H=1721 S=8 A=1951 D=1713 E/A=0.1220 (centred -0.1246) | worst over all X: E/A=0.1411 at X=14, min D=1674 at X=14 | starts 27
+p=199 L=3000 t=318.4 X=9: min H=1897 S=46 A=1954 D=1851 E/A=0.0527 (centred -0.1064) | worst over all X: E/A=0.0924 at X=14, min D=1769 at X=14 | starts 23
+p=199 L=3000 t=497.5 X=6: min H=1992 S=134 A=1957 D=1858 E/A=0.0506 (centred -0.0649) | worst over all X: E/A=0.0877 at X=14, min D=1778 at X=14 | starts 32
+p=199 L=3000 t=796 X=4: min H=2156 S=248 A=1959 D=1908 E/A=0.0260 (centred -0.0332) | worst over all X: E/A=0.0534 at X=14, min D=1845 at X=14 | starts 26
+p=199 L=3000 t=1000 X=3: min H=2250 S=335 A=1960 D=1915 E/A=0.0230 (centred -0.0189) | worst over all X: E/A=0.0308 at X=14, min D=1889 at X=14 | starts 25
+p=199 L=3000 best rho'=0.0084 deficit=0 (start rand) U={'S': 51, 'A': 6, 'H': 1114, 'D': 1063, 'E': -1057, 'A_low': 1072} gens(first)=[9, 11, 12, 13, 14, 15] analyses=2889

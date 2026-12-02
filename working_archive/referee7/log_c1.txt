@@ -1,0 +1,43 @@
+=== fact C: primes [2, 3, 5, 7, 11], limit 2^32 ===
+level 0: Q=1, R=[2, 3, 5, 7, 11], #smooth L in [2,limit] = 17194, failures (L,s,m) = [], min slack (m-s,L) = (1, 2), first ties at L = []
+   direct check all L<=20000: failing L = []
+level 1: Q=2, R=[3, 5, 7, 11], #smooth L in [2,limit] = 2182, failures (L,s,m) = [], min slack (m-s,L) = (0, 3), first ties at L = [3, 5, 7, 9, 11]
+   direct check all L<=20000: failing L = []
+level 2: Q=6, R=[5, 7, 11], #smooth L in [2,limit] = 350, failures (L,s,m) = [], min slack (m-s,L) = (0, 5), first ties at L = [5, 7, 11]
+   direct check all L<=20000: failing L = []
+level 3: Q=30, R=[7, 11], #smooth L in [2,limit] = 63, failures (L,s,m) = [], min slack (m-s,L) = (0, 7), first ties at L = [7, 11]
+   direct check all L<=20000: failing L = []
+level 4: Q=210, R=[11], #smooth L in [2,limit] = 9, failures (L,s,m) = [], min slack (m-s,L) = (0, 11), first ties at L = [11]
+   direct check all L<=20000: failing L = []
+=== fact C': primes [2, 3, 5, 7, 11, 13], limit 2^40 ===
+level 0: Q=1, R=[2, 3, 5, 7, 11, 13], #smooth L in [2,limit] = 116856, failures (L,s,m) = [], min slack (m-s,L) = (1, 2), first ties at L = []
+   direct check all L<=20000: failing L = []
+level 1: Q=2, R=[3, 5, 7, 11, 13], #smooth L in [2,limit] = 14132, failures (L,s,m) = [], min slack (m-s,L) = (0, 3), first ties at L = [3, 5, 7, 9, 11, 13, 15]
+   direct check all L<=20000: failing L = []
+level 2: Q=6, R=[5, 7, 11, 13], #smooth L in [2,limit] = 2244, failures (L,s,m) = [], min slack (m-s,L) = (0, 5), first ties at L = [5, 7, 11, 13]
+   direct check all L<=20000: failing L = []
+level 3: Q=30, R=[7, 11, 13], #smooth L in [2,limit] = 421, failures (L,s,m) = [(13, 3, 2)], min slack (m-s,L) = (-1, 13), first ties at L = [7, 11]
+   after failure at L=13: inequality holds again from L=14 (s=3, m=3)
+   direct check all L<=20000: failing L = [13]
+level 4: Q=210, R=[11, 13], #smooth L in [2,limit] = 74, failures (L,s,m) = [(13, 2, 1)], min slack (m-s,L) = (-1, 13), first ties at L = [11]
+   after failure at L=13: inequality holds again from L=14 (s=2, m=2)
+   direct check all L<=20000: failing L = [13]
+level 5: Q=2310, R=[13], #smooth L in [2,limit] = 10, failures (L,s,m) = [(13, 1, 0)], min slack (m-s,L) = (-1, 13), first ties at L = []
+   after failure at L=13: inequality holds again from L=14 (s=1, m=1)
+   direct check all L<=20000: failing L = [13]
+13-smooth integers in [1, 2^40]: 116857  in [2, 2^40]: 116856
+11-smooth integers in [1, 2^32]: 17195  in [2, 2^32]: 17194
+41^6 = 4750104241  2^40/5 = 219902325555.2 True
+(42/41)^6 = 1.155560270998272
+33^5 = 39135393  2^32/5 = 858993459.2 True
+phi(2310)/2310 = 16/77: True  threshold L >= 480/(16/77-1/5) = 61599.99999999998
+phi(210)/210 = 8/35: True  threshold L >= 48/(8/35-1/5) = 1680.0000000000011
+m_0(13) = 13, m_0(14) = 14
+m_1(13) = 6, m_1(14) = 7
+m_2(13) = 4, m_2(14) = 4
+m_3(13) = 2, m_3(14) = 3
+m_4(13) = 1, m_4(14) = 2
+m_5(13) = 0, m_5(14) = 1
+longest run of integers not coprime to 30: 5
+longest run of integers not coprime to 210: 9
+longest run of integers not coprime to 2310: 13

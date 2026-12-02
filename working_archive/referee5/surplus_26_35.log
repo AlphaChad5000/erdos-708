@@ -1,0 +1,10 @@
+M=26 windows=360360 exhaustive=True min surplus=3 at (x,k0)=(15, 26)  hist=[(3, 14400), (4, 75832), (5, 122176), (6, 96928)]
+M=27 windows=360360 exhaustive=True min surplus=2 at (x,k0)=(16, 26)  hist=[(2, 1008), (3, 10704), (4, 42028), (5, 107456)]
+M=28 windows=360360 exhaustive=True min surplus=3 at (x,k0)=(15, 26)  hist=[(3, 2016), (4, 37344), (5, 139248), (6, 148400)]
+M=29 windows=360360 exhaustive=True min surplus=4 at (x,k0)=(14, 26)  hist=[(4, 4140), (5, 48480), (6, 132488), (7, 128272)]
+M=30 windows=360360 exhaustive=True min surplus=4 at (x,k0)=(6417, 26)  hist=[(4, 168), (5, 12912), (6, 103968), (7, 181680)]
+M=31 windows=360360 exhaustive=True min surplus=4 at (x,k0)=(6418, 26)  hist=[(4, 56), (5, 3252), (6, 34048), (7, 116152)]
+M=32 windows=720720 exhaustive=True min surplus=4 at (x,k0)=(6417, 26)  hist=[(4, 224), (5, 7840), (6, 84224), (7, 276384)]
+M=33 windows=720720 exhaustive=True min surplus=4 at (x,k0)=(6418, 26)  hist=[(4, 56), (5, 2256), (6, 30128), (7, 118608)]
+M=34 no window with a candidate multiple of 13
+M=35 no window with a candidate multiple of 13

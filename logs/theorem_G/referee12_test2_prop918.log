@@ -1,0 +1,36 @@
+Part A: fixed (L, J).  Hall in deficiency form, and (b) against (c).
+  p=2: all L <= 30 completed (planned 30); every start a modulo lcm(p-smooth numbers <= L) for every L: True (largest such lcm 1); largest number of up-sets enumerated for one L: 2; 0.1 s
+  p=3: all L <= 40 completed (planned 40); every start a modulo lcm(p-smooth numbers <= L) for every L: True (largest such lcm 32); largest number of up-sets enumerated for one L: 7; 1.2 s
+  p=5: all L <= 36 completed (planned 36); every start a modulo lcm(p-smooth numbers <= L) for every L: True (largest such lcm 864); largest number of up-sets enumerated for one L: 99; 21.4 s
+  p=7: all L <= 20 completed (planned 20); every start a modulo lcm(p-smooth numbers <= L) for every L: True (largest such lcm 720); largest number of up-sets enumerated for one L: 217; 12.3 s
+  p=11: all L <= 14 completed (planned 14); every start a modulo lcm(p-smooth numbers <= L) for every L: True (largest such lcm 2520); largest number of up-sets enumerated for one L: 184; 34.2 s
+  paper          {'inst': 32830, 'a_true': 32830, 'a_false': 0, 'hall_mismatch': 0}
+  E=all smooth   {'inst': 32830, 'a_true': 7247, 'a_false': 25583, 'hall_mismatch': 0}
+  E=smooth>1     {'inst': 32830, 'a_true': 7247, 'a_false': 25583, 'hall_mismatch': 0}
+  E=random       {'inst': 32830, 'a_true': 26131, 'a_false': 6699, 'hall_mismatch': 0}
+  short window   {'inst': 32805, 'a_true': 32106, 'a_false': 699, 'hall_mismatch': 0}
+  upsets_enumerated            16085150
+  c_checks                     2616550
+  c_mismatch                   0
+  sampled_big_upsets           1313000
+  big_upset_bound_violations   0
+  full_d_list_checks           128907
+  problems: 0
+Part B: all windows inside [1, T].  (b) against (d).
+  p=2 T=40: generator sets tested 1 of 1 (all up-sets); windows (L, a) violating (b) per variant: {'paper': 0, 'E=all smooth': 0, 'E=smooth>1': 0, 'E=random': 0}; 0.1 s
+  p=3 T=96: generator sets tested 7 of 7 (all up-sets); windows (L, a) violating (b) per variant: {'paper': 0, 'E=all smooth': 0, 'E=smooth>1': 0, 'E=random': 0}; 1.4 s
+  p=5 T=72: generator sets tested 193 of 193 (all up-sets); windows (L, a) violating (b) per variant: {'paper': 0, 'E=all smooth': 924, 'E=smooth>1': 924, 'E=random': 20}; 1.1 s
+  p=7 T=48: generator sets tested 749 of 749 (up to 3 generators, plus all up-sets inside the smooth numbers <= 16); windows (L, a) violating (b) per variant: {'paper': 0, 'E=all smooth': 647, 'E=smooth>1': 647, 'E=random': 34}; 1.2 s
+  G_tested                                                           950
+  pair_identity_checks                                               5483520
+  pair_identity_fail                                                 0
+  membership_fail                                                    0
+  global_mismatch                                                    0
+  d_true_b_true                                                      3307
+  d_false_b_false                                                    493
+  pairs_where_b_holds_for_window_a_plus_1_to_a_plus_b_but_d_fails    129
+  pairs_where_d_holds_but_b_fails_for_window_a_plus_1_to_a_plus_b    0
+  hall_tie_checks                                                    32416
+  hall_tie_mismatch                                                  0
+  problems: 0
+elapsed 72.8 s

@@ -1,0 +1,5 @@
+== all subsets of primes <= 43, all M <= 6000 (16383 sets)
+  stats {'sets': 16383, 'a': 16243, 'b': 13451, 'neither': 140, 'tot_bad': 0, 'a_neg': 0, 'b_neg': 0, 'a_minG': 2, 'a_minGp': 0, 'b_minG': '1', 'b_minGp': '0', 'nota_neg': 21, 'notb_neg': 248, 'fail_std_sets': 0, 'fail_opt_sets': 0}
+  smallest M with a negative s_a-term among sets violating (a): (2046, (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43), 1.6403699212711156, (2046, 2, 11, 93, -1, True))
+  smallest M with a negative s_b-term among sets violating (b): (2873, (2, 3, 5, 7, 11, 13, 17), 1.4028461734344086, (2873, 13, 17, 13, -20, True))
+time 4.0 s

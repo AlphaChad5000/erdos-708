@@ -1,0 +1,11 @@
+M=30 survivors=19 effective period=360360 windows=360360 greedy-fail(exact recheck)=0 max|K|=19 VIOLATORS=0 2.6s
+M=34 survivors=22 effective period=12252240 windows=12252240 greedy-fail(exact recheck)=0 max|K|=22 VIOLATORS=0 5.3s
+M=46 survivors=23 effective period=720720 windows=720720 greedy-fail(exact recheck)=0 max|K|=23 VIOLATORS=0 0.5s
+M=47 survivors=23 effective period=720720 windows=720720 greedy-fail(exact recheck)=0 max|K|=23 VIOLATORS=0 0.5s
+M=48 survivors=23 effective period=720720 windows=720720 greedy-fail(exact recheck)=0 max|K|=23 VIOLATORS=0 1.1s
+M=49 survivors=24 effective period=720720 windows=720720 greedy-fail(exact recheck)=0 max|K|=24 VIOLATORS=0 0.3s
+M=50 survivors=25 effective period=3603600 windows=3603600 greedy-fail(exact recheck)=0 max|K|=25 VIOLATORS=0 1.2s
+M=51 survivors=26 effective period=61261200 windows=61261200 greedy-fail(exact recheck)=0 max|K|=26 VIOLATORS=0 14.1s
+M=52 survivors=27 effective period=61261200 windows=61261200 greedy-fail(exact recheck)=0 max|K|=27 VIOLATORS=0 11.1s
+M=53 survivors=26 effective period=61261200 windows=61261200 greedy-fail(exact recheck)=0 max|K|=26 VIOLATORS=0 11.8s
+total time 50.1

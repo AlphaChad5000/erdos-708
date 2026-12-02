@@ -1,0 +1,2 @@
+stats: {'instances': 140, 'primes_a': 1956, 'images': 14116, 'fail': 0, 'lam_gt_u': 0, 'step1_bad': 0, 'step4_fail': 0, 'tight_ratio': 1.0, 'tight_case': ((2, 3, 5, 7, 11, 13, 17, 19, 23, 29), 10, 7, 1, 1), 'step3_equal': 263, 'total_m': 47207, 'total_cnt': 602431}
+time 1.4s

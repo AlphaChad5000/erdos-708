@@ -1,0 +1,6 @@
+p 19 L 400: 40 windows; decreasing order fails in 0; no adaptive order in 0; examples []; 0s
+p 19 L 1000: 40 windows; decreasing order fails in 0; no adaptive order in 0; examples []; 0s
+p 19 L 3000: 40 windows; decreasing order fails in 0; no adaptive order in 0; examples []; 1s
+p 23 L 1000: 40 windows; decreasing order fails in 1; no adaptive order in 0; examples []; 0s
+p 23 L 3000: 40 windows; decreasing order fails in 2; no adaptive order in 0; examples []; 1s
+p 29 L 3000: 40 windows; decreasing order fails in 6; no adaptive order in 1; examples [1402745429891]; 1s

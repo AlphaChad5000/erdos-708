@@ -1,0 +1,22 @@
+T3 (Step 3 rigidity): (window,delta) cases 1237213, with non-empty closure 465808, max(|closure|-(N-1)) = 0: no failure
+T4 (Step 4): {'windows': 38158, 'k0_small': 29198, 'pairs': 159513, 'pairs_adj_f0': 0, 'eps10_windows': 14590, 'maxY': 7, 'pair_eps10': 30406}
+   example pairs adjacent to an f0: []
+   largest Y in the eps=10 configuration: (2906, 1481584, 208, 256, [512, 1024, 1536, 2048, 2304, 2560, 2816])
+T5 (Step 5): {'windows': 1541879, 'a5_checked': 426179, 'c5_checked': 722088}
+   min |N| for ('17: 3|delta {17d,5d,7d}',) = (27, (1377, 430850, 81))
+   min |N| for ('17: 5|delta {17d,7d}',) = (29, (85, 274, 5))
+   min |N| for ('17: 7|delta {17d,11d}',) = (30, (119, 31452246, 7))
+   min |N| for ('17: delta=2^a {17d,3d,5d}',) = (24, (34, 6195370, 2))
+   min |N| for ('19: 3|delta {19d,5d}',) = (27, (57, 141, 3))
+   min |N| for ('19: 3|delta {19d,7d}',) = (25, (178, 757978938, 9))
+   min |N| for ('19: 5|delta {19d,11d}',) = (28, (95, 135, 5))
+   min |N| for ('19: 5|delta {19d,13d}',) = (27, (97, 240, 5))
+   min |N| for ('19: 5|delta {19d,7d}',) = (32, (95, 3100981534, 5))
+   min |N| for ('19: delta=2^a {19d,3d}',) = (25, (620, 4224, 32))
+   min |N| for ('19: delta=2^a {19d,5d,7d}',) = (24, (611, 28586, 32))
+   min |N| for ('N(q delta), P+(delta) > 5', 19) = (25, (969, 551094041, 49))
+   min |N| for ('N(q delta), P+(delta) > 7', 17) = (27, (196, 105681543, 11))
+T6 reduced exhaustive: windows of length 91..98 with exactly 13 multiples of 7: 4004 windows, min |A(7) u A(11) u A(13)| = 24 (claimed >= 24)
+T6 reduced exhaustive: windows of length 143..154 with exactly 13 multiples of 11: 858 windows, min |A(11) u A(13)| = 23 (claimed >= 23)
+T6 (Step 6): {'r7': 1891094, 'r11': 1894902, 'r11_h23': 151962, 'r11_closure_max': 3} min |N{7d,11d,13d}| = (24, 656, 2619, 49) min |N{11d,13d}| = (23, 143, 294283, 11)
+   closures of size 3: [(143, 1968188240, 11, [121, 128, 143]), (143, 1779618, 11, [121, 128, 143]), (143, 1347123613, 11, [121, 128, 143]), (145, 311355180, 11, [121, 128, 143])]

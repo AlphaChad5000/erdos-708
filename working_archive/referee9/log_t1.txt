@@ -1,0 +1,6 @@
+exhaustive 9.7/9.8 (primes<=11, M<=20, all x mod prod): 138240 138240 bad 0 time 4.0
+more exhaustive done 296010 bad 0 time 10.4
+exhaustive 9.9 (primes<=19, M<=150): 38400 bad 0 time 11.4
+counts {'l97_exh': 296010, 'l98_exh': 296010, 'l99_exh': 38400, 'l97_rand': 4000, 'l98_rand': 4000, 'l99_rand': 4000, 'l97_mid': 1500}
+violations: 0
+time 13.8

@@ -1,0 +1,1 @@
+long 2 {'cases': 364, 'sets': 13, 'viol_D': 0, 'viol_E': 0, 'tight_D': 2, 'tight_E': 1, 'viol_LU': 0, 'min_slack_D': 0, 'min_delta': 0, 'maxN': 37182145, 'maxM': 49997} time 5.2

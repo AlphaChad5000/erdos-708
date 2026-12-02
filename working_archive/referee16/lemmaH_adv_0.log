@@ -1,0 +1,4 @@
+instances 866, failures 0
+largest RHS / (min found) (0.9975577987626181, ('2 primes 2..3', 55279, 36852, 36762))
+smallest slack with RHS>0 (7, ('2 primes 2..3', 13, 8, 1))
+time 20s

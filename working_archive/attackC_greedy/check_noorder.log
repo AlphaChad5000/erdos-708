@@ -1,0 +1,38 @@
+p=29 L=3000 x=1402745429891
+  last prime  2: class n = 6 (l = 500): J/n has 155 elements free of S, sources need 162 -> block -7
+  last prime  3: class n = 6 (l = 500): J/n has 116 elements free of S, sources need 122 -> block -6
+  last prime  5: class n = 10 (l = 300): J/n has 60 elements free of S, sources need 61 -> block -1
+  last prime  7: class n = 21 (l = 142): J/n has 24 elements free of S, sources need 25 -> block -1
+  last prime 11: class n = 33 (l = 90): J/n has 13 elements free of S, sources need 15 -> block -2
+  last prime 13: class n = 26 (l = 115): J/n has 19 elements free of S, sources need 21 -> block -2
+  last prime 17: class n = 34 (l = 88): J/n has 13 elements free of S, sources need 14 -> block -1
+  last prime 19: class n = 38 (l = 78): J/n has 11 elements free of S, sources need 12 -> block -1
+  last prime 23: class n = 46 (l = 65): J/n has 8 elements free of S, sources need 9 -> block -1
+  every order fails: True
+  greedies small/fewfut unserved: 0 0
+  (M): {'flow': 2287, 'assigned': 2287, 'sources': 2287, 'divisible': True, 'injective': True, 'in_window': True}
+p=23 L=6000 x=1982913194318180
+  last prime  2: class n = 12 (l = 500): J/n has 165 elements free of S, sources need 167 -> block -2
+  last prime  3: class n = 12 (l = 500): J/n has 121 elements free of S, sources need 125 -> block -4
+  last prime  5: class n = 20 (l = 300): J/n has 59 elements free of S, sources need 63 -> block -4
+  last prime  7: class n = 21 (l = 285): J/n has 54 elements free of S, sources need 57 -> block -3
+  last prime 11: class n = 66 (l = 90): J/n has 14 elements free of S, sources need 16 -> block -2
+  last prime 13: class n = 52 (l = 115): J/n has 18 elements free of S, sources need 22 -> block -4
+  last prime 17: class n = 68 (l = 88): J/n has 11 elements free of S, sources need 15 -> block -4
+  last prime 19: class n = 57 (l = 105): J/n has 16 elements free of S, sources need 19 -> block -3
+  every order fails: True
+  greedies small/fewfut unserved: 0 0
+  (M): {'flow': 5101, 'assigned': 5101, 'sources': 5101, 'divisible': True, 'injective': True, 'in_window': True}
+p=29 L=2000 x=1804815909479
+  last prime  2: class n = 4 (l = 500): J/n has 158 elements free of S, sources need 162 -> block -4
+  last prime  3: class n = 3 (l = 666): J/n has 160 elements free of S, sources need 162 -> block -2
+  last prime  5: class n = 10 (l = 200): J/n has 38 elements free of S, sources need 40 -> block -2
+  last prime  7: class n = 7 (l = 285): J/n has 52 elements free of S, sources need 55 -> block -3
+  last prime 11: class n = 11 (l = 181): J/n has 29 elements free of S, sources need 33 -> block -4
+  last prime 13: class n = 13 (l = 153): J/n has 25 elements free of S, sources need 27 -> block -2
+  last prime 17: class n = 17 (l = 117): J/n has 18 elements free of S, sources need 21 -> block -3
+  last prime 19: class n = 19 (l = 105): J/n has 16 elements free of S, sources need 18 -> block -2
+  last prime 23: class n = 23 (l = 86): J/n has 12 elements free of S, sources need 14 -> block -2
+  every order fails: True
+  greedies small/fewfut unserved: 0 0
+  (M): {'flow': 1438, 'assigned': 1438, 'sources': 1438, 'divisible': True, 'injective': True, 'in_window': True}

@@ -1,0 +1,4 @@
+args ['19', '70', '19']
+totals {'sets': 128, 'PM': 8960, 'windows': 2316625920, 'dneg': 0, 'dzero': 3182, 'bound_gt': 0, 'bopt_gt': 0, 'pairchecks': 78400, 'pairviol': 0, 'l97bad': 0, 'cross_bad': 0, 'a_sets': 128, 'b_sets': 108, 'a_term_neg': 0, 'b_term_neg': 0, 'stot_bad': 0, 'pair_tight': 77560}
+smallest Delta_min/(window sum) among (P,M) with T(M)>0: (ratio, P, M, Delta_min, min window sum, T) (0.84375, (2, 3, 5, 7, 11, 19), 70, 27, 32, 5)
+time 24.8 s

@@ -1,0 +1,3 @@
+sets with prod<=40000 from primes<=17, M<=400: (P,M) cases 47600 ; Delta_min=0 in 5908 cases, of which with T(M)>0: 0
+smallest Delta_min among cases with T(M)>0: (Delta_min, P, M, min window sum, T) = (8, (2, 3, 5), 30, 9, 1)
+remark-3 identity checks 20000 bad 0

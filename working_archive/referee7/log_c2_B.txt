@@ -1,0 +1,2 @@
+suite B stats {'inst': 282974, 'dagger_ok': 259123, 'dagger_fail': 23851, 'fail_construct_ok': 0, 'fail_plus_match': 23851, 'fail_gamma_match': 23851, 'fail_no_gamma': 0, 'c1_cases': 42516, 'sm11': 282953} t=330
+examples without Gamma-matching: []

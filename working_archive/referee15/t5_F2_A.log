@@ -1,0 +1,35 @@
+mode A instances (p, z, order): 5232
+  ... 200 instances, 23s
+  ... 400 instances, 35s
+  ... 600 instances, 50s
+  ... 800 instances, 62s
+  ... 1000 instances, 78s
+  ... 1200 instances, 90s
+  ... 1400 instances, 106s
+  ... 1600 instances, 124s
+  ... 1800 instances, 140s
+  ... 2000 instances, 158s
+  ... 2200 instances, 174s
+  ... 2400 instances, 193s
+  ... 2600 instances, 213s
+  ... 2800 instances, 232s
+  ... 3000 instances, 252s
+  ... 3200 instances, 274s
+  ... 3400 instances, 294s
+  ... 3600 instances, 309s
+  ... 3800 instances, 327s
+  ... 4000 instances, 342s
+  ... 4200 instances, 366s
+  ... 4400 instances, 390s
+  ... 4600 instances, 406s
+  ... 4800 instances, 538s
+  ... 5000 instances, 769s
+  ... 5200 instances, 9277s
+instances x theta with at least one core: 60568
+CLAIMED (a),(b),(c),(d): failures: 0
+  (c) per-core window bound: checks (core, L) with positive bound: 11875917  equality: 8567649  tightest (slack, theta, n, L, inst): (0, 0, 3, 3, (5, (0, 1), 0))
+  (d) union window bound: checks: 5587748  equality (bound>0): 1689807  tightest (slack, theta, L, minwin, bound, inst): (0, 0, 3, 1, 1, (5, (0, 1), 0))
+  theta-instances in which the windows tested cover every position: for the C_n: 60568  for (H4): 50589
+UNCLAIMED (star): pairs (instance-theta, L) tested: 187990000  failures: 0  instances with a failure: 0  equality cases: 77454  smallest ratio rhs/lhs (ratio, theta, L, lhs, rhs, inst): (1.0, 0, 2, 1, 1, (5, (1, 2), 0))
+UNCLAIMED (H4): (instance-theta, L) window minima tested: 5587748  failures: 0  equality cases (rhs>0): 0  tightest (slack, theta, L, minwin, rhs, inst): (4, 0, 15, 5, 1, (5, (0, 1), 0))
+time 9308.9s

@@ -1,0 +1,5 @@
+special 13-blocks (r: Q, min count, starts): {7: (30, 2, [24], 1), 11: (210, 1, [84, 114], 2), 13: (2310, 0, [114, 2184], 2)}
+part (a) done: L<=120, x<2400; stats {'windows': 285600, 'sets': 286216, 'dagger_fail_windows': 308, 'construct_ok': 286216, 'full_fail_plus_nomatch': 0, 'full_fail_gamma_nomatch': 0, 'full_fail_construct_fail': 308} t=91
+part (b) done: full (L, offset, J mod Q) coverage for c in [7, 11, 14, 21, 22, 28, 35, 42, 49, 56] ; stats {'windows': 506310, 'sets': 518242, 'dagger_fail_windows': 6285, 'construct_ok': 518242, 'full_fail_plus_nomatch': 0, 'full_fail_gamma_nomatch': 0, 'full_fail_construct_fail': 6285} t=274
+suite A final stats {'windows': 514912, 'sets': 532410, 'dagger_fail_windows': 11262, 'construct_ok': 532410, 'full_fail_plus_nomatch': 0, 'full_fail_gamma_nomatch': 0, 'full_fail_construct_fail': 11262} t=330
+examples: []

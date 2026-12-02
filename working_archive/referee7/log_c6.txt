@@ -1,0 +1,1 @@
+Lemma M / Theorem sanity: 161565 random (A,x) with |A|<=24: saturating matching always found, B built with prod A | prod B and |B| <= 2|A| (max |B|/|A| = 2.000)

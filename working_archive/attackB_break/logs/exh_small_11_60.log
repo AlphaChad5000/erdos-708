@@ -1,0 +1,7 @@
+p=11 L=60: 48029760 windows (all offset combinations), exhaustive 19.7s
+  X=  1  S=  13 A=  33  exhaustive min H=  45  D=  32  E/A=0.030  search H=  45
+  X=  2  S=   7 A=  32  exhaustive min H=  37  D=  30  E/A=0.062  search H=  37
+  X=  3  S=   3 A=  31  exhaustive min H=  32  D=  29  E/A=0.065  search H=  32
+  X=  4  S=   1 A=  30  exhaustive min H=  28  D=  27  E/A=0.100  search H=  28
+  X=  5  S=   0 A=  29  exhaustive min H=  24  D=  24  E/A=0.172  search H=  24
+p=11 L=60: search missed the exhaustive optimum at 0 of 5 thresholds; min over X of exact min_J D = (24, 5, 0, 29)

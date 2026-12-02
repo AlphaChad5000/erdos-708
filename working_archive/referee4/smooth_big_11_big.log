@@ -1,0 +1,1 @@
+primes<=11 mode=big seed=3: #M=147 (max 100000) windows=3675 {'zero': 147, 'random': 441, 'centred': 882, 'cofactor': 1470, 'cofactor+1': 735} construction failures=0 (each window: full set + random subset) true-graph matchings run=3675 deficient=0 time=217s

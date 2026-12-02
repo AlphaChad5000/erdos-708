@@ -1,0 +1,14 @@
+windows 3500, decided exactly (c_q = 0) 2828, time 77s
+exact failures of (EX1**): 0
+exact ok but heuristic failed: 8
+    (53, 349, 'host', {'ok': True, 'displaced': 23, 'flow': 23}, {'ok': False, 'why': 'licences(heuristic)', 'displaced': 23, 'sources': 99, 'W': 94})
+    (73, 4245, 'host', {'ok': True, 'displaced': 232, 'flow': 232}, {'ok': False, 'why': 'licences(heuristic)', 'displaced': 232, 'sources': 1519, 'W': 875})
+    (131, 667, 'cover0.1', {'ok': True, 'displaced': 58, 'flow': 58}, {'ok': False, 'why': 'licences(heuristic)', 'displaced': 58, 'sources': 143, 'W': 186})
+    (149, 1169, 'host', {'ok': True, 'displaced': 103, 'flow': 103}, {'ok': False, 'why': 'licences(heuristic)', 'displaced': 103, 'sources': 295, 'W': 282})
+    (149, 1169, 'cover0.1', {'ok': True, 'displaced': 103, 'flow': 103}, {'ok': False, 'why': 'licences(heuristic)', 'displaced': 103, 'sources': 295, 'W': 282})
+c_q > 0 and neither the heuristic nor the q-first test succeeded: 0
+windows needing licences (exact): 1540
+
+real	1m18.548s
+user	0m0.015s
+sys	0m0.015s

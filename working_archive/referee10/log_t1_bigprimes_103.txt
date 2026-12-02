@@ -1,0 +1,1 @@
+bigprimes 103 {'cases': 14241, 'sets': 537, 'viol_D': 0, 'viol_E': 0, 'tight_D': 10629, 'tight_E': 2708, 'viol_LU': 0, 'min_slack_D': 0, 'min_delta': 0, 'maxN': 29791771, 'maxM': 19996} time 170.8

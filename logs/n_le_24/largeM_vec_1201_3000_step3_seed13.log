@@ -1,0 +1,8 @@
+M in [1201,3000] step 3, per-family 6000, seed 13
+  family D: windows=3669363  greedy-fail -> exact recheck=82
+  family H: windows=1800000  greedy-fail -> exact recheck=11
+  family T: windows=3214500  greedy-fail -> exact recheck=83
+  family U: windows=3600000  greedy-fail -> exact recheck=67
+  family Z: windows=3779700  greedy-fail -> exact recheck=0
+  total windows=16063563  max|K|=121  VIOLATORS=0
+time 575.4

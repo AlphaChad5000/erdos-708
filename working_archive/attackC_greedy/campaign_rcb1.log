@@ -1,0 +1,26 @@
+p 13 L 3000 obj rcb: best 0.444 class 84 X 12 allow 27 unserved 0; x = 2305193617; maxflow None / 2683; 70s
+p 17 L 3000 obj rcb: best 0.593 class 36 X 32 allow 54 unserved 0; x = 462831968124; maxflow None / 2579; 70s
+p 19 L 3000 obj rcb: best 0.627 class 30 X 42 allow 67 unserved 0; x = 1677944266595; maxflow None / 2479; 70s
+p 23 L 3000 obj rcb: best 0.810 class 24 X 68 allow 84 unserved 0; x = 3764255693672; maxflow None / 2379; 70s
+p 29 L 3000 obj rcb: best 0.697 class 24 X 62 allow 89 unserved 0; x = 3654261209404; maxflow None / 2287; 70s
+p 31 L 3000 obj rcb: best 0.410 class 12 X 64 allow 156 unserved 0; x = 1105051731510; maxflow None / 2207; 70s
+p 37 L 3000 obj rcb: best 0.372 class 10 X 70 allow 188 unserved 0; x = 3019919977057737; maxflow None / 2128; 70s
+p 41 L 3000 obj rcb: best 0.363 class 11 X 66 allow 182 unserved 0; x = 41156762920769603; maxflow None / 2057; 70s
+p 13 L 10000 obj rcb: best 0.594 class 210 X 19 allow 32 unserved 0; x = 2967298482976; maxflow None / 9478; 70s
+p 17 L 10000 obj rcb: best 0.722 class 120 X 39 allow 54 unserved 0; x = 6654696041565; maxflow None / 9267; 70s
+p 19 L 10000 obj rcb: best 0.758 class 42 X 91 allow 120 unserved 0; x = 8629333474569746; maxflow None / 9055; 70s
+p 23 L 10000 obj rcb: best 0.880 class 30 X 146 allow 166 unserved 0; x = 4931339883255861541; maxflow None / 8831; 70s
+p 29 L 10000 obj rcb: best 0.911 class 30 X 164 allow 180 unserved 0; x = 4544312145709949029; maxflow None / 8615; 70s
+p 37 L 10000 obj rcb: best 0.926 class 20 X 251 allow 271 unserved 0; x = 48486522350229608313; maxflow None / 8222; 70s
+p 41 L 10000 obj rcb: best 0.754 class 20 X 214 allow 284 unserved 0; x = 209311336713553320601; maxflow None / 8042; 70s
+p 31 L 10000 obj rcb: best 0.854 class 30 X 164 allow 192 unserved 0; x = 560265415360848113; maxflow None / 8419; 70s
+p 17 L 20000 obj rcb: best 0.838 class 168 X 57 allow 68 unserved 0; x = 2191392230214484; maxflow None / 19015; 70s
+p 23 L 20000 obj rcb: best 1.006 class 60 X 168 allow 167 unserved 0; x = 99549881253390372469; maxflow 18359 / 18359; 70s
+p 19 L 20000 obj rcb: best 0.893 class 60 X 134 allow 150 unserved 0; x = 236623143320894084; maxflow None / 18700; 70s
+p 29 L 20000 obj rcb: best 1.052 class 42 X 242 allow 230 unserved 0; x = 6456654883975678730147; maxflow 18020 / 18020; 70s
+p 11 L 50000 obj rcb: best 0.600 class 1890 X 12 allow 20 unserved 0; x = 24574152378504; maxflow None / 49434; 70s
+p 13 L 50000 obj rcb: best 0.695 class 420 X 41 allow 59 unserved 0; x = 2408853053555855; maxflow None / 49054; 70s
+p 11 L 100000 obj rcb: best 0.571 class 3360 X 12 allow 21 unserved 0; x = 130451364641099; maxflow None / 99306; 70s
+p 13 L 100000 obj rcb: best 0.797 class 840 X 47 allow 59 unserved 0; x = 248162347594712449; maxflow None / 98803; 70s
+
+SUMMARY obj rcb: worst [(1.0521739130434782, 29, 20000), (1.0059880239520957, 23, 20000), (0.9261992619926199, 37, 10000)] ; values > 1: [(1.0521739130434782, 29, 20000), (1.0059880239520957, 23, 20000)] ; 421s

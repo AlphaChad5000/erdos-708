@@ -1,0 +1,4 @@
+p=101 L=1e+19 t=1212: r=p term Psi(L/p)-Psi(X) = 3,041,352,224  vs shortfall 122,240,591  -> hyb survives (margin 2,919,111,633)
+p=113 L=3e+18 t=1356: r=p term Psi(L/p)-Psi(X) = 4,298,701,545  vs shortfall 196,903,489  -> hyb survives (margin 4,101,798,056)
+p=113 L=1e+19 t=1356: r=p term Psi(L/p)-Psi(X) = 6,644,547,057  vs shortfall 1,888,244,167  -> hyb survives (margin 4,756,302,890)
+p=151 L=1e+19 t=1963: r=p term Psi(L/p)-Psi(X) = 15,944,466,191  vs shortfall 9,747,050,893  -> hyb survives (margin 6,197,415,298)

@@ -1,0 +1,2 @@
+windows checked exactly: 300 (direct individual matchings: 68); failures: 0
+largest rho_low among them: {"src": "logs/hs_prod_23_30000.jsonl", "p": 23, "L": 30000, "t": 28.75, "deficit": "0", "rho_low": 0.1321455085374907, "U": {"S": 144, "A": 82, "H": 1313, "D": 1169, "E": -1087, "A_low": 1347, "gens": [627, 646, 722, 741, 825, 832, 833, 845, 867, 884, 891, 896, 918, 931, 935, 936, 945, 950, 952, 969, 972, 975, 980, 988, 990, 1000, 1001, 1008, 1014, 1020]}, "nonvacuous": [], "rho_low_nv": null, "secs": 0.87}

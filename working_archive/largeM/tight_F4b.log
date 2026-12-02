@@ -1,0 +1,10 @@
+family F4b (full): 120 jobs, M from 289 to 781, seed 708
+  windows tested: 29841832   of which tight structure: 0
+  greedy matching of K failed (decided exactly instead): 1070 ; K not fully matchable: 0 ; max |K|: 81
+  VIOLATORS (|N(X)| < |X|, |N(X)| <= 23): 0
+  subsample: 480 windows re-done with the author's independent matching code; disagreements: 0
+  exact minimum surplus on the subsample (kind:surplus -> windows); searches cut by the state limit: 0
+     any:1      112
+     any:2      349
+     any:3      19
+  time 90 s, 6 processes

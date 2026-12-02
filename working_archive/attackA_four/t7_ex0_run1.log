@@ -1,0 +1,16 @@
+windows 1200, (EX0**) fails in 0, time 11s
+smallest p with a failure: None
+tightest windows by (hosts with Omega_<q <= 1) / sources:
+   p=389 l=1071 mu=0.0 {'ok': True, 'deficit': 0, 'ge2': 901, 'sources': 104, 'own': 124, 'singly': 46}
+   p=101 l=292 mu=0.0 {'ok': True, 'deficit': 0, 'ge2': 232, 'sources': 36, 'own': 45, 'singly': 15}
+   p=239 l=681 mu=0.0 {'ok': True, 'deficit': 0, 'ge2': 560, 'sources': 72, 'own': 88, 'singly': 33}
+   p=179 l=454 mu=0.0 {'ok': True, 'deficit': 0, 'ge2': 375, 'sources': 47, 'own': 59, 'singly': 20}
+   p=139 l=392 mu=0.0 {'ok': True, 'deficit': 0, 'ge2': 318, 'sources': 44, 'own': 56, 'singly': 18}
+   p=397 l=1096 mu=0.0 {'ok': True, 'deficit': 0, 'ge2': 917, 'sources': 106, 'own': 132, 'singly': 47}
+   p=83 l=234 mu=0.0 {'ok': True, 'deficit': 0, 'ge2': 185, 'sources': 29, 'own': 38, 'singly': 11}
+   p=353 l=1057 mu=0.0 {'ok': True, 'deficit': 0, 'ge2': 876, 'sources': 107, 'own': 128, 'singly': 53}
+largest share of elements with Omega_<q >= 2: [(383, 502, 0.882), (277, 299, 0.88), (379, 503, 0.879), (313, 338, 0.879), (313, 338, 0.876), (383, 431, 0.875)]
+
+real	0m11.562s
+user	0m0.015s
+sys	0m0.000s

@@ -1,0 +1,30 @@
+Lemma P brute force: d<d'<=60, pairs with a non-trivial M-range: 870, (M,x) cases with both >=13: 267876522
+   minimum |A(d) u A(d')| found: (25, 2, 3, 37)  examples with union exactly 24 (d,d',M,x): []
+   u=2: worst v=1, N>=24, g>=12
+   u=3: worst v=2, N>=18, g>=12
+   u=4: worst v=3, N>=16, g>=12
+   u=5: worst v=4, N>=15, g>=12
+   u=6: worst v=5, N>=14, g>=11
+   u=7: worst v=6, N>=14, g>=12
+   u=8: worst v=7, N>=13, g>=11
+(O1) min over all starts of #(3|t or 5|t) among 17 consecutive odd t: 7
+(O2) min over all starts of #(5|t or 7|t) among 19 consecutive odd t: 5
+   (with 16 resp. 18 odd integers the minima are 7 and 4)
+e(p,p~) = n - ceil(n/p), n = floor(p q*/p~):
+   q*=17 p=7 p~=11: n=10 e=8
+   q*=17 p=5 p~=7: n=12 e=9
+   q*=17 p=3 p~=5: n=10 e=6
+   q*=17 p=3 p~=7: n=7 e=4
+   q*=17 p=2 p~=3: n=11 e=5
+   q*=17 p=2 p~=5: n=6 e=3
+   q*=19 p=5 p~=7: n=13 e=10
+   q*=19 p=5 p~=11: n=8 e=6
+   q*=19 p=5 p~=13: n=7 e=5
+   q*=19 p=3 p~=5: n=11 e=7
+   q*=19 p=3 p~=7: n=8 e=5
+   q*=19 p=2 p~=3: n=12 e=6
+   q*=19 p=2 p~=5: n=7 e=3
+   q*=19 p=2 p~=7: n=5 e=2
+Step 6 floors: floor(7*13/11) = 8  floor(7*13/13) = 7  floor(11*13/13) = 11  143/7 = 20.428571428571427
+Step 6: 2^(a-1) > 143/3 = 47.666666666666664 -> 2^(a-1) >= 64, m >= 128 < 154
+m_3(13), m_4(13) used in Step 6: see c1_counting log (2 and 1)

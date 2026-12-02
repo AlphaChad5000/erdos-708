@@ -1,0 +1,84 @@
+part A1: 109 thin sets with product <= 300000, all M <= 8000, all x mod prod(P)
+  P=[5, 7, 17, 19, 23] prod=260015 lam=0.4978  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 33514  min star slack=0
+  P=[5, 11, 13, 17, 23] prod=279565 lam=0.4701  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=9  #(pair,M) with tau>0: 34288  min star slack=0
+  P=[13, 17, 19, 23] prod=96577 lam=0.2319  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 7292  min star slack=0
+  P=[11, 17, 19, 23] prod=81719 lam=0.2458  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 8720  min star slack=0
+  P=[11, 13, 19, 23] prod=62491 lam=0.2639  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 12316  min star slack=0
+  P=[11, 13, 17, 23] prod=55913 lam=0.2701  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 13200  min star slack=0
+  P=[7, 17, 19, 23] prod=52003 lam=0.2978  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=15  #(pair,M) with tau>0: 11576  min star slack=0
+  P=[11, 13, 17, 19] prod=46189 lam=0.2793  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 14656  min star slack=0
+  P=[7, 13, 19, 23] prod=39767 lam=0.3159  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 14500  min star slack=0
+  P=[5, 17, 19, 23] prod=37145 lam=0.3549  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=14  #(pair,M) with tau>0: 13004  min star slack=0
+  P=[7, 13, 17, 23] prod=35581 lam=0.3221  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 15280  min star slack=0
+  P=[7, 11, 19, 23] prod=33649 lam=0.3299  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 15962  min star slack=0
+  P=[7, 11, 17, 23] prod=30107 lam=0.3361  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 16622  min star slack=0
+  P=[7, 13, 17, 19] prod=29393 lam=0.3312  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 16528  min star slack=0
+  P=[5, 13, 19, 23] prod=28405 lam=0.3730  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 15592  min star slack=0
+  P=[5, 13, 17, 23] prod=25415 lam=0.3792  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 16320  min star slack=0
+  P=[7, 11, 17, 19] prod=24871 lam=0.3452  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 17678  min star slack=0
+  P=[5, 11, 19, 23] prod=24035 lam=0.3870  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 16886  min star slack=0
+  P=[7, 11, 13, 23] prod=23023 lam=0.3542  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 17942  min star slack=0
+  P=[3, 17, 19, 23] prod=22287 lam=0.4883  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=11  #(pair,M) with tau>0: 14432  min star slack=0
+  P=[5, 11, 17, 23] prod=21505 lam=0.3932  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 17502  min star slack=0
+  P=[5, 13, 17, 19] prod=20995 lam=0.3884  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 17464  min star slack=0
+  P=[7, 11, 13, 19] prod=19019 lam=0.3633  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 18822  min star slack=0
+  P=[5, 11, 17, 19] prod=17765 lam=0.4024  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 18470  min star slack=0
+  P=[7, 11, 13, 17] prod=17017 lam=0.3695  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 19262  min star slack=0
+  P=[5, 11, 13, 23] prod=16445 lam=0.4113  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=9  #(pair,M) with tau>0: 18734  min star slack=0
+  P=[5, 7, 19, 23] prod=15295 lam=0.4390  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 19474  min star slack=0
+  P=[5, 7, 17, 23] prod=13685 lam=0.4452  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 19866  min star slack=0
+  P=[5, 11, 13, 19] prod=13585 lam=0.4205  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=9  #(pair,M) with tau>0: 19526  min star slack=0
+  P=[5, 11, 13, 17] prod=12155 lam=0.4267  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=9  #(pair,M) with tau>0: 19922  min star slack=0
+  P=[5, 7, 17, 19] prod=11305 lam=0.4543  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 20482  min star slack=0
+  P=[5, 7, 13, 23] prod=10465 lam=0.4633  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 20650  min star slack=0
+  P=[5, 7, 11, 23] prod=8855 lam=0.4772  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 21042  min star slack=0
+  P=[5, 7, 13, 19] prod=8645 lam=0.4724  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 21154  min star slack=0
+  P=[5, 7, 13, 17] prod=7735 lam=0.4786  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 21406  min star slack=0
+  P=[17, 19, 23] prod=7429 lam=0.1549  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=18  #(pair,M) with tau>0: 572  min star slack=0
+  P=[5, 7, 11, 19] prod=7315 lam=0.4864  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 21490  min star slack=0
+  P=[5, 7, 11, 17] prod=6545 lam=0.4926  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 21714  min star slack=0
+  P=[13, 19, 23] prod=5681 lam=0.1730  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=18  #(pair,M) with tau>0: 2320  min star slack=0
+  P=[13, 17, 23] prod=5083 lam=0.1792  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 2918  min star slack=0
+  P=[11, 19, 23] prod=4807 lam=0.1870  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=18  #(pair,M) with tau>0: 3194  min star slack=0
+  P=[11, 17, 23] prod=4301 lam=0.1932  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 3700  min star slack=0
+  P=[13, 17, 19] prod=4199 lam=0.1884  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 3802  min star slack=0
+  P=[11, 17, 19] prod=3553 lam=0.2024  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 4448  min star slack=0
+  P=[11, 13, 23] prod=3289 lam=0.2113  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 4712  min star slack=0
+  P=[7, 19, 23] prod=3059 lam=0.2390  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=18  #(pair,M) with tau>0: 4942  min star slack=0
+  P=[7, 17, 23] prod=2737 lam=0.2452  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 5264  min star slack=0
+  P=[11, 13, 19] prod=2717 lam=0.2205  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 5284  min star slack=0
+  P=[11, 13, 17] prod=2431 lam=0.2267  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 5570  min star slack=0
+  P=[7, 17, 19] prod=2261 lam=0.2543  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 5740  min star slack=0
+  P=[5, 19, 23] prod=2185 lam=0.2961  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=18  #(pair,M) with tau>0: 5816  min star slack=0
+  P=[7, 13, 23] prod=2093 lam=0.2633  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 5908  min star slack=0
+  P=[5, 17, 23] prod=1955 lam=0.3023  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 6046  min star slack=0
+  P=[7, 11, 23] prod=1771 lam=0.2772  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 6230  min star slack=0
+  P=[7, 13, 19] prod=1729 lam=0.2724  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 6272  min star slack=0
+  P=[5, 11, 13, 17, 19] prod=230945 lam=0.4793  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=9  #(pair,M) with tau>0: 35964  min star slack=0
+  P=[5, 17, 19] prod=1615 lam=0.3115  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 6386  min star slack=0
+  P=[7, 13, 17] prod=1547 lam=0.2786  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 6454  min star slack=0
+  P=[5, 13, 23] prod=1495 lam=0.3204  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 6506  min star slack=0
+  P=[3, 19, 23] prod=1311 lam=0.4294  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=18  #(pair,M) with tau>0: 6690  min star slack=0
+  P=[7, 11, 19] prod=1463 lam=0.2864  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 6538  min star slack=0
+  P=[7, 11, 17] prod=1309 lam=0.2926  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 6692  min star slack=0
+  P=[5, 11, 23] prod=1265 lam=0.3344  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 6736  min star slack=0
+  P=[3, 17, 23] prod=1173 lam=0.4356  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 6828  min star slack=0
+  P=[5, 13, 19] prod=1235 lam=0.3296  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 6766  min star slack=0
+  P=[5, 13, 17] prod=1105 lam=0.3357  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 6896  min star slack=0
+  P=[5, 11, 19] prod=1045 lam=0.3435  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 6956  min star slack=0
+  P=[7, 11, 13] prod=1001 lam=0.3107  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 7000  min star slack=0
+  P=[3, 17, 19] prod=969 lam=0.4448  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=16  #(pair,M) with tau>0: 7032  min star slack=0
+  P=[5, 11, 17] prod=935 lam=0.3497  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 7066  min star slack=0
+  P=[3, 13, 23] prod=897 lam=0.4537  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 7104  min star slack=0
+  P=[5, 7, 23] prod=805 lam=0.3863  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 7196  min star slack=0
+  P=[3, 11, 23] prod=759 lam=0.4677  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 7242  min star slack=0
+  P=[3, 13, 19] prod=741 lam=0.4629  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 7260  min star slack=0
+  P=[5, 11, 13] prod=715 lam=0.3678  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 7286  min star slack=0
+  P=[5, 7, 19] prod=665 lam=0.3955  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 7336  min star slack=0
+  P=[3, 13, 17] prod=663 lam=0.4691  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=12  #(pair,M) with tau>0: 7338  min star slack=0
+  P=[3, 11, 19] prod=627 lam=0.4769  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 7374  min star slack=0
+  P=[5, 7, 17] prod=595 lam=0.4017  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 7406  min star slack=0
+  P=[3, 11, 17] prod=561 lam=0.4831  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=10  #(pair,M) with tau>0: 7440  min star slack=0
+  P=[5, 7, 13] prod=455 lam=0.4198  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 7546  min star slack=0
+  P=[5, 7, 11] prod=385 lam=0.4338  min_x,M D_omega=0 (M=1)  min(sigma-tau | tau>0)=6  #(pair,M) with tau>0: 7616  min star slack=0
+part A1 totals: (P,M) checked 872000; (P,M,pair) checked 3192000 of which tau>0: 964680; windows (P,M,x mod prod P) covered 14704424000; violations 0; min sigma-tau when tau>0: 6; 177.3s

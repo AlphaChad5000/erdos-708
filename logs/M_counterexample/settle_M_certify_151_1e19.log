@@ -1,0 +1,6 @@
+  [psi p=151] S1 = primes <= 31 (100,555,278 numbers), S2 = 24 primes (78,316,496 numbers), built in 5.1s
+{"p": 151, "L": "10000000000000000000", "t": 1963, "X": 5094243504839531, "k1": 11, "S1_primes_upto": 31, "H": 1073697076550, "S": 1083444127443, "A": 161398270695, "E": 171145321588, "E_over_A": 1.060391296951498, "H_minus_S": -9747050893, "secs": 248.3}
+  [psi p=151] S1 = primes <= 37 (185,272,518 numbers), S2 = 23 primes (49,357,761 numbers), built in 6.6s
+{"p": 151, "L": "10000000000000000000", "t": 1963, "X": 5094243504839531, "k1": 12, "S1_primes_upto": 37, "H": 1073697076550, "S": 1083444127443, "A": 161398270695, "E": 171145321588, "E_over_A": 1.060391296951498, "H_minus_S": -9747050893, "secs": 177.3}
+SPLITS AGREE
+HALL VIOLATED: hosts H < sources S, so Statement (M) fails for this window

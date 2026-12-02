@@ -1,0 +1,38 @@
+p 13 L 50000 obj small: best 0.138 class 450 X 8 allow 58 unserved 0; x = 24578913868541663; maxflow None / 49054; 35s
+p 23 L 30000 obj small: best 0.169 class 96 X 27 allow 160 unserved 0; x = 99848936397958968497; maxflow None / 28012; 35s
+p 31 L 30000 obj small: best 0.165 class 32 X 64 allow 387 unserved 0; x = 5749396150309974975599561; maxflow None / 27165; 35s
+p 41 L 30000 obj small: best 0.177 class 24 X 95 allow 536 unserved 0; x = 1498156206000073472872357637; maxflow None / 26343; 35s
+p 13 L 50000 obj fewfut: best 0.174 class 1715 X 4 allow 23 unserved 0; x = 32089983438441663; maxflow None / 49054; 35s
+p 23 L 30000 obj fewfut: best 0.254 class 121 X 35 allow 138 unserved 0; x = 184672257131319538636; maxflow None / 28012; 35s
+p 31 L 30000 obj fewfut: best 0.228 class 49 X 67 allow 294 unserved 0; x = 55355703746969190583320131; maxflow None / 27165; 35s
+p 41 L 30000 obj fewfut: best 0.207 class 49 X 68 allow 328 unserved 0; x = 1900251833853020803403716214; maxflow None / 26343; 35s
+p 13 L 50000 obj pressure: best 0.154 class 375 X 10 allow 65 unserved 0; x = 22495828758282135; maxflow None / 49054; 35s
+p 31 L 30000 obj pressure: best 0.167 class 121 X 26 allow 156 unserved 0; x = 37540365165116613096895933; maxflow None / 27165; 35s
+p 23 L 30000 obj pressure: best 0.210 class 121 X 29 allow 138 unserved 0; x = 200897980662728881450; maxflow None / 28012; 35s
+p 41 L 30000 obj pressure: best 0.149 class 49 X 49 allow 329 unserved 0; x = 505285281672840744381380806; maxflow None / 26343; 35s
+p 13 L 50000 obj maxfut: best 0.125 class 192 X 12 allow 96 unserved 0; x = 4322341844373026; maxflow None / 49054; 35s
+p 23 L 30000 obj maxfut: best 0.191 class 64 X 40 allow 209 unserved 0; x = 208644998602816034024; maxflow None / 28012; 35s
+p 31 L 30000 obj maxfut: best 0.151 class 64 X 37 allow 245 unserved 0; x = 69711652397920924442284133; maxflow None / 27165; 35s
+p 41 L 30000 obj maxfut: best 0.133 class 32 X 59 allow 442 unserved 0; x = 777517331434923615981945677; maxflow None / 26343; 35s
+p 19 L 3000 obj exc: best 0.280 class 27 X 7 allow 25 unserved 0; x = 813671663289; maxflow None / 2479; 25s
+p 19 L 10000 obj exc: best 0.286 class 88 X 6 allow 21 unserved 0; x = 16024733553638807; maxflow None / 9055; 25s
+p 23 L 3000 obj exc: best 0.321 class 27 X 9 allow 28 unserved 0; x = 21356255804373; maxflow None / 2379; 25s
+p 19 L 20000 obj exc: best 0.237 class 2 X 115 allow 486 unserved 0; x = 27345461330004448; maxflow None / 18700; 25s
+p 23 L 10000 obj exc: best 0.307 class 1 X 178 allow 580 unserved 0; x = 2542412128128041206; maxflow None / 8831; 25s
+p 23 L 20000 obj exc: best 0.346 class 1 X 274 allow 792 unserved 0; x = 163936140075703115700; maxflow None / 18359; 25s
+p 29 L 3000 obj exc: best 0.294 class 2 X 59 allow 201 unserved 0; x = 4065534443359; maxflow None / 2287; 25s
+p 29 L 10000 obj exc: best 0.313 class 1 X 208 allow 665 unserved 0; x = 2546181301105976725; maxflow None / 8615; 25s
+p 29 L 20000 obj exc: best 0.379 class 1 X 365 allow 962 unserved 0; x = 7110290190960394999476; maxflow None / 18020; 25s
+p 31 L 3000 obj exc: best 0.349 class 1 X 104 allow 298 unserved 0; x = 131357857825330; maxflow None / 2207; 25s
+p 31 L 10000 obj exc: best 0.334 class 1 X 244 allow 731 unserved 0; x = 13006030115427176384; maxflow None / 8419; 25s
+p 31 L 20000 obj exc: best 0.364 class 1 X 413 allow 1134 unserved 0; x = 116113502208525523843028; maxflow None / 17704; 25s
+p 37 L 3000 obj exc: best 0.323 class 1 X 110 allow 341 unserved 0; x = 4882366741415584; maxflow None / 2128; 25s
+p 37 L 10000 obj exc: best 0.371 class 1 X 297 allow 800 unserved 0; x = 10762865177707823964; maxflow None / 8222; 25s
+p 37 L 20000 obj exc: best 0.393 class 1 X 498 allow 1268 unserved 0; x = 4769679849620195819997826; maxflow None / 17381; 25s
+
+SUMMARY 241s
+exc          worst 0.393 at (37, 20000); failures (L, p): []
+fewfut       worst 0.254 at (23, 30000); failures (L, p): []
+maxfut       worst 0.191 at (23, 30000); failures (L, p): []
+pressure     worst 0.210 at (23, 30000); failures (L, p): []
+small        worst 0.177 at (41, 30000); failures (L, p): []

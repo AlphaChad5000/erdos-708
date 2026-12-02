@@ -1,0 +1,15 @@
+p 13 L 500 obj maxdem: best 1.000 class 6 X 48 allow 48 unserved 0; x = 1531185; maxflow None / 364; 40s
+p 17 L 500 obj maxdem: best 0.945 class 6 X 52 allow 55 unserved 0; x = 6486149; maxflow None / 334; 40s
+p 13 L 525 obj maxdem: best 0.980 class 6 X 49 allow 50 unserved 0; x = 1517487; maxflow None / 386; 40s
+p 17 L 525 obj maxdem: best 0.946 class 6 X 53 allow 56 unserved 0; x = 2251906; maxflow None / 354; 40s
+p 13 L 550 obj maxdem: best 0.962 class 6 X 50 allow 52 unserved 0; x = 132713; maxflow None / 407; 40s
+p 17 L 550 obj maxdem: best 0.948 class 6 X 55 allow 58 unserved 0; x = 13423044; maxflow None / 374; 40s
+p 13 L 575 obj maxdem: best 0.970 class 12 X 32 allow 33 unserved 0; x = 997654; maxflow None / 430; 40s
+p 17 L 575 obj maxdem: best 0.966 class 6 X 57 allow 59 unserved 0; x = 17777486; maxflow None / 396; 40s
+p 13 L 600 obj maxdem: best 0.945 class 6 X 52 allow 55 unserved 0; x = 576196; maxflow None / 451; 40s
+p 17 L 600 obj maxdem: best 0.984 class 6 X 61 allow 62 unserved 0; x = 19939643; maxflow None / 416; 40s
+p 13 L 625 obj maxdem: best 0.946 class 6 X 53 allow 56 unserved 0; x = 1610243; maxflow None / 473; 40s
+p 17 L 625 obj maxdem: best 0.984 class 6 X 63 allow 64 unserved 0; x = 1840097; maxflow None / 437; 40s
+
+SUMMARY 121s
+maxdem       worst 1.000 at (13, 500); failures (L, p): []

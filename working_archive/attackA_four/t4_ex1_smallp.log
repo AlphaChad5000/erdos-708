@@ -1,0 +1,17 @@
+windows 2000, with a deficit (some source cannot get a host with its own smooth part) 874, time 7s
+  EX1    fails in 0 windows
+  EX1s   fails in 4 windows
+       (29, 2260, 'host', {'deficit': 81, 'EX1': True, 'EX1s': False, 'EX1eq': False})
+       (31, 2655, 'host', {'deficit': 109, 'EX1': True, 'EX1s': False, 'EX1eq': False})
+       (31, 2041, 'host', {'deficit': 87, 'EX1': True, 'EX1s': False, 'EX1eq': False})
+       (29, 2584, 'host', {'deficit': 81, 'EX1': True, 'EX1s': False, 'EX1eq': False})
+  EX1eq  fails in 37 windows
+       (29, 935, 'host', {'deficit': 40, 'EX1': True, 'EX1s': True, 'EX1eq': False})
+       (29, 935, 'host', {'deficit': 39, 'EX1': True, 'EX1s': True, 'EX1eq': False})
+       (29, 2554, 'host', {'deficit': 68, 'EX1': True, 'EX1s': True, 'EX1eq': False})
+       (31, 1273, 'host', {'deficit': 58, 'EX1': True, 'EX1s': True, 'EX1eq': False})
+       (29, 2331, 'host', {'deficit': 52, 'EX1': True, 'EX1s': True, 'EX1eq': False})
+       (23, 1487, 'host', {'deficit': 49, 'EX1': True, 'EX1s': True, 'EX1eq': False})
+       (23, 1487, 'host', {'deficit': 48, 'EX1': True, 'EX1s': True, 'EX1eq': False})
+       (29, 454, 'host', {'deficit': 29, 'EX1': True, 'EX1s': True, 'EX1eq': False})
+largest total deficit: 109 [(31, 2655, 'host', {'deficit': 109, 'EX1': True, 'EX1s': False, 'EX1eq': False})]

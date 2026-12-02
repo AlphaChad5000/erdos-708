@@ -1,0 +1,6 @@
+p=71 L=10000 t=71 X=[126, 129, 132, 134, 136, 140] rho=0.2254 (centred -0.2188) | all-X worst rho=0.2254 at X=140 D=2247 A=2901 | starts 2
+p=71 L=10000 t=78.1 X=[115, 119, 123, 129, 134, 140] rho=0.2216 (centred -0.2088) | all-X worst rho=0.2216 at X=140 D=2258 A=2901 | starts 3
+p=71 L=10000 t=92.3 X=[98, 104, 108, 114, 117, 121] rho=0.1845 (centred -0.1909) | all-X worst rho=0.2210 at X=140 D=2260 A=2901 | starts 3
+p=71 L=10000 t=113.6 X=[80, 84, 87, 91, 94, 98] rho=0.1411 (centred -0.1455) | all-X worst rho=0.1906 at X=140 D=2348 A=2901 | starts 4
+p=71 L=10000 t=156.2 X=[58, 60, 63, 65, 68, 70] rho=0.1001 (centred -0.0714) | all-X worst rho=0.1817 at X=140 D=2374 A=2901 | starts 3
+p=71 L=10000 t=248.5 X=[36, 38, 40, 41, 43, 45] rho=0.0087 (centred 0.0074) | all-X worst rho=0.0624 at X=11 D=2827 A=3015 | starts 5

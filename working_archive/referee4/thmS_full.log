@@ -1,0 +1,1 @@
+mode=full seed=11: #M=520 max M=3000 windows=6240 {'zero': 520, 'random': 1040, 'centred': 4680} deficient=0 time=617s

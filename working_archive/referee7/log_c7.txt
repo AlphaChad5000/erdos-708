@@ -1,0 +1,4 @@
+(1a) full set [2..M], all x mod lcm(1..M/2), M<=27: 844482 windows, not saturable: 0 []
+(1b) full set [2..M], random/aligned windows 28<=M<=600: 80295 windows, not saturable: 0 []
+(2) limit 30: 235191 windows, outcomes {'ok': 235191}
+(2) limit 40: 210626 windows, outcomes {'ok': 210626}

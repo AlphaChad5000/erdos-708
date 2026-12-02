@@ -1,0 +1,6 @@
+mode exh elapsed 267.9 s
+('exh', 34) windows 12252240 K-unsaturated 0 inconclusive 0 violators 0 max|K| 22 unsat examples []
+('exh', 35) windows 12252240 K-unsaturated 0 inconclusive 0 violators 0 max|K| 23 unsat examples []
+('exh', 36) windows 12252240 K-unsaturated 0 inconclusive 0 violators 0 max|K| 23 unsat examples []
+('exh', 37) windows 12252240 K-unsaturated 0 inconclusive 0 violators 0 max|K| 23 unsat examples []
+TOTAL windows 49008960 K-unsaturated 0 inconclusive 0 violators 0

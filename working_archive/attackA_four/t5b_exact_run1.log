@@ -1,0 +1,11 @@
+windows 2000, decided exactly (c_q = 0) 1455, time 16s
+exact failures of (EX1**): 0
+exact ok but heuristic failed: 2
+    (97, 615, 'host', {'ok': True, 'displaced': 50, 'flow': 50}, {'ok': False, 'why': 'licences(heuristic)', 'displaced': 50, 'sources': 155, 'W': 162})
+    (67, 4056, 'host', {'ok': True, 'displaced': 217, 'flow': 217}, {'ok': False, 'why': 'licences(heuristic)', 'displaced': 217, 'sources': 1487, 'W': 841})
+c_q > 0 and neither the heuristic nor the q-first test succeeded: 0
+windows needing licences (exact): 612
+
+real	0m16.974s
+user	0m0.000s
+sys	0m0.031s

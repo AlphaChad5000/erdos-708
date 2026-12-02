@@ -1,0 +1,13 @@
+P   p   L=j(P#)-1  Phi_p(L)-1   min Z found  (exact 0 exists)   |  L=j(P#): min Z found (exact >= 1)
+ 7  11    9        0          0   verified on x (8 digits): Z=0   |  1
+11  13   13        1          0   verified on x (11 digits): Z=0   |  1
+13  17   21        2          0   verified on x (15 digits): Z=0   |  1
+17  19   25        2          0   verified on x (19 digits): Z=0   |  1
+19  23   33        3          0   verified on x (24 digits): Z=0   |  1
+23  29   39        3          0   verified on x (28 digits): Z=0   |  1
+29  31   45        4          0   verified on x (32 digits): Z=0   |  1
+31  37   57        5          0   verified on x (38 digits): Z=0   |  1
+37  41   65        6          0   verified on x (43 digits): Z=0   |  1
+41  43   73        8          0   verified on x (48 digits): Z=0   |  1
+43  47   89       10          0   verified on x (50 digits): Z=0   |  1
+47  53   99       10          0   verified on x (56 digits): Z=0   |  1

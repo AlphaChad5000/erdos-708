@@ -1,0 +1,4 @@
+neighbourhoods == gcd-definition on 1500 windows
+small_violator agrees with subset brute force on 5913 random graphs ( 3014 with violators )
+planted (truncated-window) violators detected: 300
+time 6.5

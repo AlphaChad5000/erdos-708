@@ -1,0 +1,155 @@
+  all                M=  100000 |P|=  9592 Lam=   21850 U=   22811 z2=   90299 Lam/z2=0.2420 U/z2=0.2526 numD=30372 maxD=6 minVslack=0 t=0.2
+  odd                M=  100000 |P|=  9591 Lam=   25471 U=   25495 z2=   78811 Lam/z2=0.3232 U/z2=0.3235 numD=20234 maxD=4 minVslack=0 t=0.1
+  ge7                M=  100000 |P|=  9589 Lam=   22893 U=   22893 z2=   54884 Lam/z2=0.4171 U/z2=0.4171 numD=12461 maxD=4 minVslack=0 t=0.1
+  band(7,900]        M=  100000 |P|=   150 Lam=   14646 U=   14646 z2=   36006 Lam/z2=0.4068 U/z2=0.4068 numD=5127 maxD=4 minVslack=0 t=0.0
+  band(7,5000]       M=  100000 |P|=   665 Lam=   20140 U=   20140 z2=   44530 Lam/z2=0.4523 U/z2=0.4523 numD=9795 maxD=4 minVslack=0 t=0.1
+  band(M^.25,M^.5]   M=  100000 |P|=    58 Lam=    6593 U=    6593 z2=   16616 Lam/z2=0.3968 U/z2=0.3968 numD=1653 maxD=2 minVslack=0 t=0.0
+  band(M^.2,M^.4]    M=  100000 |P|=    21 Lam=    1274 U=    1274 z2=   12920 Lam/z2=0.0986 U/z2=0.0986 numD=222 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=  100000 |P|=    13 Lam=     368 U=     368 z2=   19327 Lam/z2=0.0190 U/z2=0.0190 numD=310 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=  100000 |P|=    65 Lam=    4421 U=    5301 z2=   60740 Lam/z2=0.0728 U/z2=0.0873 numD=7000 maxD=6 minVslack=0 t=0.0
+  le M^(1/3)         M=  100000 |P|=    14 Lam=     714 U=     786 z2=   51900 Lam/z2=0.0138 U/z2=0.0151 numD=802 maxD=6 minVslack=0 t=0.0
+  rand.5             M=  100000 |P|=  4830 Lam=    4316 U=    4316 z2=   22760 Lam/z2=0.1896 U/z2=0.1896 numD=3795 maxD=4 minVslack=0 t=0.0
+  rand.2             M=  100000 |P|=  1914 Lam=     412 U=     412 z2=    3750 Lam/z2=0.1099 U/z2=0.1099 numD=635 maxD=2 minVslack=0 t=0.0
+  rand.8             M=  100000 |P|=  7666 Lam=   14988 U=   15475 z2=   80047 Lam/z2=0.1872 U/z2=0.1933 numD=20742 maxD=6 minVslack=0 t=0.1
+  rand.5 ge5         M=  100000 |P|=  4786 Lam=    3347 U=    3347 z2=   13538 Lam/z2=0.2472 U/z2=0.2472 numD=2747 maxD=2 minVslack=0 t=0.0
+  all                M=   99999 |P|=  9592 Lam=   21850 U=   22811 z2=   90298 Lam/z2=0.2420 U/z2=0.2526 numD=30372 maxD=6 minVslack=0 t=0.3
+  odd                M=   99999 |P|=  9591 Lam=   25471 U=   25495 z2=   78811 Lam/z2=0.3232 U/z2=0.3235 numD=20234 maxD=4 minVslack=0 t=0.2
+  ge7                M=   99999 |P|=  9589 Lam=   22893 U=   22893 z2=   54884 Lam/z2=0.4171 U/z2=0.4171 numD=12461 maxD=4 minVslack=0 t=0.1
+  band(7,900]        M=   99999 |P|=   150 Lam=   14646 U=   14646 z2=   36006 Lam/z2=0.4068 U/z2=0.4068 numD=5127 maxD=4 minVslack=0 t=0.0
+  band(7,5000]       M=   99999 |P|=   665 Lam=   20140 U=   20140 z2=   44530 Lam/z2=0.4523 U/z2=0.4523 numD=9795 maxD=4 minVslack=0 t=0.1
+  band(M^.25,M^.5]   M=   99999 |P|=    58 Lam=    6593 U=    6593 z2=   16616 Lam/z2=0.3968 U/z2=0.3968 numD=1653 maxD=2 minVslack=0 t=0.0
+  band(M^.2,M^.4]    M=   99999 |P|=    21 Lam=    1274 U=    1274 z2=   12920 Lam/z2=0.0986 U/z2=0.0986 numD=222 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=   99999 |P|=    13 Lam=     368 U=     368 z2=   19327 Lam/z2=0.0190 U/z2=0.0190 numD=310 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=   99999 |P|=    65 Lam=    4421 U=    5301 z2=   60739 Lam/z2=0.0728 U/z2=0.0873 numD=7000 maxD=6 minVslack=0 t=0.1
+  le M^(1/3)         M=   99999 |P|=    14 Lam=     714 U=     786 z2=   51899 Lam/z2=0.0138 U/z2=0.0151 numD=802 maxD=6 minVslack=0 t=0.0
+  rand.5             M=   99999 |P|=  4747 Lam=    6561 U=    6561 z2=   53515 Lam/z2=0.1226 U/z2=0.1226 numD=8054 maxD=4 minVslack=0 t=0.1
+  rand.2             M=   99999 |P|=  1892 Lam=     473 U=     473 z2=    6320 Lam/z2=0.0748 U/z2=0.0748 numD=808 maxD=2 minVslack=0 t=0.0
+  rand.8             M=   99999 |P|=  7678 Lam=   14902 U=   14917 z2=   73414 Lam/z2=0.2030 U/z2=0.2032 numD=16657 maxD=4 minVslack=0 t=0.2
+  rand.5 ge5         M=   99999 |P|=  4763 Lam=    4655 U=    4655 z2=   21437 Lam/z2=0.2171 U/z2=0.2171 numD=3731 maxD=4 minVslack=0 t=0.0
+  all                M=   65536 |P|=  6542 Lam=   14411 U=   14952 z2=   58900 Lam/z2=0.2447 U/z2=0.2539 numD=19928 maxD=6 minVslack=0 t=0.2
+  odd                M=   65536 |P|=  6541 Lam=   16504 U=   16510 z2=   50953 Lam/z2=0.3239 U/z2=0.3240 numD=13281 maxD=4 minVslack=0 t=0.1
+  ge7                M=   65536 |P|=  6539 Lam=   14302 U=   14302 z2=   34401 Lam/z2=0.4157 U/z2=0.4157 numD=8134 maxD=4 minVslack=0 t=0.1
+  band(7,900]        M=   65536 |P|=   150 Lam=    9931 U=    9931 z2=   23571 Lam/z2=0.4213 U/z2=0.4213 numD=3985 maxD=4 minVslack=0 t=0.0
+  band(7,5000]       M=   65536 |P|=   665 Lam=   12675 U=   12675 z2=   27837 Lam/z2=0.4553 U/z2=0.4553 numD=6820 maxD=4 minVslack=0 t=0.1
+  band(M^.25,M^.5]   M=   65536 |P|=    48 Lam=    4247 U=    4247 z2=   11356 Lam/z2=0.3740 U/z2=0.3740 numD=1128 maxD=2 minVslack=0 t=0.0
+  band(M^.2,M^.4]    M=   65536 |P|=    19 Lam=     916 U=     916 z2=    8141 Lam/z2=0.1125 U/z2=0.1125 numD=174 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=   65536 |P|=    12 Lam=     260 U=     260 z2=   12103 Lam/z2=0.0215 U/z2=0.0215 numD=207 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=   65536 |P|=    54 Lam=    2914 U=    3422 z2=   39109 Lam/z2=0.0745 U/z2=0.0875 numD=4491 maxD=6 minVslack=0 t=0.0
+  le M^(1/3)         M=   65536 |P|=    12 Lam=     415 U=     447 z2=   32894 Lam/z2=0.0126 U/z2=0.0136 numD=456 maxD=6 minVslack=0 t=0.0
+  rand.5             M=   65536 |P|=  3213 Lam=    1358 U=    1358 z2=    4024 Lam/z2=0.3375 U/z2=0.3375 numD=1190 maxD=2 minVslack=0 t=0.0
+  rand.2             M=   65536 |P|=  1334 Lam=     575 U=     575 z2=   13902 Lam/z2=0.0414 U/z2=0.0414 numD=1199 maxD=4 minVslack=0 t=0.0
+  rand.8             M=   65536 |P|=  5279 Lam=    8734 U=    8736 z2=   45628 Lam/z2=0.1914 U/z2=0.1915 numD=9983 maxD=4 minVslack=0 t=0.1
+  rand.5 ge5         M=   65536 |P|=  3221 Lam=    4523 U=    4523 z2=   16140 Lam/z2=0.2802 U/z2=0.2802 numD=2924 maxD=4 minVslack=0 t=0.0
+  all                M=   30030 |P|=  3248 Lam=    6656 U=    6828 z2=   26706 Lam/z2=0.2492 U/z2=0.2557 numD=9138 maxD=6 minVslack=0 t=0.1
+  odd                M=   30030 |P|=  3247 Lam=    7340 U=    7340 z2=   22653 Lam/z2=0.3240 U/z2=0.3240 numD=6086 maxD=4 minVslack=0 t=0.1
+  ge7                M=   30030 |P|=  3245 Lam=    5891 U=    5891 z2=   14261 Lam/z2=0.4131 U/z2=0.4131 numD=3672 maxD=4 minVslack=0 t=0.0
+  band(7,900]        M=   30030 |P|=   150 Lam=    4569 U=    4569 z2=   10280 Lam/z2=0.4445 U/z2=0.4445 numD=2345 maxD=2 minVslack=0 t=0.0
+  band(7,5000]       M=   30030 |P|=   665 Lam=    5061 U=    5061 z2=   11118 Lam/z2=0.4552 U/z2=0.4552 numD=3081 maxD=2 minVslack=0 t=0.0
+  band(M^.25,M^.5]   M=   30030 |P|=    34 Lam=    1666 U=    1666 z2=    4250 Lam/z2=0.3920 U/z2=0.3920 numD=561 maxD=2 minVslack=0 t=0.0
+  band(M^.2,M^.4]    M=   30030 |P|=    14 Lam=     356 U=     356 z2=    3090 Lam/z2=0.1152 U/z2=0.1152 numD=91 maxD=2 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=   30030 |P|=    10 Lam=     159 U=     159 z2=    8565 Lam/z2=0.0186 U/z2=0.0186 numD=159 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=   30030 |P|=    40 Lam=    1417 U=    1587 z2=   17374 Lam/z2=0.0816 U/z2=0.0913 numD=2049 maxD=6 minVslack=0 t=0.0
+  le M^(1/3)         M=   30030 |P|=    11 Lam=     249 U=     271 z2=   14773 Lam/z2=0.0169 U/z2=0.0183 numD=287 maxD=6 minVslack=0 t=0.0
+  rand.5             M=   30030 |P|=  1619 Lam=    1158 U=    1158 z2=    5366 Lam/z2=0.2158 U/z2=0.2158 numD=1117 maxD=2 minVslack=0 t=0.0
+  rand.2             M=   30030 |P|=   624 Lam=     244 U=     244 z2=    3430 Lam/z2=0.0711 U/z2=0.0711 numD=434 maxD=2 minVslack=0 t=0.0
+  rand.8             M=   30030 |P|=  2607 Lam=    4311 U=    4311 z2=   21093 Lam/z2=0.2044 U/z2=0.2044 numD=4974 maxD=4 minVslack=0 t=0.0
+  rand.5 ge5         M=   30030 |P|=  1583 Lam=    1019 U=    1019 z2=    3504 Lam/z2=0.2908 U/z2=0.2908 numD=819 maxD=2 minVslack=0 t=0.0
+  all                M=  200000 |P|= 17984 Lam=   43280 U=   45721 z2=  181879 Lam/z2=0.2380 U/z2=0.2514 numD=60789 maxD=6 minVslack=0 t=0.5
+  odd                M=  200000 |P|= 17983 Lam=   51781 U=   51896 z2=  160707 Lam/z2=0.3222 U/z2=0.3229 numD=40497 maxD=4 minVslack=0 t=0.4
+  ge7                M=  200000 |P|= 17981 Lam=   48928 U=   48928 z2=  116824 Lam/z2=0.4188 U/z2=0.4188 numD=25092 maxD=4 minVslack=0 t=0.3
+  band(7,900]        M=  200000 |P|=   150 Lam=   26556 U=   26556 z2=   70001 Lam/z2=0.3794 U/z2=0.3794 numD=7444 maxD=4 minVslack=0 t=0.1
+  band(7,5000]       M=  200000 |P|=   665 Lam=   41402 U=   41402 z2=   93423 Lam/z2=0.4432 U/z2=0.4432 numD=16939 maxD=4 minVslack=0 t=0.2
+  band(M^.25,M^.5]   M=  200000 |P|=    78 Lam=   13821 U=   13821 z2=   33866 Lam/z2=0.4081 U/z2=0.4081 numD=3003 maxD=2 minVslack=0 t=0.0
+  band(M^.2,M^.4]    M=  200000 |P|=    27 Lam=    2734 U=    2734 z2=   24448 Lam/z2=0.1118 U/z2=0.1118 numD=364 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=  200000 |P|=    16 Lam=     821 U=     821 z2=   42671 Lam/z2=0.0192 U/z2=0.0192 numD=695 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=  200000 |P|=    86 Lam=    8481 U=   10625 z2=  124456 Lam/z2=0.0681 U/z2=0.0854 numD=14187 maxD=6 minVslack=0 t=0.1
+  le M^(1/3)         M=  200000 |P|=    16 Lam=    1309 U=    1438 z2=  106500 Lam/z2=0.0123 U/z2=0.0135 numD=1448 maxD=6 minVslack=0 t=0.0
+  rand.5             M=  200000 |P|=  9045 Lam=    7542 U=    7542 z2=   81961 Lam/z2=0.0920 U/z2=0.0920 numD=10869 maxD=4 minVslack=0 t=0.1
+  rand.2             M=  200000 |P|=  3536 Lam=     697 U=     697 z2=   23585 Lam/z2=0.0296 U/z2=0.0296 numD=2435 maxD=2 minVslack=0 t=0.0
+  rand.8             M=  200000 |P|= 14509 Lam=   26568 U=   26856 z2=  153114 Lam/z2=0.1735 U/z2=0.1754 numD=34037 maxD=6 minVslack=0 t=0.3
+  rand.5 ge5         M=  200000 |P|=  9008 Lam=   10490 U=   10490 z2=   39342 Lam/z2=0.2666 U/z2=0.2666 numD=6659 maxD=4 minVslack=0 t=0.1
+  all                M=  123457 |P|= 11602 Lam=   26915 U=   28202 z2=  111739 Lam/z2=0.2409 U/z2=0.2524 numD=37545 maxD=6 minVslack=0 t=0.3
+  odd                M=  123457 |P|= 11601 Lam=   31640 U=   31679 z2=   97909 Lam/z2=0.3232 U/z2=0.3236 numD=25003 maxD=4 minVslack=0 t=0.2
+  ge7                M=  123457 |P|= 11599 Lam=   28884 U=   28884 z2=   69148 Lam/z2=0.4177 U/z2=0.4177 numD=15433 maxD=4 minVslack=0 t=0.2
+  band(7,900]        M=  123457 |P|=   150 Lam=   17649 U=   17649 z2=   44213 Lam/z2=0.3992 U/z2=0.3992 numD=5773 maxD=4 minVslack=0 t=0.1
+  band(7,5000]       M=  123457 |P|=   665 Lam=   25157 U=   25157 z2=   55980 Lam/z2=0.4494 U/z2=0.4494 numD=11607 maxD=4 minVslack=0 t=0.1
+  band(M^.25,M^.5]   M=  123457 |P|=    63 Lam=    8324 U=    8324 z2=   21365 Lam/z2=0.3896 U/z2=0.3896 numD=1953 maxD=2 minVslack=0 t=0.0
+  band(M^.2,M^.4]    M=  123457 |P|=    24 Lam=    1870 U=    1870 z2=   17224 Lam/z2=0.1086 U/z2=0.1086 numD=298 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=  123457 |P|=    14 Lam=     483 U=     483 z2=   24721 Lam/z2=0.0195 U/z2=0.0195 numD=404 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=  123457 |P|=    70 Lam=    5325 U=    6482 z2=   75479 Lam/z2=0.0705 U/z2=0.0859 numD=8603 maxD=6 minVslack=0 t=0.1
+  le M^(1/3)         M=  123457 |P|=    15 Lam=     915 U=    1021 z2=   64981 Lam/z2=0.0141 U/z2=0.0157 numD=1038 maxD=6 minVslack=0 t=0.0
+  rand.5             M=  123457 |P|=  5872 Lam=    6733 U=    6733 z2=   31490 Lam/z2=0.2138 U/z2=0.2138 numD=5161 maxD=4 minVslack=0 t=0.1
+  rand.2             M=  123457 |P|=  2251 Lam=    1461 U=    1461 z2=   28998 Lam/z2=0.0504 U/z2=0.0504 numD=2340 maxD=4 minVslack=0 t=0.0
+  rand.8             M=  123457 |P|=  9327 Lam=   16896 U=   17280 z2=   96617 Lam/z2=0.1749 U/z2=0.1789 numD=23287 maxD=6 minVslack=0 t=0.2
+  rand.5 ge5         M=  123457 |P|=  5701 Lam=    3323 U=    3323 z2=   22118 Lam/z2=0.1502 U/z2=0.1502 numD=3612 maxD=4 minVslack=0 t=0.0
+  all                M=  510510 |P|= 42331 Lam=  108724 U=  116859 z2=  467991 Lam/z2=0.2323 U/z2=0.2497 numD=155160 maxD=6 minVslack=0 t=1.3
+  odd                M=  510510 |P|= 42330 Lam=  134080 U=  134752 z2=  419105 Lam/z2=0.3199 U/z2=0.3215 numD=103406 maxD=6 minVslack=0 t=0.9
+  ge7                M=  510510 |P|= 42328 Lam=  133995 U=  133995 z2=  318841 Lam/z2=0.4203 U/z2=0.4203 numD=64355 maxD=4 minVslack=0 t=0.7
+  band(7,900]        M=  510510 |P|=   150 Lam=   54198 U=   54198 z2=  164932 Lam/z2=0.3286 U/z2=0.3286 numD=11016 maxD=4 minVslack=0 t=0.1
+  band(7,5000]       M=  510510 |P|=   665 Lam=  102221 U=  102221 z2=  241078 Lam/z2=0.4240 U/z2=0.4240 numD=33372 maxD=4 minVslack=0 t=0.3
+  band(M^.25,M^.5]   M=  510510 |P|=   118 Lam=   38521 U=   38521 z2=   94160 Lam/z2=0.4091 U/z2=0.4091 numD=6903 maxD=2 minVslack=0 t=0.1
+  band(M^.2,M^.4]    M=  510510 |P|=    37 Lam=    7073 U=    7073 z2=   61345 Lam/z2=0.1153 U/z2=0.1153 numD=696 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=  510510 |P|=    21 Lam=    2429 U=    2430 z2=  122339 Lam/z2=0.0199 U/z2=0.0199 numD=2026 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=  510510 |P|=   127 Lam=   20704 U=   27514 z2=  327526 Lam/z2=0.0632 U/z2=0.0840 numD=36981 maxD=6 minVslack=0 t=0.3
+  le M^(1/3)         M=  510510 |P|=    22 Lam=    3924 U=    4529 z2=  286934 Lam/z2=0.0137 U/z2=0.0158 numD=4591 maxD=6 minVslack=0 t=0.0
+  rand.5             M=  510510 |P|= 21336 Lam=   35525 U=   35525 z2=  157253 Lam/z2=0.2259 U/z2=0.2259 numD=21956 maxD=4 minVslack=0 t=0.2
+  rand.2             M=  510510 |P|=  8425 Lam=    4581 U=    4581 z2=   76718 Lam/z2=0.0597 U/z2=0.0597 numD=6184 maxD=4 minVslack=0 t=0.1
+  rand.8             M=  510510 |P|= 33820 Lam=   73471 U=   73489 z2=  365145 Lam/z2=0.2012 U/z2=0.2013 numD=71586 maxD=4 minVslack=0 t=0.6
+  rand.5 ge5         M=  510510 |P|= 21150 Lam=   29238 U=   29238 z2=  126862 Lam/z2=0.2305 U/z2=0.2305 numD=18863 maxD=4 minVslack=0 t=0.2
+  all                M= 1000000 |P|= 78498 Lam=  210397 U=  229117 z2=  921265 Lam/z2=0.2284 U/z2=0.2487 numD=304068 maxD=6 minVslack=0 t=2.5
+  odd                M= 1000000 |P|= 78497 Lam=  264296 U=  266317 z2=  831574 Lam/z2=0.3178 U/z2=0.3203 numD=202712 maxD=6 minVslack=0 t=1.8
+  ge7                M= 1000000 |P|= 78495 Lam=  273191 U=  273191 z2=  649252 Lam/z2=0.4208 U/z2=0.4208 numD=126356 maxD=4 minVslack=0 t=1.2
+  band(7,900]        M= 1000000 |P|=   150 Lam=   84201 U=   84201 z2=  299472 Lam/z2=0.2812 U/z2=0.2812 numD=12819 maxD=4 minVslack=0 t=0.1
+  band(7,5000]       M= 1000000 |P|=   665 Lam=  188111 U=  188111 z2=  461598 Lam/z2=0.4075 U/z2=0.4075 numD=52849 maxD=4 minVslack=0 t=0.5
+  band(M^.25,M^.5]   M= 1000000 |P|=   157 Lam=   75938 U=   75938 z2=  177436 Lam/z2=0.4280 U/z2=0.4280 numD=12246 maxD=2 minVslack=0 t=0.1
+  band(M^.2,M^.4]    M= 1000000 |P|=    48 Lam=   15202 U=   15202 z2=  134818 Lam/z2=0.1128 U/z2=0.1128 numD=1315 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M= 1000000 |P|=    27 Lam=    5896 U=    5912 z2=  262264 Lam/z2=0.0225 U/z2=0.0225 numD=4694 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M= 1000000 |P|=   168 Lam=   39286 U=   54486 z2=  654284 Lam/z2=0.0600 U/z2=0.0833 numD=73418 maxD=6 minVslack=0 t=0.5
+  le M^(1/3)         M= 1000000 |P|=    25 Lam=    7093 U=    8088 z2=  572386 Lam/z2=0.0124 U/z2=0.0141 numD=8189 maxD=6 minVslack=0 t=0.1
+  rand.5             M= 1000000 |P|= 39296 Lam=   54127 U=   54127 z2=  288673 Lam/z2=0.1875 U/z2=0.1875 numD=38508 maxD=4 minVslack=0 t=0.4
+  rand.2             M= 1000000 |P|= 15635 Lam=   10032 U=   10032 z2=  124989 Lam/z2=0.0803 U/z2=0.0803 numD=10102 maxD=4 minVslack=0 t=0.1
+  rand.8             M= 1000000 |P|= 62729 Lam=  131668 U=  137113 z2=  802601 Lam/z2=0.1641 U/z2=0.1708 numD=177489 maxD=6 minVslack=0 t=1.4
+  rand.5 ge5         M= 1000000 |P|= 39296 Lam=   51068 U=   51068 z2=  221058 Lam/z2=0.2310 U/z2=0.2310 numD=31748 maxD=4 minVslack=0 t=0.3
+  all                M=  300000 |P|= 25997 Lam=   64553 U=   68736 z2=  273847 Lam/z2=0.2357 U/z2=0.2510 numD=91298 maxD=6 minVslack=0 t=0.7
+  odd                M=  300000 |P|= 25996 Lam=   78304 U=   78558 z2=  243481 Lam/z2=0.3216 U/z2=0.3226 numD=60866 maxD=6 minVslack=0 t=0.5
+  ge7                M=  300000 |P|= 25994 Lam=   75872 U=   75872 z2=  180782 Lam/z2=0.4197 U/z2=0.4197 numD=37792 maxD=4 minVslack=0 t=0.4
+  band(7,900]        M=  300000 |P|=   150 Lam=   36642 U=   36642 z2=  101928 Lam/z2=0.3595 U/z2=0.3595 numD=8991 maxD=4 minVslack=0 t=0.1
+  band(7,5000]       M=  300000 |P|=   665 Lam=   61745 U=   61745 z2=  141739 Lam/z2=0.4356 U/z2=0.4356 numD=22889 maxD=4 minVslack=0 t=0.2
+  band(M^.25,M^.5]   M=  300000 |P|=    92 Lam=   20811 U=   20811 z2=   49370 Lam/z2=0.4215 U/z2=0.4215 numD=4186 maxD=2 minVslack=0 t=0.0
+  band(M^.2,M^.4]    M=  300000 |P|=    31 Lam=    4155 U=    4155 z2=   39014 Lam/z2=0.1065 U/z2=0.1065 numD=507 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=  300000 |P|=    18 Lam=    1312 U=    1312 z2=   67373 Lam/z2=0.0195 U/z2=0.0195 numD=1105 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=  300000 |P|=   101 Lam=   12368 U=   15950 z2=  189111 Lam/z2=0.0654 U/z2=0.0843 numD=21371 maxD=6 minVslack=0 t=0.2
+  le M^(1/3)         M=  300000 |P|=    18 Lam=    2031 U=    2257 z2=  163093 Lam/z2=0.0125 U/z2=0.0138 numD=2274 maxD=6 minVslack=0 t=0.0
+  rand.5             M=  300000 |P|= 13035 Lam=   19673 U=   19674 z2=  160276 Lam/z2=0.1227 U/z2=0.1228 numD=22398 maxD=4 minVslack=0 t=0.2
+  rand.2             M=  300000 |P|=  5076 Lam=    1421 U=    1421 z2=    5014 Lam/z2=0.2834 U/z2=0.2834 numD=1096 maxD=2 minVslack=0 t=0.0
+  rand.8             M=  300000 |P|= 20803 Lam=   47424 U=   49645 z2=  248442 Lam/z2=0.1909 U/z2=0.1998 numD=65007 maxD=6 minVslack=0 t=0.5
+  rand.5 ge5         M=  300000 |P|= 13062 Lam=   26525 U=   26525 z2=   94456 Lam/z2=0.2808 U/z2=0.2808 numD=14285 maxD=4 minVslack=0 t=0.1
+  all                M=   46189 |P|=  4779 Lam=   10193 U=   10522 z2=   41326 Lam/z2=0.2466 U/z2=0.2546 numD=14059 maxD=6 minVslack=0 t=0.1
+  odd                M=   46189 |P|=  4778 Lam=   11476 U=   11478 z2=   35455 Lam/z2=0.3237 U/z2=0.3237 numD=9356 maxD=4 minVslack=0 t=0.1
+  ge7                M=   46189 |P|=  4776 Lam=    9629 U=    9629 z2=   23244 Lam/z2=0.4143 U/z2=0.4143 numD=5696 maxD=4 minVslack=0 t=0.1
+  band(7,900]        M=   46189 |P|=   150 Lam=    7064 U=    7064 z2=   16373 Lam/z2=0.4314 U/z2=0.4314 numD=3169 maxD=4 minVslack=0 t=0.0
+  band(7,5000]       M=   46189 |P|=   665 Lam=    8425 U=    8425 z2=   18567 Lam/z2=0.4538 U/z2=0.4538 numD=4829 maxD=4 minVslack=0 t=0.0
+  band(M^.25,M^.5]   M=   46189 |P|=    41 Lam=    2799 U=    2799 z2=    7358 Lam/z2=0.3804 U/z2=0.3804 numD=820 maxD=2 minVslack=0 t=0.0
+  band(M^.2,M^.4]    M=   46189 |P|=    17 Lam=     646 U=     646 z2=    5417 Lam/z2=0.1193 U/z2=0.1193 numD=137 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=   46189 |P|=    11 Lam=     240 U=     241 z2=   13714 Lam/z2=0.0175 U/z2=0.0176 numD=239 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=   46189 |P|=    47 Lam=    2101 U=    2414 z2=   27176 Lam/z2=0.0773 U/z2=0.0888 numD=3147 maxD=6 minVslack=0 t=0.0
+  le M^(1/3)         M=   46189 |P|=    11 Lam=     295 U=     312 z2=   22732 Lam/z2=0.0130 U/z2=0.0137 numD=321 maxD=6 minVslack=0 t=0.0
+  rand.5             M=   46189 |P|=  2355 Lam=    3054 U=    3060 z2=   26596 Lam/z2=0.1148 U/z2=0.1151 numD=4227 maxD=4 minVslack=0 t=0.0
+  rand.2             M=   46189 |P|=   978 Lam=     406 U=     406 z2=    6639 Lam/z2=0.0612 U/z2=0.0612 numD=678 maxD=4 minVslack=0 t=0.0
+  rand.8             M=   46189 |P|=  3826 Lam=    5587 U=    5587 z2=   30983 Lam/z2=0.1803 U/z2=0.1803 numD=6708 maxD=4 minVslack=0 t=0.1
+  rand.5 ge5         M=   46189 |P|=  2366 Lam=     636 U=     636 z2=    1198 Lam/z2=0.5309 U/z2=0.5309 numD=539 maxD=2 minVslack=0 t=0.0
+  all                M=  720720 |P|= 58083 Lam=  152552 U=  165064 z2=  662425 Lam/z2=0.2303 U/z2=0.2492 numD=219144 maxD=6 minVslack=0 t=1.7
+  odd                M=  720720 |P|= 58082 Lam=  189950 U=  191145 z2=  595724 Lam/z2=0.3189 U/z2=0.3209 numD=146040 maxD=6 minVslack=0 t=1.2
+  ge7                M=  720720 |P|= 58080 Lam=  193288 U=  193288 z2=  459548 Lam/z2=0.4206 U/z2=0.4206 numD=90982 maxD=4 minVslack=0 t=0.9
+  band(7,900]        M=  720720 |P|=   150 Lam=   68435 U=   68435 z2=  224167 Lam/z2=0.3053 U/z2=0.3053 numD=12073 maxD=4 minVslack=0 t=0.1
+  band(7,5000]       M=  720720 |P|=   665 Lam=  140319 U=  140319 z2=  337235 Lam/z2=0.4161 U/z2=0.4161 numD=42304 maxD=4 minVslack=0 t=0.4
+  band(M^.25,M^.5]   M=  720720 |P|=   136 Lam=   54314 U=   54314 z2=  130040 Lam/z2=0.4177 U/z2=0.4177 numD=9180 maxD=2 minVslack=0 t=0.1
+  band(M^.2,M^.4]    M=  720720 |P|=    41 Lam=    9739 U=    9739 z2=   90250 Lam/z2=0.1079 U/z2=0.1079 numD=902 maxD=4 minVslack=0 t=0.0
+  band(M^.1,M^.34]   M=  720720 |P|=    23 Lam=    3546 U=    3547 z2=  179004 Lam/z2=0.0198 U/z2=0.0198 numD=2927 maxD=4 minVslack=0 t=0.0
+  le sqrtM           M=  720720 |P|=   146 Lam=   28651 U=   38933 z2=  467067 Lam/z2=0.0613 U/z2=0.0834 numD=52430 maxD=6 minVslack=0 t=0.4
+  le M^(1/3)         M=  720720 |P|=    24 Lam=    5526 U=    6399 z2=  410411 Lam/z2=0.0135 U/z2=0.0156 numD=6500 maxD=6 minVslack=0 t=0.1
+  rand.5             M=  720720 |P|= 29103 Lam=   26135 U=   26135 z2=  262539 Lam/z2=0.0995 U/z2=0.0995 numD=31991 maxD=4 minVslack=0 t=0.3
+  rand.2             M=  720720 |P|= 11686 Lam=    3388 U=    3388 z2=   67321 Lam/z2=0.0503 U/z2=0.0503 numD=6430 maxD=4 minVslack=0 t=0.1
+  rand.8             M=  720720 |P|= 46460 Lam=  111024 U=  118150 z2=  603928 Lam/z2=0.1838 U/z2=0.1956 numD=155920 maxD=6 minVslack=0 t=1.2
+  rand.5 ge5         M=  720720 |P|= 28852 Lam=   24259 U=   24259 z2=  124628 Lam/z2=0.1947 U/z2=0.1947 numD=18783 maxD=4 minVslack=0 t=0.2
+large 2 {'inst': 154, 'numD': 3505553, 'images': 4679624, 'bad': 0, 'maxU': (0.5308848080133556, 'rand.5 ge5', 46189, 2366, 636, 636, 1198), 'maxL': (0.5308848080133556, 'rand.5 ge5', 46189, 2366, 636, 636, 1198), 'maxU_big': (0.5308848080133556, 'rand.5 ge5', 46189, 2366, 636, 636, 1198), 'maxL_big': (0.5308848080133556, 'rand.5 ge5', 46189, 2366, 636, 636, 1198), 'maxsize': 6, 'min_z2_minus_U': 562} time 31.7

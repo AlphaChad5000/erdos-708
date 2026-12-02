@@ -1,0 +1,16 @@
+L=10 done, windows so far 12, failures worst 0
+L=20 done, windows so far 114, failures worst 0
+L=30 done, windows so far 408, failures worst 0
+L=40 done, windows so far 1128, failures worst 0
+L=50 done, windows so far 2572, failures worst 0
+L=60 done, windows so far 4996, failures worst 0
+L=70 done, windows so far 10208, failures worst 0
+L=80 done, windows so far 17724, failures worst 0
+L=90 done, windows so far 29676, failures worst 0
+L=100 done, windows so far 52224, failures worst 0
+L=110 done, windows so far 91454, failures worst 0
+L=120 done, windows so far 142998, failures worst 0
+L=130 done, windows so far 208198, failures worst 0
+L=140 done, windows so far 280180, failures worst 0
+L=150 done, windows so far 558114, failures worst 0
+exhaustive L<=150: 558114 windows, worst shortfall 0

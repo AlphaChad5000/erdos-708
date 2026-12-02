@@ -1,0 +1,4 @@
+exhpart M=38 period=232792560 slice [155195040,232792560)
+mode exhpart elapsed 237.6 s
+('exh', 38) windows 77597520 K-unsaturated 0 inconclusive 0 violators 0 max|K| 24 unsat examples []
+TOTAL windows 77597520 K-unsaturated 0 inconclusive 0 violators 0
